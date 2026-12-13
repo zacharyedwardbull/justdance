@@ -52,10 +52,16 @@ header p{margin:10px 0 22px;font-size:17px;max-width:40em}
 .games{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
 .g{display:inline-flex;flex-direction:column;align-items:flex-start;padding:5px 11px;border-radius:10px;font:600 14px/1.25 Fredoka,sans-serif;color:#fff;cursor:pointer;border:0}
 .g small{font:600 13px Nunito,sans-serif;opacity:.9}
-.row{grid-template-columns:auto minmax(0,1fr) auto}
+body.party .row{grid-template-columns:auto minmax(0,1fr) auto}
+.add{display:none}body.party .add{display:block}
+.pm{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:14px}
+#pmode{font:800 16px Nunito,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #fff;background:transparent;color:#fff;cursor:pointer}
+#pmode[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#1d0b2a}
+#phint{margin:0;font-weight:600;max-width:52ch}
+.pempty{background:#fff;border-radius:16px;padding:18px;font-weight:600;grid-column:1/-1}
 .add{width:44px;height:44px;border-radius:12px;border:2px solid var(--band);background:transparent;color:var(--ink);font:700 24px/1 Fredoka,sans-serif;cursor:pointer}
 .add[aria-pressed=true]{background:var(--band);color:#fff}
-@media(max-width:640px){.row{grid-template-columns:auto minmax(0,1fr)}.games{grid-column:1/-1;justify-content:flex-start}}
+@media(max-width:640px){body.party .row{grid-template-columns:auto minmax(0,1fr)}.games{grid-column:1/-1;justify-content:flex-start}}
 #party{background:var(--acc);color:#1d0b2a}
 #party h2{font-size:clamp(28px,4vw,40px)}
 .ph{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
@@ -105,6 +111,8 @@ footer a{color:inherit}
     <div class="chips" id="plats" role="group" aria-label="Filter by console"><span>My console:</span></div>
     <div class="chips" id="pls" role="group" aria-label="Filter by players"><span>Players:</span></div>
     <div class="chips" id="dfs" role="group" aria-label="Filter by difficulty"><span>Difficulty:</span></div>
+    <div class="pm"><button id="pmode" type="button" aria-pressed="false">🎉 Plan a party</button>
+      <p id="phint" hidden>Tap <b>+</b> on the songs you want. We'll group them by disc so you swap as little as possible. Set <b>My console</b> first.</p></div>
   </div>
 </header>
 
@@ -1374,7 +1382,7 @@ const PLS=[['any','Any'],['Solo','Solo'],['Duet','Duet (2)'],['Trio','Trio (3)']
 const DFS=[['any','Any'],['Easy','Easy'],['Medium','Medium'],['Hard','Hard'],['Extreme','Extreme']];
 const SHORT={'Solo':'Solo','Duet':'Duet','Trio':'Trio','Dance Crew':'Crew (4)'};
 let st={q:'',p:'all',pl:'any',df:'any',game:null};
-let queue=[],cleared=null;
+let queue=[],cleared=null,party=false;
 try{const v=JSON.parse(localStorage.getItem('jdq')||'[]');if(Array.isArray(v))queue=v.filter(k=>typeof k==='string')}catch(e){}
 const saveQ=()=>{try{localStorage.setItem('jdq',JSON.stringify(queue))}catch(_){}};
 try{const s=JSON.parse(localStorage.getItem('jdf')||'{}');if(s.p&&PLATS.some(x=>x[0]===s.p))st.p=s.p;if(s.pl&&PLS.some(x=>x[0]===s.pl))st.pl=s.pl;if(s.df&&DFS.some(x=>x[0]===s.df))st.df=s.df}catch(e){}
@@ -1442,23 +1450,30 @@ function plan(){
 function routineFor(s,gid){const x=s.gs.find(y=>y.g.id===gid);if(!x)return '';const f=fits(x);return rlabel(f?f.r:(x.m?[x.m[0],x.m[1],'']:null))}
 function renderParty(){
   const sec=$('party'),bar=$('pbar');
-  if(!queue.length&&!cleared){sec.hidden=true;bar.hidden=true;return}
+  document.body.classList.toggle('party',party);
+  $('pmode').setAttribute('aria-pressed',party);$('pmode').textContent=party?'Exit party mode':'🎉 Plan a party';
+  $('phint').hidden=!party;
+  if(!party){sec.hidden=true;bar.hidden=true;return}
   sec.hidden=false;
   const {used,none}=plan();
   const pl=st.p==='all'?'':` on ${PLATS.find(x=>x[0]===st.p)[1]}`;
   const n=queue.length,d=used.length;
-  $('psum').textContent=!n?'Playlist cleared.':`${n} ${n===1?'song':'songs'}${pl}: ${d} ${d===1?'disc':'discs'}${d>1?`, ${d-1} ${d===2?'swap':'swaps'}`:', no swaps'}.`+(st.p==='all'?' Pick your console above for a plan that only uses discs it can play.':'')+(none.length?` ${none.length} not on any disc${pl}.`:'');
+  $('psum').textContent=!n?(cleared?'Playlist cleared.':''):`${n} ${n===1?'song':'songs'}${pl}: ${d} ${d===1?'disc':'discs'}${d>1?`, ${d-1} ${d===2?'swap':'swaps'}`:', no swaps'}.`+(st.p==='all'?' Pick your console above for a plan that only uses discs it can play.':'')+(none.length?` ${none.length} not on any disc${pl}.`:'');
   $('pclear').textContent=cleared?'Undo clear':'Clear';
+  $('pclear').hidden=!n&&!cleared;
   $('pcopy').hidden=!n;
   const li=(x,gid)=>`<li><span>${esc(x.s.t)}<small>${esc([x.s.a,gid?routineFor(x.s,gid):''].filter(Boolean).join(' · '))}</small></span><button type="button" data-rm="${x.s.k}" aria-label="Remove ${esc(x.s.t)}">Remove</button></li>`;
   $('plan').innerHTML=used.map((gr,i)=>`<div class="disc"><h3 style="background:${gr.g.c}"><small>Disc ${i+1}${i?' (swap)':''}</small>${esc(gr.g.name)}</h3><ol>${gr.items.map(x=>li(x,gr.g.id)).join('')}</ol></div>`).join('')
+    +(!n?`<div class="pempty">No songs yet. Search above and tap <b>+</b> on each song you want to dance to. Your list is saved on this device, so you can plan ahead.</div>`:'')
     +(none.length?`<div class="disc none"><h3><small>Can't play${esc(pl)}</small>Not on a disc</h3><ol>${none.map(x=>li(x,'')).join('')}</ol></div>`:'');
   bar.hidden=!n;
   bar.textContent=`Party playlist · ${n} ${n===1?'song':'songs'} · ${d} ${d===1?'disc':'discs'}`;
 }
+$('pmode').addEventListener('click',()=>{party=!party;try{localStorage.setItem('jdpm',party?'1':'')}catch(_){}render();if(party)$('phint').focus?.()});
 $('plan').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(b)toggleQ(b.dataset.rm)});
 $('pclear').addEventListener('click',()=>{if(cleared){queue=cleared;cleared=null}else{cleared=queue;queue=[]}saveQ();render()});
 $('pcopy').addEventListener('click',async()=>{const {used,none}=plan();const txt=used.map((gr,i)=>`Disc ${i+1}: ${gr.g.name}\n`+gr.items.map((x,j)=>`  ${j+1}. ${x.s.t} (${x.s.a})${routineFor(x.s,gr.g.id)?' - '+routineFor(x.s,gr.g.id):''}`).join('\n')).join('\n\n')+(none.length?`\n\nNot on a disc: ${none.map(x=>x.s.t).join(', ')}`:'');const b=$('pcopy');try{await navigator.clipboard.writeText(txt);b.textContent='Copied'}catch(_){b.textContent='Copy failed'}setTimeout(()=>b.textContent='Copy plan',1800)});
+try{party=!!localStorage.getItem('jdpm')||queue.length>0}catch(_){party=queue.length>0}
 renderPlats();renderTiles();fromHash();
 }
 </script>
