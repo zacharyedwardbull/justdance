@@ -98,8 +98,9 @@ def game_links(current=None, up=""):
         for g in games) + f'<a href="{up}just-dance-plus/">Just Dance+</a>'
 
 def jdp_note(up):
-    return (f'Just Dance+ songs come from the <a href="https://justdance.fandom.com/wiki/Just_Dance%2B">Just Dance Wiki</a> '
-            f'on Fandom (list dated {e(jdp["as_of"] or "unknown")}) and are checked weekly. Just Dance Unlimited, '
+    return (f'Just Dance+ songs, and player modes and difficulty for the 2009 to 2020 games, come from the '
+            f'<a href="https://justdance.fandom.com/wiki/Just_Dance%2B">Just Dance Wiki</a> on Fandom. The Just Dance+ '
+            f'list is checked weekly (current list dated {e(jdp["as_of"] or "unknown")}). Just Dance Unlimited, '
             f'which is no longer sold, and paid DLC aren\'t included.')
 
 FOOTER = """<footer class="band"><div class="wrap">
@@ -175,6 +176,46 @@ by_artist = {}
 for r in records.values():
     by_artist.setdefault(re.sub(r"^the ", "", fold(lead_name(r["a"]))), []).append(r)
 
+# ---------- player modes and difficulty (data/modes.json, from tools/modes.py) ----------
+MODES_FILE = ROOT / "data" / "modes.json"
+wiki_modes = json.loads(MODES_FILE.read_text()) if MODES_FILE.exists() else {}
+PARTS = {"Solo": "Solo", "Duet": "Duet (2 parts)", "Trio": "Trio (3 parts)", "Dance Crew": "Dance Crew (4 parts)"}
+routine_info = {}   # (game id, song key) -> {"mode", "diff", "alts": [{"routine", "mode", "diff"}]}
+mode_report = []
+for g in games:
+    wm = wiki_modes.get(g["id"])
+    if not wm:
+        continue
+    pool = list(wm["songs"])
+    unmatched = []
+    for s in g["songs"]:
+        best, best_ratio = None, 0
+        for w in pool:
+            ratio = difflib.SequenceMatcher(None, tkey(s["t"]), tkey(w["t"])).ratio()
+            same_artist = key(s["t"], s["a"]).split("|")[1] == key(w["t"], w.get("a", "")).split("|")[1]
+            if (ratio == 1 or ratio >= 0.9 or (same_artist and ratio >= 0.75)) and ratio > best_ratio:
+                best, best_ratio = w, ratio
+        if not best:
+            unmatched.append(s["t"])
+            continue
+        alts = [{"routine": a["routine"], "mode": a["mode"], "diff": a["diff"]}
+                for a in wm["alts"] if tkey(a["t"]) == tkey(best["t"]) and a["mode"]]
+        routine_info[(g["id"], key(s["t"], s["a"]))] = {"mode": best["mode"], "diff": best["diff"], "alts": alts}
+    mode_report.append((g["name"], len(g["songs"]) - len(unmatched), len(g["songs"]), unmatched))
+
+def routine_text(info):
+    """'Duet (2 parts) · Medium' for the main routine."""
+    if not info or not info["mode"]:
+        return ""
+    return " · ".join(x for x in (PARTS.get(info["mode"], info["mode"]), info["diff"]) if x)
+
+def alts_html(info):
+    if not info or not info["alts"]:
+        return ""
+    items = "; ".join(f'{e(a["routine"])}: {e(" · ".join(x for x in (PARTS.get(a["mode"], a["mode"]), a["diff"]) if x))}'
+                      for a in info["alts"])
+    return f"<small>Also: {items}</small>"
+
 def song_href(s, up):
     return f'{up}songs/{records[key(s["t"], s["a"])]["slug"]}/'
 
@@ -241,8 +282,11 @@ for idx, g in enumerate(by_year):
             others.insert(0, JDP_GAME)
         also = "".join(f'<a href="../{o["s"]}/" style="background:{o["c"]}">{e(o["name"])}</a>' for o in others)
         note = f"<small>{e(s['n'])}</small>" if s["n"] else ""
+        info = routine_info.get((g["id"], key(s["t"], s["a"])))
+        mode = PARTS.get(info["mode"], info["mode"]) if info else ""
         rows.append(f'<tr><td><b><a href="{song_href(s, "../")}">{e(s["t"])}</a></b>{note}</td>'
-                    f'<td>{e(s["a"])}</td><td class=also>{also}</td></tr>')
+                    f'<td>{e(s["a"])}</td><td>{e(mode)}{alts_html(info)}</td><td>{e(info["diff"]) if info else ""}</td>'
+                    f'<td class=also>{also}</td></tr>')
     prev = by_year[idx - 1] if idx > 0 else None
     nxt = by_year[idx + 1] if idx + 1 < len(by_year) else None
     pn = (f'<div>{f"<a href=\"../{prev["s"]}/\">← {e(prev["name"])}</a>" if prev else ""}</div>'
@@ -258,7 +302,7 @@ for idx, g in enumerate(by_year):
 {search_form("../")}
 </div></header>
 <main class="band"><div class="wrap">
-<table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
+<table><thead><tr><th>Song</th><th>Artist</th><th>Players</th><th>Difficulty</th><th>Also in</th></tr></thead><tbody>
 {chr(10).join(rows)}
 </tbody></table>
 <nav class="pn" aria-label="Other games">{pn}</nav>
@@ -290,12 +334,16 @@ for r in sorted(records.values(), key=sort_key):
         if best:
             g, n = best
             note = f" <small>({e(n)})</small>" if n else ""
-            picks.append(f'<li><span>On {e(PLAT_NAMES.get(c, c))}</span><a href="{up}{g["s"]}/">{e(g["name"])}</a>{note}</li>')
+            rt = routine_text(routine_info.get((g["id"], key(r["t"], r["a"]))))
+            rt = f'<small style="display:block">{e(rt)}</small>' if rt else ""
+            picks.append(f'<li><span>On {e(PLAT_NAMES.get(c, c))}</span><a href="{up}{g["s"]}/">{e(g["name"])}</a>{note}{rt}</li>')
     if plus:
         picks.append(f'<li><span>Subscription on {e(JDP_CONSOLES)}</span><a href="{up}just-dance-plus/">Just Dance+</a></li>')
     rows = "".join(
         f'<tr><td><b><a href="{up}{g["s"]}/">{e(g["name"])}</a></b>{f"<small>{e(n)}</small>" if n else ""}</td>'
-        f'<td>{g["year"]}</td><td>{e(", ".join(plats(g)))}</td></tr>' for g, n in ins)
+        f'<td>{g["year"]}</td><td>{e(", ".join(plats(g)))}</td>'
+        f'<td>{e(routine_text(routine_info.get((g["id"], key(r["t"], r["a"])))))}{alts_html(routine_info.get((g["id"], key(r["t"], r["a"]))))}</td></tr>'
+        for g, n in ins)
     artist = lead_name(r["a"])
     more = [o for o in by_artist[re.sub(r"^the ", "", fold(artist))] if o is not r]
     more_html = ""
@@ -312,7 +360,7 @@ for r in sorted(records.values(), key=sort_key):
     else:
         plus_hint = f"Not on Just Dance+ (list dated {jdp['as_of']}). Just Dance Unlimited, no longer sold, isn't covered."
     heading = "Which disc to play it on" if ins else "How to play it"
-    table = (f'<h2>Every Just Dance game with this song</h2><table><thead><tr><th>Game</th><th>Year</th><th>Consoles</th></tr></thead>'
+    table = (f'<h2>Every Just Dance game with this song</h2><table><thead><tr><th>Game</th><th>Year</th><th>Consoles</th><th>Routine</th></tr></thead>'
              f'<tbody>{rows}</tbody></table>') if ins else ""
     desc = (f"{answer} See which Just Dance disc to play it on for Wii, Switch, PlayStation or Xbox, "
             f"with region and console notes.")
@@ -384,6 +432,11 @@ if jdp["songs"]:
              f"p:['Switch','PS5','Xbox Series'],t:`{lines}`}},")
 new = JDP_BLOCK.sub(lambda _: "/*jdplus*/" + entry + "/*/jdplus*/", src)
 new = re.sub(r"<!--games-->.*?<!--/games-->", lambda _: "<!--games-->" + game_links() + "<!--/games-->", new, flags=re.S)
+mjs = {}
+for (gid, k), info in routine_info.items():
+    if info["mode"]:
+        mjs.setdefault(gid, {})[k] = [info["mode"], info["diff"]] + [[a["mode"], a["diff"], a["routine"]] for a in info["alts"]]
+new = re.sub(r"/\*modes\*/.*?/\*/modes\*/", lambda _: "/*modes*/const MODES=" + json.dumps(mjs, ensure_ascii=False, separators=(",", ":")) + ";/*/modes*/", new, flags=re.S)
 new = re.sub(r"<!--jdp-->.*?<!--/jdp-->", lambda _: "<!--jdp-->" + jdp_note("") + "<!--/jdp-->", new, flags=re.S)
 INDEX.write_text(new)
 
@@ -402,4 +455,6 @@ if ours:
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
 (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
+for name, hit, total, missed in mode_report:
+    print(f"Modes: {name}: {hit}/{total}" + (f"  (no wiki row: {', '.join(missed)})" if missed else ""))
 print(f"Built {len(games)} game pages and {len(records)} song pages; sitemap has {len(urls)} URLs")
