@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://justdance.zacharybull.com/sitemap.xml
