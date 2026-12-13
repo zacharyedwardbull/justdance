@@ -85,9 +85,9 @@ footer a{color:inherit}
 .all{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
 @media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 14px}}"""
 
-def game_links(current=None):
+def game_links(current=None, up=""):
     return "".join(
-        f'<a href="/{g["s"]}/"{" aria-current=page" if g is current else ""}>{e(g["name"])}</a>'
+        f'<a href="{up}{g["s"]}/"{" aria-current=page" if g is current else ""}>{e(g["name"])}</a>'
         for g in games)
 
 FOOTER = """<footer class="band"><div class="wrap">
@@ -113,13 +113,13 @@ for idx, g in enumerate(by_year):
     for s in songs:
         others = [o for o in where[key(s["t"], s["a"])] if o is not g]
         others = sorted({o["id"]: o for o in others}.values(), key=lambda o: -o["year"])
-        also = "".join(f'<a href="/{o["s"]}/" style="background:{o["c"]}">{e(o["name"])}</a>' for o in others)
+        also = "".join(f'<a href="../{o["s"]}/" style="background:{o["c"]}">{e(o["name"])}</a>' for o in others)
         note = f"<small>{e(s['n'])}</small>" if s["n"] else ""
         rows.append(f"<tr><td><b>{e(s['t'])}</b>{note}</td><td>{e(s['a'])}</td><td class=also>{also}</td></tr>")
     prev = by_year[idx - 1] if idx > 0 else None
     nxt = by_year[idx + 1] if idx + 1 < len(by_year) else None
-    pn = (f'<div>{f"<a href=\"/{prev["s"]}/\">← {e(prev["name"])}</a>" if prev else ""}</div>'
-          f'<div>{f"<a href=\"/{nxt["s"]}/\">{e(nxt["name"])} →</a>" if nxt else ""}</div>')
+    pn = (f'<div>{f"<a href=\"../{prev["s"]}/\">← {e(prev["name"])}</a>" if prev else ""}</div>'
+          f'<div>{f"<a href=\"../{nxt["s"]}/\">{e(nxt["name"])} →</a>" if nxt else ""}</div>')
     url = f"{SITE}/{g['s']}/"
     urls.append(url)
     page = f"""<!DOCTYPE html>
@@ -137,7 +137,7 @@ for idx, g in enumerate(by_year):
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
@@ -147,11 +147,11 @@ for idx, g in enumerate(by_year):
 </head>
 <body>
 <header class="band"><div class="wrap">
-<a class="crumb" href="/">← Search all Just Dance songs</a>
+<a class="crumb" href="../">← Search all Just Dance songs</a>
 <h1>{e(g['name'])} song list</h1>
 <p>{e(g['name'])} came out in {g['year']} on {e(pl)}. It has {n} songs on the disc, listed below with the other Just Dance games that also include each one.{e(extra)}</p>
 <div class="chips">{''.join(f'<span>{e(p)}</span>' for p in plats(g))}</div>
-<form action="/" method="get" role="search"><input name="q" type="search" placeholder="Find a song in any Just Dance game" aria-label="Search all Just Dance songs"><button>Search</button></form>
+<form action="../" method="get" role="search"><input name="q" type="search" placeholder="Find a song in any Just Dance game" aria-label="Search all Just Dance songs"><button>Search</button></form>
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
@@ -159,7 +159,7 @@ for idx, g in enumerate(by_year):
 </tbody></table>
 <nav class="pn" aria-label="Other games">{pn}</nav>
 </div></main>
-{FOOTER.format(links=game_links(g))}
+{FOOTER.format(links=game_links(g, "../"))}
 </body>
 </html>
 """
