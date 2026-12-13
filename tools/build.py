@@ -1,24 +1,31 @@
 #!/usr/bin/env python3
-"""Build one static page per game from the tracklists in index.html.
+"""Build the static pages from the tracklists in index.html and data/jdplus.json.
 
 Run from anywhere:  python3 tools/build.py
-It writes <slug>/index.html for every game, sitemap.xml, robots.txt,
-and the list of game links in index.html's footer. Edit tracklists in
-index.html (the G array), then run this again.
+It writes a page per game, a page per song, the Just Dance+ page,
+sitemap.xml and robots.txt, and fills the generated parts of index.html
+(the Just Dance+ entry in the G array and the footer). Edit disc tracklists
+in index.html; data/jdplus.json is refreshed by tools/jdplus.py.
 """
-import html, re, unicodedata
+import difflib, html, json, re, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://justdance.zacharybull.com"
 INDEX = ROOT / "index.html"
 PLAT_NAMES = {"Xbox Series": "Xbox Series X|S"}
-COLORS = ['#e5007d','#7a2ff2','#0091d5','#00a37a','#f25c05','#d4145a','#3a52d9','#009c9c','#c2185b','#6d3fd1','#0077b6','#00875a','#e04e00','#b5179e','#4361ee','#0a8f8f','#c1121f','#7b2cbf']
+COLORS = ['#e5007d','#7a2ff2','#0091d5','#00a37a','#f25c05','#d4145a','#3a52d9','#009c9c','#c2185b','#6d3fd1','#0077b6','#00875a','#e04e00','#b5179e','#4361ee','#0a8f8f','#c1121f','#7b2cbf','#1d0b2a']
 
 src = INDEX.read_text()
+JDP_BLOCK = re.compile(r"/\*jdplus\*/.*?/\*/jdplus\*/", re.S)
+JDP_FILE = ROOT / "data" / "jdplus.json"
+jdp = json.loads(JDP_FILE.read_text()) if JDP_FILE.exists() else {"songs": [], "as_of": None}
+JDP_GAME = {"id": "jdplus", "s": "just-dance-plus", "name": "Just Dance+", "year": 2022,
+            "p": ["Switch", "PS5", "Xbox Series"], "c": "#1d0b2a"}
+JDP_CONSOLES = "Switch, Switch 2, PS5 and Xbox Series X|S"
 GAME_RE = re.compile(r"\{id:'(\w+)',s:'([^']+)',name:'([^']+)',year:(\d+),p:\[([^\]]*)\],t:`(.*?)`\}", re.S)
 games = []
-for i, m in enumerate(GAME_RE.finditer(src)):
+for i, m in enumerate(GAME_RE.finditer(JDP_BLOCK.sub("", src))):
     gid, slug, name, year, plats, body = m.groups()
     songs = []
     for line in body.strip().split("\n"):
@@ -36,7 +43,7 @@ def fold(x):
 def key(t, a):
     lead = re.split(r" featuring | feat\. | and | vs\. |, | & ", fold(a))[0]
     lead = re.sub(r"^the ", "", lead).strip()
-    return re.sub(r"[^a-z0-9]", "", re.sub(r"\(.*?\)", "", fold(t))) + "|" + lead
+    return re.sub(r"[^a-z0-9]", "", re.sub(r"\(.*?\)", "", fold(t))) + "|" + re.sub(r"[^a-z0-9]", "", lead)
 
 where = {}
 for g in games:
@@ -88,10 +95,15 @@ footer a{color:inherit}
 def game_links(current=None, up=""):
     return "".join(
         f'<a href="{up}{g["s"]}/"{" aria-current=page" if g is current else ""}>{e(g["name"])}</a>'
-        for g in games)
+        for g in games) + f'<a href="{up}just-dance-plus/">Just Dance+</a>'
+
+def jdp_note(up):
+    return (f'Just Dance+ songs come from the <a href="https://justdance.fandom.com/wiki/Just_Dance%2B">Just Dance Wiki</a> '
+            f'on Fandom (list dated {e(jdp["as_of"] or "unknown")}) and are checked weekly. Just Dance Unlimited, '
+            f'which is no longer sold, and paid DLC aren\'t included.')
 
 FOOTER = """<footer class="band"><div class="wrap">
-Tracklists are each game's on-disc songs as listed on <a href="https://en.wikipedia.org/wiki/Just_Dance_(video_game_series)">Wikipedia's Just Dance game pages</a>, checked December 2026. Songs only on Just Dance Unlimited, Just Dance+ or as paid DLC aren't included.
+Tracklists are each game's on-disc songs as listed on <a href="https://en.wikipedia.org/wiki/Just_Dance_(video_game_series)">Wikipedia's Just Dance game pages</a>, checked December 2026. {jdp}
 <p>This is an unofficial fan site. It isn't affiliated with or endorsed by Ubisoft. Just Dance is a trademark of Ubisoft Entertainment, and song titles belong to their artists.</p>
 <nav class="all" aria-label="Song lists by game">{links}</nav>
 </div></footer>"""
@@ -127,6 +139,34 @@ for g in games:
         if k not in records:
             records[k] = {"t": s["t"], "a": s["a"], "slug": song_slug(s["t"], s["a"]), "in": []}
         records[k]["in"].append((g, s["n"]))
+for r in records.values():
+    r["plus"] = None
+def tkey(t):
+    return re.sub(r"[^a-z0-9]", "", re.sub(r"\(.*?\)", "", fold(t)))
+
+def disc_match(s):
+    """The two sources spell some songs differently (Galop/Gallop, cover credits).
+    Within the game the song first came from, match on title, or on a close title by the same artist."""
+    best, best_ratio = None, 0
+    for k, r in records.items():
+        if not any(g["name"] == s["from"] for g, _ in r["in"]):
+            continue
+        ratio = difflib.SequenceMatcher(None, tkey(s["t"]), tkey(r["t"])).ratio()
+        same_artist = k.split("|")[1] == key(s["t"], s["a"]).split("|")[1]
+        if ratio == 1 or ratio >= 0.9 or (same_artist and ratio >= 0.75):
+            if ratio > best_ratio:
+                best, best_ratio = k, ratio
+    return best
+
+for s in jdp["songs"]:
+    k = key(s["t"], s["a"])
+    if k not in records:
+        k = disc_match(s) or k
+    s["canon"] = (records[k]["t"], records[k]["a"]) if k in records else (s["t"], s["a"])
+    if k not in records:
+        records[k] = {"t": s["t"], "a": s["a"], "slug": song_slug(s["t"], s["a"]), "in": [], "plus": None}
+    if not records[k]["plus"]:
+        records[k]["plus"] = s
 slugs = [r["slug"] for r in records.values()]
 dupes = {x for x in slugs if slugs.count(x) > 1}
 assert not dupes, f"song slugs clash: {dupes}"
@@ -197,6 +237,8 @@ for idx, g in enumerate(by_year):
     for s in songs:
         others = [o for o, _ in records[key(s["t"], s["a"])]["in"] if o is not g]
         others = sorted({o["id"]: o for o in others}.values(), key=lambda o: -o["year"])
+        if records[key(s["t"], s["a"])]["plus"]:
+            others.insert(0, JDP_GAME)
         also = "".join(f'<a href="../{o["s"]}/" style="background:{o["c"]}">{e(o["name"])}</a>' for o in others)
         note = f"<small>{e(s['n'])}</small>" if s["n"] else ""
         rows.append(f'<tr><td><b><a href="{song_href(s, "../")}">{e(s["t"])}</a></b>{note}</td>'
@@ -211,7 +253,7 @@ for idx, g in enumerate(by_year):
 <header class="band"><div class="wrap">
 <a class="crumb" href="../">← Search all Just Dance songs</a>
 <h1>{e(g['name'])} song list</h1>
-<p>{e(g['name'])} came out in {g['year']} on {e(pl)}. It has {n} songs on the disc, listed below with the other Just Dance games that also include each one.{e(extra)}</p>
+<p>{e(g['name'])} came out in {g['year']} on {e(pl)}. It has {n} songs on the disc, listed below with the other Just Dance games, and Just Dance+, that also include each one.{e(extra)}</p>
 <div class="chips">{''.join(f'<span>{e(p)}</span>' for p in plats(g))}</div>
 {search_form("../")}
 </div></header>
@@ -221,7 +263,7 @@ for idx, g in enumerate(by_year):
 </tbody></table>
 <nav class="pn" aria-label="Other games">{pn}</nav>
 </div></main>
-{FOOTER.format(links=game_links(g, "../"))}
+{FOOTER.format(links=game_links(g, "../"), jdp=jdp_note("../"))}
 </body>
 </html>
 """)
@@ -231,10 +273,17 @@ for r in sorted(records.values(), key=sort_key):
     up = "../../"
     ins = sorted(r["in"], key=lambda x: -x[0]["year"])
     gnames = [f"{g['name']} ({g['year']})" for g, _ in ins]
-    if len(ins) == 1:
+    plus = r["plus"]
+    if not ins:
+        origin = plus["from"]
+        answer = (f"{r['t']} by {r['a']} isn't on any Just Dance disc, but you can play it with a Just Dance+ subscription"
+                  + (" (it's a Just Dance+ exclusive)." if origin == "Just Dance+ exclusive" else f" (it first appeared in {origin})."))
+    elif len(ins) == 1:
         answer = f"{r['t']} by {r['a']} is on {gnames[0]}."
     else:
         answer = f"{r['t']} by {r['a']} is on {len(ins)} Just Dance games: {join_list(gnames)}."
+    if ins and plus:
+        answer += " You can also play it with a Just Dance+ subscription."
     picks = []
     for c in CONSOLES:
         best = next(((g, n) for g, n in ins if c in g["p"] and not hide_for(n, c)), None)
@@ -242,6 +291,8 @@ for r in sorted(records.values(), key=sort_key):
             g, n = best
             note = f" <small>({e(n)})</small>" if n else ""
             picks.append(f'<li><span>On {e(PLAT_NAMES.get(c, c))}</span><a href="{up}{g["s"]}/">{e(g["name"])}</a>{note}</li>')
+    if plus:
+        picks.append(f'<li><span>Subscription on {e(JDP_CONSOLES)}</span><a href="{up}just-dance-plus/">Just Dance+</a></li>')
     rows = "".join(
         f'<tr><td><b><a href="{up}{g["s"]}/">{e(g["name"])}</a></b>{f"<small>{e(n)}</small>" if n else ""}</td>'
         f'<td>{g["year"]}</td><td>{e(", ".join(plats(g)))}</td></tr>' for g, n in ins)
@@ -251,9 +302,18 @@ for r in sorted(records.values(), key=sort_key):
     if more:
         items = "".join(
             f'<li><a href="{up}songs/{o["slug"]}/">{e(o["t"])}</a> · '
-            f'{e(join_list(sorted({g["name"] for g, _ in o["in"]})))}</li>' for o in sorted(more, key=sort_key))
+            f'{e(join_list(sorted({g["name"] for g, _ in o["in"]}) + (["Just Dance+"] if o["plus"] else [])))}</li>' for o in sorted(more, key=sort_key))
         more_html = f"<h2>More {e(artist)} songs in Just Dance</h2><ul class=more>{items}</ul>"
     platforms_note = ("Where several games have it, this shows the newest one for each console. " if len(ins) > 1 else "")
+    if plus:
+        when = "at launch" if plus["added"].lower().startswith("available at launch") else f"since {plus['added']}"
+        plus_hint = (f"On Just Dance+ {when}. Just Dance+ needs Just Dance 2023 Edition or later and a subscription, "
+                     f"and songs can leave it when licences end (list dated {jdp['as_of']}).")
+    else:
+        plus_hint = f"Not on Just Dance+ (list dated {jdp['as_of']}). Just Dance Unlimited, no longer sold, isn't covered."
+    heading = "Which disc to play it on" if ins else "How to play it"
+    table = (f'<h2>Every Just Dance game with this song</h2><table><thead><tr><th>Game</th><th>Year</th><th>Consoles</th></tr></thead>'
+             f'<tbody>{rows}</tbody></table>') if ins else ""
     desc = (f"{answer} See which Just Dance disc to play it on for Wii, Switch, PlayStation or Xbox, "
             f"with region and console notes.")
     url = f"{SITE}/songs/{r['slug']}/"
@@ -267,22 +327,76 @@ for r in sorted(records.values(), key=sort_key):
 {search_form(up)}
 </div></header>
 <main class="band"><div class="wrap">
-<h2>Which disc to play it on</h2>
-<p class="hint">{platforms_note}Consoles not listed have no Just Dance disc with this song.</p>
+<h2>{heading}</h2>
+<p class="hint">{platforms_note if ins else ""}{"Consoles not listed have no Just Dance disc with this song." if ins else ""}</p>
 <ul class="pick">{''.join(picks) or '<li>Not on any disc for the consoles covered here.</li>'}</ul>
-<h2>Every Just Dance game with this song</h2>
-<table><thead><tr><th>Game</th><th>Year</th><th>Consoles</th></tr></thead><tbody>{rows}</tbody></table>
-<p class="hint" style="margin-top:14px">It may also be on Just Dance Unlimited or Just Dance+, which aren't covered here.</p>
+{table}
+<p class="hint" style="margin-top:14px">{e(plus_hint)}</p>
 {more_html}
 </div></main>
-{FOOTER.format(links=game_links(None, up))}
+{FOOTER.format(links=game_links(None, up), jdp=jdp_note(up))}
 </body>
 </html>
 """)
 
-# footer links on the main page
-new = re.sub(r"<!--games-->.*?<!--/games-->", lambda _: "<!--games-->" + game_links() + "<!--/games-->", src, flags=re.S)
+# ---------- Just Dance+ page ----------
+if jdp["songs"]:
+    up = "../"
+    names = {g["name"]: g for g in games}
+    def origin_cell(o):
+        g = names.get(o)
+        return f'<a href="{up}{g["s"]}/">{e(o)}</a>' if g else e(o)
+    plus_songs = sorted({key(*s["canon"]): s for s in jdp["songs"]}.values(), key=sort_key)
+    n = len(plus_songs)
+    rows = "".join(
+        f'<tr><td><b><a href="{up}songs/{records[key(*s["canon"])]["slug"]}/">{e(s["t"])}</a></b></td>'
+        f'<td>{e(s["a"])}</td><td>{origin_cell(s["from"])}</td><td>{e(s["added"])}</td></tr>' for s in plus_songs)
+    exclusive = sum(1 for s in plus_songs if s["from"] == "Just Dance+ exclusive")
+    desc = (f"All {n} songs on Just Dance+, Ubisoft's subscription for Just Dance 2023 Edition and later on {JDP_CONSOLES}: "
+            f"which game each song first came from and when it was added.")
+    url = f"{SITE}/just-dance-plus/"
+    urls.insert(1, url)
+    write("just-dance-plus", head(f"Just Dance+ song list: all {n} songs", desc, url, "Just Dance+ song list", up) + f"""
+<header class="band"><div class="wrap">
+<a class="crumb" href="{up}">← Search all Just Dance songs</a>
+<h1>Just Dance+ song list</h1>
+<p>Just Dance+ is Ubisoft's Just Dance subscription. It launched in November 2022 alongside Just Dance 2023 Edition and works with that game and later ones on {e(JDP_CONSOLES)}. It has {n} songs: {n - exclusive} brought back from earlier games and {exclusive} made for Just Dance+. Songs can leave when licences end; this list is dated {e(jdp["as_of"])} and is checked weekly.</p>
+<div class="chips"><span>Switch</span><span>Switch 2</span><span>PS5</span><span>Xbox Series X|S</span></div>
+{search_form(up)}
+</div></header>
+<main class="band"><div class="wrap">
+<table><thead><tr><th>Song</th><th>Artist</th><th>First appeared in</th><th>Added</th></tr></thead><tbody>
+{rows}
+</tbody></table>
+</div></main>
+{FOOTER.format(links=game_links(None, up), jdp=jdp_note(up))}
+</body>
+</html>
+""")
+
+# ---------- generated parts of the main page ----------
+def js_text(x):
+    return x.replace("\\", "\\\\").replace("`", "\\`").replace("${", "\\${")
+entry = ""
+if jdp["songs"]:
+    lines = "\n".join(f"{js_text(s['canon'][0])} | {js_text(s['canon'][1])} [subscription]" for s in jdp["songs"])
+    entry = (f"{{id:'jdplus',s:'just-dance-plus',name:'Just Dance+',year:2022,"
+             f"p:['Switch','PS5','Xbox Series'],t:`{lines}`}},")
+new = JDP_BLOCK.sub(lambda _: "/*jdplus*/" + entry + "/*/jdplus*/", src)
+new = re.sub(r"<!--games-->.*?<!--/games-->", lambda _: "<!--games-->" + game_links() + "<!--/games-->", new, flags=re.S)
+new = re.sub(r"<!--jdp-->.*?<!--/jdp-->", lambda _: "<!--jdp-->" + jdp_note("") + "<!--/jdp-->", new, flags=re.S)
 INDEX.write_text(new)
+
+# how many Just Dance+ songs from games we list matched a disc song (a parsing sanity check)
+ours = [s for s in jdp["songs"] if s["from"] in {g["name"] for g in games}]
+hit = [s for s in ours if any(g["name"] == s["from"] for g, _ in records[key(*s["canon"])]["in"])]
+missed = [f'{s["t"]} ({s["from"]})' for s in ours if s not in hit]
+if ours:
+    print(f"Just Dance+: {len(hit)}/{len(ours)} songs from listed games matched their disc entry")
+    if missed:
+        print("  unmatched: " + "; ".join(missed[:40]))
+    if len(hit) / len(ours) < 0.8:
+        raise SystemExit("refused: under 80% of Just Dance+ songs matched their disc entry; the wiki table may have changed")
 
 (ROOT / "sitemap.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
