@@ -1,5 +1,6 @@
 # Weekly Just Dance+ check.
-# Reads the Just Dance+ list from the Just Dance Wiki, rebuilds the site, and
+# Reads the Just Dance+ list (songs, players and difficulty) from the Just
+# Dance Wiki, rebuilds every page and the sitemap, and
 # opens a pull request when the list has changed. Nothing reaches the live
 # site until you merge it. Needs Settings > Actions > General >
 # "Allow GitHub Actions to create and approve pull requests".

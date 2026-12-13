@@ -74,7 +74,14 @@ def parse(wikitext):
         artist = re.sub(r" by Just Dance .*$", "", artist)
         if not title or not artist:
             raise ValueError(f"empty title or artist in row: {chunk[:120]!r}")
-        rows.append({"t": title, "a": artist, "from": game_name(cells[7]), "added": clean(cells[8])})
+        mode = clean(cells[3])
+        mode = "Dance Crew" if re.match(r"(Dance Crew|Quartet)", mode) else mode.split(" ")[0]
+        diff = clean(cells[4]).split(" ")[0]
+        year = re.search(r"\d{4}", clean(cells[2]))
+        rows.append({"t": title, "a": artist, "from": game_name(cells[7]), "added": clean(cells[8]),
+                     "y": int(year.group()) if year else None,
+                     "mode": mode if mode in ("Solo", "Duet", "Trio", "Dance Crew") else "",
+                     "diff": diff if diff in ("Easy", "Medium", "Hard", "Extreme") else ""})
     return rows, (cap.group(1), int(cap.group(2))) if cap else (None, None)
 
 def main():
