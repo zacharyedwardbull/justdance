@@ -55,6 +55,27 @@ header p{margin:10px 0 22px;font-size:17px;max-width:40em}
 body.party .row{grid-template-columns:auto minmax(0,1fr) auto}
 .add{display:none}body.party .add{display:grid}
 [hidden]{display:none!important}
+.fsel{display:none}
+#pexit{display:none}
+#ptip{margin:0 0 10px;font-weight:700;color:var(--ink)}
+#toast{position:fixed;left:50%;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 58px);transform:translate(-50%,10px);background:var(--acc);color:#1d0b2a;font:800 15px Nunito,sans-serif;padding:10px 18px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.2);opacity:0;pointer-events:none;transition:opacity .15s,transform .15s;z-index:6;white-space:nowrap;max-width:92vw;overflow:hidden;text-overflow:ellipsis}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+body.party .row{cursor:pointer}
+body.party .g{cursor:inherit}
+@media(max-width:640px){
+  .fsel{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+  .fsel select{min-width:0;width:100%;min-height:44px;font:700 16px Nunito,sans-serif;color:#1d0b2a;background:#fff;border:0;border-radius:12px;padding:0 12px}
+  #splat{grid-column:1/-1}
+  #plats,#pls,#dfs{display:none!important}
+  body.party:not(.unlocked) #splat{display:none}
+  body.party header{position:sticky;top:0;z-index:4;overflow:visible;padding-block:10px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+  body.party header .deco,body.party header h1,body.party header .wrap>p,body.party .pm{display:none}
+  body.party #plock{margin-top:8px;gap:6px}
+  body.party #plock>span{display:none}
+  body.party #plock .chip{min-height:36px;padding:4px 12px;font-size:14px}
+  body.party #pexit{display:inline-block;margin-left:auto}
+  html{scroll-padding-top:190px}
+}
 #plock b{font:600 18px Fredoka,sans-serif;margin-right:4px}
 .pm{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:14px}
 #pmode{font:800 16px Nunito,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #fff;background:transparent;color:#fff;cursor:pointer}
@@ -117,8 +138,9 @@ footer a{color:inherit}
     <div class="search">
       <input id="q" type="search" placeholder="Try “Toxic”, “Dua Lipa” or “Rasputin”" autocomplete="off" aria-label="Search songs or artists">
     </div>
+    <div class="fsel" id="fsel"><select id="splat" aria-label="My console"></select><select id="spl" aria-label="Players"></select><select id="sdf" aria-label="Difficulty"></select></div>
     <div class="chips" id="plats" role="group" aria-label="Filter by console"><span>My console:</span></div>
-    <div class="chips" id="plock" hidden><span>My console:</span><b id="plockname"></b><button id="pchange" type="button" class="chip">Change</button></div>
+    <div class="chips" id="plock" hidden><span>My console:</span><b id="plockname"></b><button id="pchange" type="button" class="chip">Change</button><button id="pexit" type="button" class="chip">Exit party</button></div>
     <div class="chips" id="pls" role="group" aria-label="Filter by players"><span>Players:</span></div>
     <div class="chips" id="dfs" role="group" aria-label="Filter by difficulty"><span>Difficulty:</span></div>
     <div class="pm"><button id="pmode" type="button" aria-pressed="false">🎉 Plan a party</button>
@@ -128,6 +150,7 @@ footer a{color:inherit}
 
 <main class="band">
   <div class="wrap">
+    <p id="ptip" hidden>Tap a song to add it to the party playlist.</p>
     <div class="status"><div id="count"></div><button id="clear" hidden>Show all games</button></div>
     <div id="list"></div>
   </div>
@@ -142,6 +165,7 @@ footer a{color:inherit}
   </div>
 </section>
 <a id="pbar" href="#party" hidden></a>
+<div id="toast" role="status" aria-live="polite"></div>
 
 <section id="browse" class="band">
   <div class="wrap">
@@ -1425,24 +1449,30 @@ function render(){
   count.textContent=gm?`${ns} in ${gm.name} (${gm.year}, ${gm.p.join(', ')})`:`${ns}${pl}${terms.length?' matching “'+st.q.trim()+'”':''}`;
   clear.hidden=!gm;
   renderParty();
-  list.innerHTML=rows.length?rows.join(''):filtering()?`<div class="empty"><b>No routine matches those filters${pl}.</b><br>Try setting Players or Difficulty back to Any. Player and difficulty details cover the Wii-era games (2009 to 2020), and a few songs have no difficulty rating.</div>`:`<div class="empty"><b>No Just Dance disc has that one${pl}.</b><br>Check the spelling, try the artist's name, or switch console to All. Just Dance Unlimited, which is no longer sold, isn't covered.</div>`;
+  list.innerHTML=rows.length?rows.join(''):party?`<div class="empty"><b>${terms.length?`“${esc(st.q.trim())}” isn't on any ${st.p==='all'?'':esc(PLATS.find(x=>x[0]===st.p)[1])+' '}disc`:'No songs match'}${filtering()?' with those filters':''}.</b><br>Try another song or artist${filtering()?', or set Players and Difficulty back to Any':''}.</div>`:filtering()?`<div class="empty"><b>No routine matches those filters${pl}.</b><br>Try setting Players or Difficulty back to Any. Player and difficulty details cover the Wii-era games (2009 to 2020), and a few songs have no difficulty rating.</div>`:`<div class="empty"><b>No Just Dance disc has that one${pl}.</b><br>Check the spelling, try the artist's name, or switch console to All. Just Dance Unlimited, which is no longer sold, isn't covered.</div>`;
 }
 function chips(id,list,cur){const box=$(id);box.querySelectorAll('.chip').forEach(c=>c.remove());box.insertAdjacentHTML('beforeend',list.map(([v,l])=>`<button class="chip" data-v="${v}" aria-pressed="${cur===v}">${l}</button>`).join(''))}
-function renderPlats(){chips('plats',PLATS,st.p);chips('pls',PLS,st.pl);chips('dfs',DFS,st.df)}
+function opts(id,list,cur,lab){const el=$(id);el.innerHTML=list.map(([v,l])=>`<option value="${v}"${cur===v?' selected':''}>${lab}: ${v==='all'?'All consoles':l}</option>`).join('')}
+function renderPlats(){chips('plats',PLATS,st.p);chips('pls',PLS,st.pl);chips('dfs',DFS,st.df);opts('splat',PLATS,st.p,'Console');opts('spl',PLS,st.pl,'Players');opts('sdf',DFS,st.df,'Difficulty')}
 function renderTiles(){
   $('tiles').innerHTML=G.filter(g=>onPlat(g,st.p)).slice().reverse().map(g=>{const n=g.t.split('\n').filter(l=>{const m=l.match(/\[(.*)\]$/);return !hideFor(m?m[1]:'',st.p)}).length;return `<a class="tile" href="${g.s}/" style="background:${g.c}" data-g="${g.id}"><div><div class="yr">${g.year}</div><h3>${esc(g.name)}</h3></div><div class="n">${n} <small>songs</small></div><div class="pl">${esc(g.p.join(' · '))}</div></a>`}).join('');
 }
 function pickGame(id){st.game=id;st.q=st.game?'':st.q;q.value=st.q;render();document.querySelector('main').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});location.hash=id?id:'';}
 q.addEventListener('input',()=>{st.q=q.value;st.game=null;render()});
 for(const [id,f] of [['plats','p'],['pls','pl'],['dfs','df']])$(id).addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;st[f]=b.dataset.v;if(f==='p')unlocked=false;save();renderPlats();renderTiles();render()});
-list.addEventListener('click',e=>{const a=e.target.closest('.add');if(a){toggleQ(a.dataset.k);return}const b=e.target.closest('.g');if(b)pickGame(b.dataset.g)});
+for(const [id,f] of [['splat','p'],['spl','pl'],['sdf','df']])$(id).addEventListener('change',e=>{st[f]=e.target.value;if(f==='p')unlocked=false;save();renderPlats();renderTiles();render()});
+list.addEventListener('click',e=>{
+  if(party){const row=e.target.closest('.row');if(!row)return;e.preventDefault();toggleQ(row.querySelector('.add').dataset.k,true);return}
+  const a=e.target.closest('.add');if(a){toggleQ(a.dataset.k);return}const b=e.target.closest('.g');if(b)pickGame(b.dataset.g)});
+let toastT;function toast(t){const el=$('toast');el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),1800)}
+if(matchMedia('(max-width:640px)').matches)q.placeholder='Search a song or artist';
 $('tiles').addEventListener('click',e=>{const b=e.target.closest('.tile');if(!b||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();pickGame(b.dataset.g)});
 clear.addEventListener('click',()=>{st.game=null;history.replaceState(null,'',location.pathname+location.search);render()});
 function fromHash(){const h=location.hash.slice(1);st.game=G.some(g=>g.id===h)?h:null;render()}
 window.addEventListener('hashchange',fromHash);
 try{const u=new URLSearchParams(location.search).get('q');if(u){q.value=u;st.q=u}}catch(_){}
 // ---------- party playlist: fewest discs, fewest swaps ----------
-function toggleQ(k){queue=queue.includes(k)?queue.filter(x=>x!==k):[...queue,k];played=played.filter(x=>queue.includes(x));cleared=null;saveQ();savePlayed();render()}
+function toggleQ(k,say){const had=queue.includes(k);if(say){const s=songs.get(k),n=queue.length+(had?-1:1);toast(had?`Removed ${s.t}`:`Added ${s.t} ✓ · ${n} ${n===1?'song':'songs'}`)}queue=had?queue.filter(x=>x!==k):[...queue,k];played=played.filter(x=>queue.includes(x));cleared=null;saveQ();savePlayed();render()}
 function togglePlayed(k){played=played.includes(k)?played.filter(x=>x!==k):[...played,k];savePlayed();renderParty()}
 const discsFor=s=>[...new Set(s.gs.filter(x=>x.g.id!=='jdplus'&&onPlat(x.g,st.p)&&!hideFor(x.n,st.p)).map(x=>x.g.id))];
 function* combos(arr,n,start=0,pick=[]){if(pick.length===n){yield pick;return}for(let i=start;i<=arr.length-(n-pick.length);i++)yield* combos(arr,n,i+1,[...pick,arr[i]])}
@@ -1469,6 +1499,7 @@ function renderParty(){
   $('pmode').setAttribute('aria-pressed',party);$('pmode').textContent=party?'Exit party mode':'🎉 Plan a party';
   $('phint').hidden=!party;
   const lock=party&&!unlocked;
+  document.body.classList.toggle('unlocked',unlocked);$('ptip').hidden=!party;
   $('plats').hidden=lock;$('plock').hidden=!lock;
   $('plockname').textContent=PLATS.find(x=>x[0]===st.p)[1]+(st.p==='all'?' consoles (pick yours)':'');
   if(!party){sec.hidden=true;bar.hidden=true;return}
@@ -1494,7 +1525,8 @@ function renderParty(){
 }
 $('pmode').addEventListener('click',()=>{party=!party;try{localStorage.setItem('jdpm',party?'1':'')}catch(_){}render();if(party)$('phint').focus?.()});
 $('plan').addEventListener('click',e=>{const p=e.target.closest('[data-pl]');if(p){togglePlayed(p.dataset.pl);return}const b=e.target.closest('[data-rm]');if(b)toggleQ(b.dataset.rm)});
-$('pchange').addEventListener('click',()=>{unlocked=true;renderParty();$('plats').querySelector('.chip[aria-pressed=true]')?.focus()});
+$('pexit').addEventListener('click',()=>$('pmode').click());
+$('pchange').addEventListener('click',()=>{unlocked=true;renderParty();if(matchMedia('(max-width:640px)').matches){$('splat').focus();return}$('plats').querySelector('.chip[aria-pressed=true]')?.focus()});
 $('pclear').addEventListener('click',()=>{if(cleared){queue=cleared.q;played=cleared.p;cleared=null}else{cleared={q:queue,p:played};queue=[];played=[]}saveQ();savePlayed();render()});
 $('pcopy').addEventListener('click',async()=>{const {used,none}=plan();const txt=used.map((gr,i)=>`Disc ${i+1}: ${gr.g.name}\n`+gr.items.filter(x=>!played.includes(x.s.k)).map((x,j)=>`  ${j+1}. ${x.s.t} (${x.s.a})${routineFor(x.s,gr.g.id)?' - '+routineFor(x.s,gr.g.id):''}`).join('\n')).join('\n\n')+(none.length?`\n\nNot on a disc: ${none.map(x=>x.s.t).join(', ')}`:'');const b=$('pcopy');try{await navigator.clipboard.writeText(txt);b.textContent='Copied'}catch(_){b.textContent='Copy failed'}setTimeout(()=>b.textContent='Copy plan',1800)});
 try{party=!!localStorage.getItem('jdpm')||queue.length>0}catch(_){party=queue.length>0}
