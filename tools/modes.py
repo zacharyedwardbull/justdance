@@ -16,6 +16,8 @@ PAGES = {  # our game id -> wiki page
     "jdgh": "Just Dance: Greatest Hits", "jd4": "Just Dance 4", "jd14": "Just Dance 2014",
     "jd15": "Just Dance 2015", "jd16": "Just Dance 2016", "jd17": "Just Dance 2017",
     "jd18": "Just Dance 2018", "jd19": "Just Dance 2019", "jd20": "Just Dance 2020",
+    "jd21": "Just Dance 2021", "jd22": "Just Dance 2022", "jd23": "Just Dance 2023 Edition",
+    "jd24": "Just Dance 2024 Edition", "jd25": "Just Dance 2025 Edition", "jd26": "Just Dance 2026 Edition",
 }
 # sections to skip inside "Track List": not on the disc, or not the base game
 SKIP = re.compile(r"Removed|Kids|Ubisoft Connect|Downloadable|DLC|Unlimited|Scrapped|Reveal|Video|Mashup|Party Master", re.I)

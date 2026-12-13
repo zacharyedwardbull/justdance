@@ -98,7 +98,7 @@ def game_links(current=None, up=""):
         for g in games) + f'<a href="{up}just-dance-plus/">Just Dance+</a>'
 
 def jdp_note(up):
-    return (f'Just Dance+ songs, and player modes and difficulty for the 2009 to 2020 games, come from the '
+    return (f'Just Dance+ songs, and player modes and difficulty for every disc game, come from the '
             f'<a href="https://justdance.fandom.com/wiki/Just_Dance%2B">Just Dance Wiki</a> on Fandom. The Just Dance+ '
             f'list is checked weekly (current list dated {e(jdp["as_of"] or "unknown")}). Just Dance Unlimited, '
             f'which is no longer sold, and paid DLC aren\'t included.')
