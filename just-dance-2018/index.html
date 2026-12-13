@@ -49,6 +49,15 @@ footer{font-size:14px;color:var(--soft)}
 footer a{color:inherit}
 .all{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
 @media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 14px}}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.pick span{display:block;color:var(--soft);font-size:14px;font-weight:700}
+.pick a{font:600 18px/1.25 Fredoka,sans-serif;color:var(--ink)}
+main h2{font-size:26px;margin:0 0 14px}
+td a{color:var(--ink)}
+.more{columns:2 260px;padding-left:18px;margin:0 0 32px}
+.more a{color:var(--ink);font-weight:700}
+.hint{color:var(--soft);font-size:15px;margin:0 0 32px}
 </style>
 </head>
 <body>
@@ -61,47 +70,47 @@ footer a{color:inherit}
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
-<tr><td><b>24K Magic</b></td><td>Bruno Mars</td><td class=also></td></tr>
-<tr><td><b>All You Gotta Do (Is Just Dance)</b></td><td>The Just Dance Band</td><td class=also></td></tr>
-<tr><td><b>Another One Bites the Dust</b></td><td>Queen</td><td class=also></td></tr>
-<tr><td><b>Automaton</b></td><td>Jamiroquai</td><td class=also></td></tr>
-<tr><td><b>Bad Liar</b></td><td>Selena Gomez</td><td class=also></td></tr>
-<tr><td><b>Beep Beep I&#x27;m a Sheep</b></td><td>LilDeuceDeuce featuring BlackGryph0n and TomSka</td><td class=also></td></tr>
-<tr><td><b>Blow Your Mind (Mwah)</b></td><td>Dua Lipa</td><td class=also></td></tr>
-<tr><td><b>Blue (Da Ba Dee)</b></td><td>Eiffel 65</td><td class=also></td></tr>
-<tr><td><b>Boom Boom</b></td><td>Iggy Azalea featuring Zedd</td><td class=also></td></tr>
-<tr><td><b>Bubble Pop!</b></td><td>Hyuna</td><td class=also></td></tr>
-<tr><td><b>Carmen (Ouverture)</b></td><td>Georges Bizet</td><td class=also></td></tr>
-<tr><td><b>Chantaje</b></td><td>Shakira featuring Maluma</td><td class=also></td></tr>
-<tr><td><b>Daddy Cool</b></td><td>Boney M.</td><td class=also></td></tr>
-<tr><td><b>Despacito</b></td><td>Luis Fonsi featuring Daddy Yankee</td><td class=also></td></tr>
-<tr><td><b>Dharma</b></td><td>Headhunterz and KSHMR</td><td class=also></td></tr>
-<tr><td><b>Diggy</b></td><td>Spencer Ludwig</td><td class=also></td></tr>
-<tr><td><b>Fight Club</b></td><td>Lights</td><td class=also></td></tr>
-<tr><td><b>Footloose</b></td><td>Kenny Loggins</td><td class=also></td></tr>
-<tr><td><b>Got That</b></td><td>Gigi Rowe</td><td class=also></td></tr>
-<tr><td><b>How Far I&#x27;ll Go</b></td><td>Auli&#x27;i Cravalho</td><td class=also></td></tr>
-<tr><td><b>In the Hall of the Pixel King</b></td><td>Dancing Bros.</td><td class=also></td></tr>
-<tr><td><b>Instruction</b></td><td>Jax Jones featuring Demi Lovato and Stefflon Don</td><td class=also></td></tr>
-<tr><td><b>Itsy Bitsy Teenie Weenie Yellow Polkadot Bikini</b></td><td>Brian Hyland</td><td class=also></td></tr>
-<tr><td><b>John Wayne</b></td><td>Lady Gaga</td><td class=also></td></tr>
-<tr><td><b>Keep On Moving</b></td><td>Michelle Delamor</td><td class=also></td></tr>
-<tr><td><b>Kissing Strangers</b></td><td>DNCE featuring Nicki Minaj</td><td class=also></td></tr>
-<tr><td><b>Love Ward</b></td><td>Hatsune Miku</td><td class=also></td></tr>
-<tr><td><b>Make It Jingle</b></td><td>Big Freedia</td><td class=also></td></tr>
-<tr><td><b>Naughty Girl</b></td><td>Beyoncé</td><td class=also></td></tr>
-<tr><td><b>New Face</b></td><td>Psy</td><td class=also></td></tr>
-<tr><td><b>Risky Business</b></td><td>Jorge Blanco</td><td class=also></td></tr>
-<tr><td><b>Rockabye</b></td><td>Clean Bandit featuring Sean Paul and Anne-Marie</td><td class=also></td></tr>
-<tr><td><b>Sayonara</b></td><td>Wanko Ni Mero Mero</td><td class=also></td></tr>
-<tr><td><b>Shape of You</b></td><td>Ed Sheeran</td><td class=also></td></tr>
-<tr><td><b>Side to Side</b></td><td>Ariana Grande featuring Nicki Minaj</td><td class=also></td></tr>
-<tr><td><b>Slumber Party</b></td><td>Britney Spears featuring Tinashe</td><td class=also></td></tr>
-<tr><td><b>Sugar Dance</b><small>PS4, Xbox One and Switch only; unlock code</small></td><td>The Just Dance Band</td><td class=also></td></tr>
-<tr><td><b>Swish Swish</b></td><td>Katy Perry featuring Nicki Minaj</td><td class=also></td></tr>
-<tr><td><b>The Way I Are (Dance with Somebody)</b></td><td>Bebe Rexha featuring Lil Wayne</td><td class=also></td></tr>
-<tr><td><b>Tumbum</b></td><td>Yemi Alade</td><td class=also></td></tr>
-<tr><td><b>Waka Waka (This Time for Africa)</b></td><td>Shakira</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/24k-magic-bruno-mars/">24K Magic</a></b></td><td>Bruno Mars</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/all-you-gotta-do-just-dance-band/">All You Gotta Do (Is Just Dance)</a></b></td><td>The Just Dance Band</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/another-one-bites-the-dust-queen/">Another One Bites the Dust</a></b></td><td>Queen</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/automaton-jamiroquai/">Automaton</a></b></td><td>Jamiroquai</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bad-liar-selena-gomez/">Bad Liar</a></b></td><td>Selena Gomez</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/beep-beep-i-m-a-sheep-lildeucedeuce/">Beep Beep I&#x27;m a Sheep</a></b></td><td>LilDeuceDeuce featuring BlackGryph0n and TomSka</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/blow-your-mind-dua-lipa/">Blow Your Mind (Mwah)</a></b></td><td>Dua Lipa</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/blue-eiffel-65/">Blue (Da Ba Dee)</a></b></td><td>Eiffel 65</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/boom-boom-iggy-azalea/">Boom Boom</a></b></td><td>Iggy Azalea featuring Zedd</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bubble-pop-hyuna/">Bubble Pop!</a></b></td><td>Hyuna</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/carmen-georges-bizet/">Carmen (Ouverture)</a></b></td><td>Georges Bizet</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/chantaje-shakira/">Chantaje</a></b></td><td>Shakira featuring Maluma</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/daddy-cool-boney-m/">Daddy Cool</a></b></td><td>Boney M.</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/despacito-luis-fonsi/">Despacito</a></b></td><td>Luis Fonsi featuring Daddy Yankee</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/dharma-headhunterz/">Dharma</a></b></td><td>Headhunterz and KSHMR</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/diggy-spencer-ludwig/">Diggy</a></b></td><td>Spencer Ludwig</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/fight-club-lights/">Fight Club</a></b></td><td>Lights</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/footloose-kenny-loggins/">Footloose</a></b></td><td>Kenny Loggins</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/got-that-gigi-rowe/">Got That</a></b></td><td>Gigi Rowe</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/how-far-i-ll-go-auli-i-cravalho/">How Far I&#x27;ll Go</a></b></td><td>Auli&#x27;i Cravalho</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/in-the-hall-of-the-pixel-king-dancing-bros/">In the Hall of the Pixel King</a></b></td><td>Dancing Bros.</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/instruction-jax-jones/">Instruction</a></b></td><td>Jax Jones featuring Demi Lovato and Stefflon Don</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/itsy-bitsy-teenie-weenie-yellow-polkadot-bikini-brian-hyland/">Itsy Bitsy Teenie Weenie Yellow Polkadot Bikini</a></b></td><td>Brian Hyland</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/john-wayne-lady-gaga/">John Wayne</a></b></td><td>Lady Gaga</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/keep-on-moving-michelle-delamor/">Keep On Moving</a></b></td><td>Michelle Delamor</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/kissing-strangers-dnce/">Kissing Strangers</a></b></td><td>DNCE featuring Nicki Minaj</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/love-ward-hatsune-miku/">Love Ward</a></b></td><td>Hatsune Miku</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/make-it-jingle-big-freedia/">Make It Jingle</a></b></td><td>Big Freedia</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/naughty-girl-beyonce/">Naughty Girl</a></b></td><td>Beyoncé</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/new-face-psy/">New Face</a></b></td><td>Psy</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/risky-business-jorge-blanco/">Risky Business</a></b></td><td>Jorge Blanco</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/rockabye-clean-bandit/">Rockabye</a></b></td><td>Clean Bandit featuring Sean Paul and Anne-Marie</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sayonara-wanko-ni-mero-mero/">Sayonara</a></b></td><td>Wanko Ni Mero Mero</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/shape-of-you-ed-sheeran/">Shape of You</a></b></td><td>Ed Sheeran</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/side-to-side-ariana-grande/">Side to Side</a></b></td><td>Ariana Grande featuring Nicki Minaj</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/slumber-party-britney-spears/">Slumber Party</a></b></td><td>Britney Spears featuring Tinashe</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sugar-dance-just-dance-band/">Sugar Dance</a></b><small>PS4, Xbox One and Switch only; unlock code</small></td><td>The Just Dance Band</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/swish-swish-katy-perry/">Swish Swish</a></b></td><td>Katy Perry featuring Nicki Minaj</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/the-way-i-are-bebe-rexha/">The Way I Are (Dance with Somebody)</a></b></td><td>Bebe Rexha featuring Lil Wayne</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/tumbum-yemi-alade/">Tumbum</a></b></td><td>Yemi Alade</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/waka-waka-shakira/">Waka Waka (This Time for Africa)</a></b></td><td>Shakira</td><td class=also></td></tr>
 </tbody></table>
 <nav class="pn" aria-label="Other games"><div><a href="../just-dance-2017/">← Just Dance 2017</a></div><div><a href="../just-dance-2019/">Just Dance 2019 →</a></div></nav>
 </div></main>

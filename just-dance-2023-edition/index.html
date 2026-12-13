@@ -49,6 +49,15 @@ footer{font-size:14px;color:var(--soft)}
 footer a{color:inherit}
 .all{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
 @media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 14px}}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.pick span{display:block;color:var(--soft);font-size:14px;font-weight:700}
+.pick a{font:600 18px/1.25 Fredoka,sans-serif;color:var(--ink)}
+main h2{font-size:26px;margin:0 0 14px}
+td a{color:var(--ink)}
+.more{columns:2 260px;padding-left:18px;margin:0 0 32px}
+.more a{color:var(--ink);font-weight:700}
+.hint{color:var(--soft);font-size:15px;margin:0 0 32px}
 </style>
 </head>
 <body>
@@ -61,47 +70,47 @@ footer a{color:inherit}
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
-<tr><td><b>Anything I Do</b></td><td>CLiQ featuring Ms Banks and Alika</td><td class=also></td></tr>
-<tr><td><b>As It Was</b></td><td>Harry Styles</td><td class=also></td></tr>
-<tr><td><b>Boy with Luv</b></td><td>BTS featuring Halsey</td><td class=also></td></tr>
-<tr><td><b>Bring Me to Life</b></td><td>Evanescence</td><td class=also></td></tr>
-<tr><td><b>Can&#x27;t Stop the Feeling!</b></td><td>Justin Timberlake</td><td class=also></td></tr>
-<tr><td><b>Danger! High Voltage</b></td><td>Electric Six</td><td class=also></td></tr>
-<tr><td><b>Disco Inferno</b></td><td>The Trammps</td><td class=also></td></tr>
-<tr><td><b>Drivers License</b></td><td>Olivia Rodrigo</td><td class=also></td></tr>
-<tr><td><b>Dynamite</b></td><td>BTS</td><td class=also></td></tr>
-<tr><td><b>Good Ones</b></td><td>Charli XCX</td><td class=also></td></tr>
-<tr><td><b>Heat Waves</b></td><td>Glass Animals</td><td class=also></td></tr>
-<tr><td><b>I Knew You Were Trouble (Taylor&#x27;s Version)</b></td><td>Taylor Swift</td><td class=also></td></tr>
-<tr><td><b>If You Wanna Party</b></td><td>The Just Dancers</td><td class=also></td></tr>
-<tr><td><b>Jamais Lâcher</b><small>France only</small></td><td>Michou</td><td class=also></td></tr>
-<tr><td><b>Locked Out of Heaven</b></td><td>Bruno Mars</td><td class=also></td></tr>
-<tr><td><b>Love Me Land</b></td><td>Zara Larsson</td><td class=also></td></tr>
-<tr><td><b>Magic</b></td><td>Kylie Minogue</td><td class=also></td></tr>
-<tr><td><b>Majesty</b></td><td>Apashe featuring Wasiu</td><td class=also></td></tr>
-<tr><td><b>Million Dollar Baby</b></td><td>Ava Max</td><td class=also></td></tr>
-<tr><td><b>More</b></td><td>K/DA featuring Madison Beer, (G)I-dle, Lexie Liu, Jaira Burns and Seraphine</td><td class=also></td></tr>
-<tr><td><b>Numb</b></td><td>Linkin Park</td><td class=also></td></tr>
-<tr><td><b>Physical</b></td><td>Dua Lipa</td><td class=also></td></tr>
-<tr><td><b>Playground</b></td><td>Bea Miller</td><td class=also></td></tr>
-<tr><td><b>Psycho</b></td><td>Red Velvet</td><td class=also></td></tr>
-<tr><td><b>Radioactive</b></td><td>Imagine Dragons</td><td class=also></td></tr>
-<tr><td><b>Rather Be</b></td><td>Clean Bandit featuring Jess Glynne</td><td class=also></td></tr>
-<tr><td><b>Sissy That Walk</b></td><td>RuPaul</td><td class=also></td></tr>
-<tr><td><b>Stay</b></td><td>The Kid Laroi and Justin Bieber</td><td class=also></td></tr>
-<tr><td><b>Sweet but Psycho</b></td><td>Ava Max</td><td class=also></td></tr>
-<tr><td><b>Telephone</b></td><td>Lady Gaga featuring Beyoncé</td><td class=also></td></tr>
-<tr><td><b>Therefore I Am</b></td><td>Billie Eilish</td><td class=also></td></tr>
-<tr><td><b>Top of the World</b></td><td>Shawn Mendes</td><td class=also></td></tr>
-<tr><td><b>Toxic</b></td><td>Britney Spears</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Walking on Sunshine</b></td><td>Katrina and the Waves</td><td class=also></td></tr>
-<tr><td><b>Wannabe</b></td><td>Itzy</td><td class=also></td></tr>
-<tr><td><b>Watch Out for This (Bumaye)</b></td><td>Major Lazer featuring Busy Signal, The Flexican and FS Green</td><td class=also></td></tr>
-<tr><td><b>We Don&#x27;t Talk About Bruno</b></td><td>Cast of Encanto</td><td class=also></td></tr>
-<tr><td><b>Witch</b></td><td>Apashe featuring Alina Pash</td><td class=also></td></tr>
-<tr><td><b>Woman</b></td><td>Doja Cat</td><td class=also></td></tr>
-<tr><td><b>Wouldn&#x27;t It Be Nice</b></td><td>The Beach Boys</td><td class=also></td></tr>
-<tr><td><b>Zooby Doo</b></td><td>Tigermonkey</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/anything-i-do-cliq/">Anything I Do</a></b></td><td>CLiQ featuring Ms Banks and Alika</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/as-it-was-harry-styles/">As It Was</a></b></td><td>Harry Styles</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/boy-with-luv-bts/">Boy with Luv</a></b></td><td>BTS featuring Halsey</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bring-me-to-life-evanescence/">Bring Me to Life</a></b></td><td>Evanescence</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/can-t-stop-the-feeling-justin-timberlake/">Can&#x27;t Stop the Feeling!</a></b></td><td>Justin Timberlake</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/danger-high-voltage-electric-six/">Danger! High Voltage</a></b></td><td>Electric Six</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/disco-inferno-trammps/">Disco Inferno</a></b></td><td>The Trammps</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/drivers-license-olivia-rodrigo/">Drivers License</a></b></td><td>Olivia Rodrigo</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/dynamite-bts/">Dynamite</a></b></td><td>BTS</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/good-ones-charli-xcx/">Good Ones</a></b></td><td>Charli XCX</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/heat-waves-glass-animals/">Heat Waves</a></b></td><td>Glass Animals</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-knew-you-were-trouble-taylor-swift/">I Knew You Were Trouble (Taylor&#x27;s Version)</a></b></td><td>Taylor Swift</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/if-you-wanna-party-just-dancers/">If You Wanna Party</a></b></td><td>The Just Dancers</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/jamais-lacher-michou/">Jamais Lâcher</a></b><small>France only</small></td><td>Michou</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/locked-out-of-heaven-bruno-mars/">Locked Out of Heaven</a></b></td><td>Bruno Mars</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/love-me-land-zara-larsson/">Love Me Land</a></b></td><td>Zara Larsson</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/magic-kylie-minogue/">Magic</a></b></td><td>Kylie Minogue</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/majesty-apashe/">Majesty</a></b></td><td>Apashe featuring Wasiu</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/million-dollar-baby-ava-max/">Million Dollar Baby</a></b></td><td>Ava Max</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/more-k-da/">More</a></b></td><td>K/DA featuring Madison Beer, (G)I-dle, Lexie Liu, Jaira Burns and Seraphine</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/numb-linkin-park/">Numb</a></b></td><td>Linkin Park</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/physical-dua-lipa/">Physical</a></b></td><td>Dua Lipa</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/playground-bea-miller/">Playground</a></b></td><td>Bea Miller</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/psycho-red-velvet/">Psycho</a></b></td><td>Red Velvet</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/radioactive-imagine-dragons/">Radioactive</a></b></td><td>Imagine Dragons</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/rather-be-clean-bandit/">Rather Be</a></b></td><td>Clean Bandit featuring Jess Glynne</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sissy-that-walk-rupaul/">Sissy That Walk</a></b></td><td>RuPaul</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/stay-kid-laroi/">Stay</a></b></td><td>The Kid Laroi and Justin Bieber</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sweet-but-psycho-ava-max/">Sweet but Psycho</a></b></td><td>Ava Max</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/telephone-lady-gaga/">Telephone</a></b></td><td>Lady Gaga featuring Beyoncé</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/therefore-i-am-billie-eilish/">Therefore I Am</a></b></td><td>Billie Eilish</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/top-of-the-world-shawn-mendes/">Top of the World</a></b></td><td>Shawn Mendes</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/toxic-britney-spears/">Toxic</a></b></td><td>Britney Spears</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/walking-on-sunshine-katrina/">Walking on Sunshine</a></b></td><td>Katrina and the Waves</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/wannabe-itzy/">Wannabe</a></b></td><td>Itzy</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/watch-out-for-this-major-lazer/">Watch Out for This (Bumaye)</a></b></td><td>Major Lazer featuring Busy Signal, The Flexican and FS Green</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/we-don-t-talk-about-bruno-cast-of-encanto/">We Don&#x27;t Talk About Bruno</a></b></td><td>Cast of Encanto</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/witch-apashe/">Witch</a></b></td><td>Apashe featuring Alina Pash</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/woman-doja-cat/">Woman</a></b></td><td>Doja Cat</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/wouldn-t-it-be-nice-beach-boys/">Wouldn&#x27;t It Be Nice</a></b></td><td>The Beach Boys</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/zooby-doo-tigermonkey/">Zooby Doo</a></b></td><td>Tigermonkey</td><td class=also></td></tr>
 </tbody></table>
 <nav class="pn" aria-label="Other games"><div><a href="../just-dance-2022/">← Just Dance 2022</a></div><div><a href="../just-dance-2024-edition/">Just Dance 2024 Edition →</a></div></nav>
 </div></main>

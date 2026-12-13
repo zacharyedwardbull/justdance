@@ -49,6 +49,15 @@ footer{font-size:14px;color:var(--soft)}
 footer a{color:inherit}
 .all{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
 @media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 14px}}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.pick span{display:block;color:var(--soft);font-size:14px;font-weight:700}
+.pick a{font:600 18px/1.25 Fredoka,sans-serif;color:var(--ink)}
+main h2{font-size:26px;margin:0 0 14px}
+td a{color:var(--ink)}
+.more{columns:2 260px;padding-left:18px;margin:0 0 32px}
+.more a{color:var(--ink);font-weight:700}
+.hint{color:var(--soft);font-size:15px;margin:0 0 32px}
 </style>
 </head>
 <body>
@@ -61,54 +70,54 @@ footer a{color:inherit}
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
-<tr><td><b>4x4</b></td><td>Miley Cyrus</td><td class=also></td></tr>
-<tr><td><b>Addicted to You</b></td><td>Avicii</td><td class=also></td></tr>
-<tr><td><b>Ain&#x27;t No Mountain High Enough</b></td><td>Marvin Gaye and Tammi Terrell</td><td class=also></td></tr>
-<tr><td><b>Bad Romance</b></td><td>Lady Gaga</td><td class=also></td></tr>
-<tr><td><b>Bailando</b></td><td>Enrique Iglesias featuring Descemer Bueno and Gente de Zona</td><td class=also></td></tr>
-<tr><td><b>Bang Bang</b></td><td>Jessie J, Ariana Grande and Nicki Minaj</td><td class=also></td></tr>
-<tr><td><b>Best Song Ever</b></td><td>One Direction</td><td class=also></td></tr>
-<tr><td><b>Birthday</b></td><td>Katy Perry</td><td class=also></td></tr>
-<tr><td><b>Black Widow</b></td><td>Iggy Azalea featuring Rita Ora</td><td class=also></td></tr>
-<tr><td><b>Built for This</b></td><td>Becky G</td><td class=also></td></tr>
-<tr><td><b>Burn</b></td><td>Ellie Goulding</td><td class=also></td></tr>
-<tr><td><b>Dancing Diva</b><small>China only</small></td><td>Jolin Tsai</td><td class=also></td></tr>
-<tr><td><b>Dark Horse</b></td><td>Katy Perry</td><td class=also></td></tr>
-<tr><td><b>Diamonds</b></td><td>Rihanna</td><td class=also></td></tr>
-<tr><td><b>Don&#x27;t Worry, Be Happy</b></td><td>Bobby McFerrin</td><td class=also></td></tr>
-<tr><td><b>Epic Sirtaki</b></td><td>Zorba the Greek</td><td class=also></td></tr>
-<tr><td><b>Fatima</b></td><td>Cheb Salama</td><td class=also></td></tr>
-<tr><td><b>Get Low</b></td><td>Dillon Francis and DJ Snake</td><td class=also></td></tr>
-<tr><td><b>Happy</b></td><td>Pharrell Williams</td><td class=also></td></tr>
-<tr><td><b>High Light, High Life</b><small>China only</small></td><td>Eason Chan</td><td class=also></td></tr>
-<tr><td><b>Holding Out for a Hero</b></td><td>Bonnie Tyler</td><td class=also></td></tr>
-<tr><td><b>I Love It</b></td><td>Icona Pop featuring Charli XCX</td><td class=also></td></tr>
-<tr><td><b>It&#x27;s My Birthday</b></td><td>will.i.am and Cody Wise</td><td class=also></td></tr>
-<tr><td><b>Let It Go</b></td><td>Idina Menzel</td><td class=also></td></tr>
-<tr><td><b>Little Apple</b><small>China only</small></td><td>Chopstick Brothers</td><td class=also></td></tr>
-<tr><td><b>Love Is All</b></td><td>Roger Glover</td><td class=also></td></tr>
-<tr><td><b>Love Me Again</b></td><td>John Newman</td><td class=also></td></tr>
-<tr><td><b>Macarena (Bayside Boys Remix)</b></td><td>Los del Río</td><td class=also></td></tr>
-<tr><td><b>Mahna Mahna</b></td><td>Piero Umiliani</td><td class=also></td></tr>
-<tr><td><b>Maps</b></td><td>Maroon 5</td><td class=also></td></tr>
-<tr><td><b>Me and My Broken Heart</b></td><td>Rixton</td><td class=also></td></tr>
-<tr><td><b>Movement Is Happiness (Find Your Thing)</b><small>unlockable in PAL regions</small></td><td>Avishay Goren and Yossi Cohen</td><td class=also></td></tr>
-<tr><td><b>Never Can Say Goodbye</b></td><td>Gloria Gaynor</td><td class=also></td></tr>
-<tr><td><b>Nitro Bot</b><small>Ubisoft Club reward</small></td><td>Sentai Express</td><td class=also><a href="../just-dance-2014/" style="background:#d4145a">Just Dance 2014</a></td></tr>
-<tr><td><b>Only You (and You Alone)</b></td><td>The Platters</td><td class=also></td></tr>
-<tr><td><b>Papaoutai</b><small>PAL only</small></td><td>Stromae</td><td class=also></td></tr>
-<tr><td><b>Problem</b></td><td>Ariana Grande featuring Iggy Azalea and Big Sean</td><td class=also></td></tr>
-<tr><td><b>She Looks So Perfect</b></td><td>5 Seconds of Summer</td><td class=also></td></tr>
-<tr><td><b>Speedy Gonzales</b></td><td>Pat Boone</td><td class=also></td></tr>
-<tr><td><b>Summer</b></td><td>Calvin Harris</td><td class=also></td></tr>
-<tr><td><b>Tetris</b></td><td>Hirokazu Tanaka</td><td class=also></td></tr>
-<tr><td><b>The Fox (What Does the Fox Say?)</b></td><td>Ylvis</td><td class=also></td></tr>
-<tr><td><b>Till I Find You</b><small>NTSC only</small></td><td>Austin Mahone</td><td class=also></td></tr>
-<tr><td><b>Us Under the Sunshine</b><small>China only</small></td><td>Wanting Qu</td><td class=also></td></tr>
-<tr><td><b>Walk This Way</b></td><td>Run-DMC and Aerosmith</td><td class=also></td></tr>
-<tr><td><b>Xmas Tree</b></td><td>Bollywood Santa</td><td class=also></td></tr>
-<tr><td><b>You Spin Me Round (Like a Record)</b></td><td>Dead or Alive</td><td class=also></td></tr>
-<tr><td><b>You&#x27;re on My Mind</b></td><td>Imposs featuring J. Perry</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/4x4-miley-cyrus/">4x4</a></b></td><td>Miley Cyrus</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/addicted-to-you-avicii/">Addicted to You</a></b></td><td>Avicii</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/ain-t-no-mountain-high-enough-marvin-gaye/">Ain&#x27;t No Mountain High Enough</a></b></td><td>Marvin Gaye and Tammi Terrell</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bad-romance-lady-gaga/">Bad Romance</a></b></td><td>Lady Gaga</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bailando-enrique-iglesias/">Bailando</a></b></td><td>Enrique Iglesias featuring Descemer Bueno and Gente de Zona</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bang-bang-jessie-j/">Bang Bang</a></b></td><td>Jessie J, Ariana Grande and Nicki Minaj</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/best-song-ever-one-direction/">Best Song Ever</a></b></td><td>One Direction</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/birthday-katy-perry/">Birthday</a></b></td><td>Katy Perry</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/black-widow-iggy-azalea/">Black Widow</a></b></td><td>Iggy Azalea featuring Rita Ora</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/built-for-this-becky-g/">Built for This</a></b></td><td>Becky G</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/burn-ellie-goulding/">Burn</a></b></td><td>Ellie Goulding</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/dancing-diva-jolin-tsai/">Dancing Diva</a></b><small>China only</small></td><td>Jolin Tsai</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/dark-horse-katy-perry/">Dark Horse</a></b></td><td>Katy Perry</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/diamonds-rihanna/">Diamonds</a></b></td><td>Rihanna</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/don-t-worry-be-happy-bobby-mcferrin/">Don&#x27;t Worry, Be Happy</a></b></td><td>Bobby McFerrin</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/epic-sirtaki-zorba-the-greek/">Epic Sirtaki</a></b></td><td>Zorba the Greek</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/fatima-cheb-salama/">Fatima</a></b></td><td>Cheb Salama</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/get-low-dillon-francis/">Get Low</a></b></td><td>Dillon Francis and DJ Snake</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/happy-pharrell-williams/">Happy</a></b></td><td>Pharrell Williams</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/high-light-high-life-eason-chan/">High Light, High Life</a></b><small>China only</small></td><td>Eason Chan</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/holding-out-for-a-hero-bonnie-tyler/">Holding Out for a Hero</a></b></td><td>Bonnie Tyler</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-love-it-icona-pop/">I Love It</a></b></td><td>Icona Pop featuring Charli XCX</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/it-s-my-birthday-will-i-am/">It&#x27;s My Birthday</a></b></td><td>will.i.am and Cody Wise</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/let-it-go-idina-menzel/">Let It Go</a></b></td><td>Idina Menzel</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/little-apple-chopstick-brothers/">Little Apple</a></b><small>China only</small></td><td>Chopstick Brothers</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/love-is-all-roger-glover/">Love Is All</a></b></td><td>Roger Glover</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/love-me-again-john-newman/">Love Me Again</a></b></td><td>John Newman</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/macarena-los-del-rio/">Macarena (Bayside Boys Remix)</a></b></td><td>Los del Río</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/mahna-mahna-piero-umiliani/">Mahna Mahna</a></b></td><td>Piero Umiliani</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/maps-maroon-5/">Maps</a></b></td><td>Maroon 5</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/me-and-my-broken-heart-rixton/">Me and My Broken Heart</a></b></td><td>Rixton</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/movement-is-happiness-avishay-goren/">Movement Is Happiness (Find Your Thing)</a></b><small>unlockable in PAL regions</small></td><td>Avishay Goren and Yossi Cohen</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/never-can-say-goodbye-gloria-gaynor/">Never Can Say Goodbye</a></b></td><td>Gloria Gaynor</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/nitro-bot-sentai-express/">Nitro Bot</a></b><small>Ubisoft Club reward</small></td><td>Sentai Express</td><td class=also><a href="../just-dance-2014/" style="background:#d4145a">Just Dance 2014</a></td></tr>
+<tr><td><b><a href="../songs/only-you-platters/">Only You (and You Alone)</a></b></td><td>The Platters</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/papaoutai-stromae/">Papaoutai</a></b><small>PAL only</small></td><td>Stromae</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/problem-ariana-grande/">Problem</a></b></td><td>Ariana Grande featuring Iggy Azalea and Big Sean</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/she-looks-so-perfect-5-seconds-of-summer/">She Looks So Perfect</a></b></td><td>5 Seconds of Summer</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/speedy-gonzales-pat-boone/">Speedy Gonzales</a></b></td><td>Pat Boone</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/summer-calvin-harris/">Summer</a></b></td><td>Calvin Harris</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/tetris-hirokazu-tanaka/">Tetris</a></b></td><td>Hirokazu Tanaka</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/the-fox-ylvis/">The Fox (What Does the Fox Say?)</a></b></td><td>Ylvis</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/till-i-find-you-austin-mahone/">Till I Find You</a></b><small>NTSC only</small></td><td>Austin Mahone</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/us-under-the-sunshine-wanting-qu/">Us Under the Sunshine</a></b><small>China only</small></td><td>Wanting Qu</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/walk-this-way-run-dmc/">Walk This Way</a></b></td><td>Run-DMC and Aerosmith</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/xmas-tree-bollywood-santa/">Xmas Tree</a></b></td><td>Bollywood Santa</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/you-spin-me-round-dead-or-alive/">You Spin Me Round (Like a Record)</a></b></td><td>Dead or Alive</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/you-re-on-my-mind-imposs/">You&#x27;re on My Mind</a></b></td><td>Imposs featuring J. Perry</td><td class=also></td></tr>
 </tbody></table>
 <nav class="pn" aria-label="Other games"><div><a href="../just-dance-2014/">← Just Dance 2014</a></div><div><a href="../just-dance-2016/">Just Dance 2016 →</a></div></nav>
 </div></main>

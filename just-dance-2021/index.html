@@ -49,6 +49,15 @@ footer{font-size:14px;color:var(--soft)}
 footer a{color:inherit}
 .all{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
 @media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 14px}}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.pick span{display:block;color:var(--soft);font-size:14px;font-weight:700}
+.pick a{font:600 18px/1.25 Fredoka,sans-serif;color:var(--ink)}
+main h2{font-size:26px;margin:0 0 14px}
+td a{color:var(--ink)}
+.more{columns:2 260px;padding-left:18px;margin:0 0 32px}
+.more a{color:var(--ink);font-weight:700}
+.hint{color:var(--soft);font-size:15px;margin:0 0 32px}
 </style>
 </head>
 <body>
@@ -61,47 +70,47 @@ footer a{color:inherit}
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
-<tr><td><b>Adore You</b></td><td>Harry Styles</td><td class=also></td></tr>
-<tr><td><b>Alexandrie Alexandra</b></td><td>Claude François</td><td class=also></td></tr>
-<tr><td><b>All the Good Girls Go to Hell</b></td><td>Billie Eilish</td><td class=also></td></tr>
-<tr><td><b>Bailando</b></td><td>Paradisio featuring DJ Patrick Samoy</td><td class=also></td></tr>
-<tr><td><b>Blinding Lights</b></td><td>The Weeknd</td><td class=also></td></tr>
-<tr><td><b>Boy, You Can Keep It</b></td><td>Alex Newell</td><td class=also></td></tr>
-<tr><td><b>Buscando</b></td><td>GTA and Jenn Morel</td><td class=also></td></tr>
-<tr><td><b>Dance Monkey</b></td><td>Tones and I</td><td class=also></td></tr>
-<tr><td><b>Dibby Dibby Sound</b></td><td>DJ Fresh vs. Jay Fay featuring Ms. Dynamite</td><td class=also></td></tr>
-<tr><td><b>Don&#x27;t Start Now</b></td><td>Dua Lipa</td><td class=also></td></tr>
-<tr><td><b>Feel Special</b></td><td>Twice</td><td class=also></td></tr>
-<tr><td><b>Georgia</b></td><td>Tiggs Da Author</td><td class=also></td></tr>
-<tr><td><b>Get Get Down</b></td><td>Paul Johnson</td><td class=also></td></tr>
-<tr><td><b>Heat Seeker</b></td><td>Dreamers</td><td class=also></td></tr>
-<tr><td><b>Ice Cream</b></td><td>Blackpink and Selena Gomez</td><td class=also></td></tr>
-<tr><td><b>In the Navy</b></td><td>Village People</td><td class=also></td></tr>
-<tr><td><b>Jooneh Khodet</b></td><td>Black Cats</td><td class=also></td></tr>
-<tr><td><b>Juice</b></td><td>Lizzo</td><td class=also></td></tr>
-<tr><td><b>Kick It</b></td><td>NCT 127</td><td class=also></td></tr>
-<tr><td><b>Kulikitaka</b></td><td>Toño Rosario</td><td class=also></td></tr>
-<tr><td><b>Lacrimosa</b></td><td>Apashe</td><td class=also></td></tr>
-<tr><td><b>Magenta Riddim</b></td><td>DJ Snake</td><td class=also></td></tr>
-<tr><td><b>Paca Dance</b></td><td>The Just Dance Band</td><td class=also></td></tr>
-<tr><td><b>Que Tire Pa Lante</b></td><td>Daddy Yankee</td><td class=also></td></tr>
-<tr><td><b>Rain on Me</b></td><td>Lady Gaga and Ariana Grande</td><td class=also></td></tr>
-<tr><td><b>Rare</b></td><td>Selena Gomez</td><td class=also></td></tr>
-<tr><td><b>Runaway (U &amp; I)</b></td><td>Galantis</td><td class=also></td></tr>
-<tr><td><b>Samba de Janeiro</b></td><td>Bellini</td><td class=also></td></tr>
-<tr><td><b>Say So</b></td><td>Doja Cat</td><td class=also></td></tr>
-<tr><td><b>Señorita</b></td><td>Shawn Mendes and Camila Cabello</td><td class=also></td></tr>
-<tr><td><b>Temperature</b></td><td>Sean Paul</td><td class=also></td></tr>
-<tr><td><b>The Other Side</b></td><td>SZA and Justin Timberlake</td><td class=also></td></tr>
-<tr><td><b>The Weekend</b></td><td>Michael Gray</td><td class=also></td></tr>
-<tr><td><b>Till the World Ends</b></td><td>Britney Spears</td><td class=also></td></tr>
-<tr><td><b>Uno</b></td><td>Little Big</td><td class=also></td></tr>
-<tr><td><b>Volar</b></td><td>Lele Pons featuring Susan Díaz and Victor Cardenas</td><td class=also></td></tr>
-<tr><td><b>Without Me</b></td><td>Eminem</td><td class=also></td></tr>
-<tr><td><b>Yameen Yasar</b></td><td>DJ Absi</td><td class=also></td></tr>
-<tr><td><b>Yo Le Llego</b></td><td>J Balvin and Bad Bunny</td><td class=also></td></tr>
-<tr><td><b>You&#x27;ve Got a Friend in Me</b></td><td>Randy Newman</td><td class=also></td></tr>
-<tr><td><b>Zenit</b></td><td>Onuka</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/adore-you-harry-styles/">Adore You</a></b></td><td>Harry Styles</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/alexandrie-alexandra-claude-francois/">Alexandrie Alexandra</a></b></td><td>Claude François</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/all-the-good-girls-go-to-hell-billie-eilish/">All the Good Girls Go to Hell</a></b></td><td>Billie Eilish</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bailando-paradisio/">Bailando</a></b></td><td>Paradisio featuring DJ Patrick Samoy</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/blinding-lights-weeknd/">Blinding Lights</a></b></td><td>The Weeknd</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/boy-you-can-keep-it-alex-newell/">Boy, You Can Keep It</a></b></td><td>Alex Newell</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/buscando-gta/">Buscando</a></b></td><td>GTA and Jenn Morel</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/dance-monkey-tones/">Dance Monkey</a></b></td><td>Tones and I</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/dibby-dibby-sound-dj-fresh/">Dibby Dibby Sound</a></b></td><td>DJ Fresh vs. Jay Fay featuring Ms. Dynamite</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/don-t-start-now-dua-lipa/">Don&#x27;t Start Now</a></b></td><td>Dua Lipa</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/feel-special-twice/">Feel Special</a></b></td><td>Twice</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/georgia-tiggs-da-author/">Georgia</a></b></td><td>Tiggs Da Author</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/get-get-down-paul-johnson/">Get Get Down</a></b></td><td>Paul Johnson</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/heat-seeker-dreamers/">Heat Seeker</a></b></td><td>Dreamers</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/ice-cream-blackpink/">Ice Cream</a></b></td><td>Blackpink and Selena Gomez</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/in-the-navy-village-people/">In the Navy</a></b></td><td>Village People</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/jooneh-khodet-black-cats/">Jooneh Khodet</a></b></td><td>Black Cats</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/juice-lizzo/">Juice</a></b></td><td>Lizzo</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/kick-it-nct-127/">Kick It</a></b></td><td>NCT 127</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/kulikitaka-tono-rosario/">Kulikitaka</a></b></td><td>Toño Rosario</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/lacrimosa-apashe/">Lacrimosa</a></b></td><td>Apashe</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/magenta-riddim-dj-snake/">Magenta Riddim</a></b></td><td>DJ Snake</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/paca-dance-just-dance-band/">Paca Dance</a></b></td><td>The Just Dance Band</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/que-tire-pa-lante-daddy-yankee/">Que Tire Pa Lante</a></b></td><td>Daddy Yankee</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/rain-on-me-lady-gaga/">Rain on Me</a></b></td><td>Lady Gaga and Ariana Grande</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/rare-selena-gomez/">Rare</a></b></td><td>Selena Gomez</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/runaway-galantis/">Runaway (U &amp; I)</a></b></td><td>Galantis</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/samba-de-janeiro-bellini/">Samba de Janeiro</a></b></td><td>Bellini</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/say-so-doja-cat/">Say So</a></b></td><td>Doja Cat</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/senorita-shawn-mendes/">Señorita</a></b></td><td>Shawn Mendes and Camila Cabello</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/temperature-sean-paul/">Temperature</a></b></td><td>Sean Paul</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/the-other-side-sza/">The Other Side</a></b></td><td>SZA and Justin Timberlake</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/the-weekend-michael-gray/">The Weekend</a></b></td><td>Michael Gray</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/till-the-world-ends-britney-spears/">Till the World Ends</a></b></td><td>Britney Spears</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/uno-little-big/">Uno</a></b></td><td>Little Big</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/volar-lele-pons/">Volar</a></b></td><td>Lele Pons featuring Susan Díaz and Victor Cardenas</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/without-me-eminem/">Without Me</a></b></td><td>Eminem</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/yameen-yasar-dj-absi/">Yameen Yasar</a></b></td><td>DJ Absi</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/yo-le-llego-j-balvin/">Yo Le Llego</a></b></td><td>J Balvin and Bad Bunny</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/you-ve-got-a-friend-in-me-randy-newman/">You&#x27;ve Got a Friend in Me</a></b></td><td>Randy Newman</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/zenit-onuka/">Zenit</a></b></td><td>Onuka</td><td class=also></td></tr>
 </tbody></table>
 <nav class="pn" aria-label="Other games"><div><a href="../just-dance-2020/">← Just Dance 2020</a></div><div><a href="../just-dance-2022/">Just Dance 2022 →</a></div></nav>
 </div></main>

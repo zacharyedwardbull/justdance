@@ -46,6 +46,7 @@ header p{margin:10px 0 22px;font-size:17px;max-width:40em}
 #list{display:grid;gap:8px}
 .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
 .row b{font-size:17px;display:block}
+.row b a{color:inherit;text-decoration:none}.row b a:hover{text-decoration:underline}
 .row .ar{color:var(--soft);font-size:15px}
 .games{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
 .g{display:inline-flex;flex-direction:column;align-items:flex-start;padding:5px 11px;border-radius:10px;font:600 14px/1.25 Fredoka,sans-serif;color:#fff;cursor:pointer;border:0}
@@ -898,8 +899,10 @@ const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const lead=a=>fold(a).split(/ featuring | feat\. | and | vs\. |, | & /)[0].replace(/^the /,'').trim();
 const key=(t,a)=>fold(t).replace(/\(.*?\)/g,'').replace(/[^a-z0-9]/g,'')+'|'+lead(a);
+const slug=x=>fold(x).replace(/\$/g,'s').replace(/ł/g,'l').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+const songSlug=(t,a)=>slug(t.replace(/\(.*?\)/g,''))+'-'+slug(lead(a));
 const songs=new Map();
-for(const g of G){for(const l of g.t.split('\n')){const m=l.match(/^(.*?) \| (.*?)(?: \[(.*)\])?$/);if(!m)continue;const[,t,a,n]=m;const k=key(t,a);if(!songs.has(k))songs.set(k,{t,a,f:fold(t+' '+a),gs:[]});songs.get(k).gs.push({g,n:n||''})}}
+for(const g of G){for(const l of g.t.split('\n')){const m=l.match(/^(.*?) \| (.*?)(?: \[(.*)\])?$/);if(!m)continue;const[,t,a,n]=m;const k=key(t,a);if(!songs.has(k))songs.set(k,{t,a,u:songSlug(t,a),f:fold(t+' '+a),gs:[]});songs.get(k).gs.push({g,n:n||''})}}
 const all=[...songs.values()].sort((x,y)=>fold(x.t).replace(/^[^a-z0-9]+/,'').localeCompare(fold(y.t).replace(/^[^a-z0-9]+/,'')));
 let st={q:'',p:'all',game:null};
 try{const s=JSON.parse(localStorage.getItem('jdf')||'{}');if(s.p&&PLATS.some(x=>x[0]===s.p))st.p=s.p}catch(e){}
@@ -915,7 +918,7 @@ function render(){
     if(st.game){if(!gs.some(x=>x.g.id===st.game))continue}
     if(!gs.length)continue;
     gs=[...gs].sort((a,b)=>b.g.year-a.g.year);
-    rows.push(`<div class="row"><div><b>${hl(s.t,terms)}</b><span class="ar">${hl(s.a,terms)}</span></div><div class="games">${gs.map(x=>`<button class="g" style="background:${x.g.c}" data-g="${x.g.id}" title="Show the ${esc(x.g.name)} tracklist">${esc(x.g.name)}${x.n?`<small>${esc(x.n)}</small>`:''}</button>`).join('')}</div></div>`);
+    rows.push(`<div class="row"><div><b><a href="songs/${s.u}/">${hl(s.t,terms)}</a></b><span class="ar">${hl(s.a,terms)}</span></div><div class="games">${gs.map(x=>`<button class="g" style="background:${x.g.c}" data-g="${x.g.id}" title="Show the ${esc(x.g.name)} tracklist">${esc(x.g.name)}${x.n?`<small>${esc(x.n)}</small>`:''}</button>`).join('')}</div></div>`);
   }
   const gm=st.game&&G.find(g=>g.id===st.game);
   const pl=st.p==='all'?'':` on ${PLATS.find(x=>x[0]===st.p)[1]}`;

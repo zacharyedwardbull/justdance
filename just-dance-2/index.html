@@ -49,6 +49,15 @@ footer{font-size:14px;color:var(--soft)}
 footer a{color:inherit}
 .all{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
 @media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 14px}}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.pick span{display:block;color:var(--soft);font-size:14px;font-weight:700}
+.pick a{font:600 18px/1.25 Fredoka,sans-serif;color:var(--ink)}
+main h2{font-size:26px;margin:0 0 14px}
+td a{color:var(--ink)}
+.more{columns:2 260px;padding-left:18px;margin:0 0 32px}
+.more a{color:var(--ink);font-weight:700}
+.hint{color:var(--soft);font-size:15px;margin:0 0 32px}
 </style>
 </head>
 <body>
@@ -61,54 +70,54 @@ footer a{color:inherit}
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
-<tr><td><b>A-Punk</b></td><td>Vampire Weekend</td><td class=also></td></tr>
-<tr><td><b>Alright</b></td><td>Supergrass</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Baby Girl</b></td><td>Reggaeton</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Big Girl (You Are Beautiful)</b></td><td>Mika</td><td class=also></td></tr>
-<tr><td><b>Body Movin&#x27; (Fatboy Slim Remix)</b></td><td>Beastie Boys</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Call Me</b></td><td>Blondie</td><td class=also></td></tr>
-<tr><td><b>Cheesy Cha Cha</b><small>Warm-up only</small></td><td>Christian Padovan, Stéphane Huguenin &amp; Yves Sanna</td><td class=also></td></tr>
-<tr><td><b>Cosmic Girl</b></td><td>Jamiroquai</td><td class=also></td></tr>
-<tr><td><b>Crazy in Love</b></td><td>Beyoncé featuring Jay-Z</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>D.A.N.C.E.</b></td><td>Justice</td><td class=also></td></tr>
-<tr><td><b>Dagomba</b></td><td>Sorcerer</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Funkytown</b><small>Best Buy edition only</small></td><td>Lipps Inc.</td><td class=also></td></tr>
-<tr><td><b>Girlfriend</b></td><td>Avril Lavigne</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Hey Ya!</b></td><td>Outkast</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Holiday</b></td><td>Madonna</td><td class=also></td></tr>
-<tr><td><b>Hot Stuff</b></td><td>Donna Summer</td><td class=also></td></tr>
-<tr><td><b>I Got You (I Feel Good)</b></td><td>James Brown</td><td class=also></td></tr>
-<tr><td><b>I Want You Back</b></td><td>The Jackson 5</td><td class=also></td></tr>
-<tr><td><b>Idealistic</b></td><td>Digitalism</td><td class=also></td></tr>
-<tr><td><b>Iko Iko</b></td><td>Mardi Gras</td><td class=also></td></tr>
-<tr><td><b>It&#x27;s Raining Men</b></td><td>The Weather Girls</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Jai Ho! (You Are My Destiny)</b><small>Best Buy edition only</small></td><td>A. R. Rahman and The Pussycat Dolls</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Jump</b></td><td>Kris Kross</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Jump in the Line</b></td><td>Harry Belafonte</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Jungle Boogie</b></td><td>Kool &amp; the Gang</td><td class=also></td></tr>
-<tr><td><b>Katti Kalandal</b></td><td>Tony Tape, Veilumuth Chitralekha</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Monster Mash</b></td><td>Bobby &quot;Boris&quot; Pickett</td><td class=also></td></tr>
-<tr><td><b>Move Your Feet</b></td><td>Junior Senior</td><td class=also></td></tr>
-<tr><td><b>Mugsy Baloney</b></td><td>Charleston</td><td class=also></td></tr>
-<tr><td><b>Proud Mary</b></td><td>Ike and Tina Turner</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Rasputin</b></td><td>Boney M.</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Rockafeller Skank</b></td><td>Fatboy Slim</td><td class=also></td></tr>
-<tr><td><b>S.O.S.</b></td><td>Rihanna</td><td class=also></td></tr>
-<tr><td><b>Satisfaction (Isak Original Extended)</b></td><td>Benny Benassi presents The Biz</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Should I Stay or Should I Go</b><small>Best Buy edition only</small></td><td>The Clash</td><td class=also></td></tr>
-<tr><td><b>Soul Bossa Nova</b></td><td>Quincy Jones &amp; His Orchestra</td><td class=also></td></tr>
-<tr><td><b>Sway (Quien Será)</b></td><td>Michael Bublé</td><td class=also></td></tr>
-<tr><td><b>Sympathy for the Devil (Fatboy Slim Remix)</b></td><td>The Rolling Stones</td><td class=also></td></tr>
-<tr><td><b>Take Me Out</b></td><td>Franz Ferdinand</td><td class=also></td></tr>
-<tr><td><b>That&#x27;s Not My Name</b></td><td>The Ting Tings</td><td class=also></td></tr>
-<tr><td><b>The Power</b></td><td>Snap!</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>The Shoop Shoop Song (It&#x27;s in His Kiss)</b></td><td>Cher</td><td class=also></td></tr>
-<tr><td><b>TiK ToK</b></td><td>Ke$ha</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Toxic</b></td><td>Britney Spears</td><td class=also><a href="../just-dance-2023-edition/" style="background:#4361ee">Just Dance 2023 Edition</a><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Viva Las Vegas</b></td><td>Elvis Presley</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
-<tr><td><b>Wake Me Up Before You Go-Go</b></td><td>Wham!</td><td class=also></td></tr>
-<tr><td><b>Walk Like an Egyptian</b></td><td>The Bangles</td><td class=also></td></tr>
-<tr><td><b>When I Grow Up</b></td><td>The Pussycat Dolls</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/a-punk-vampire-weekend/">A-Punk</a></b></td><td>Vampire Weekend</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/alright-supergrass/">Alright</a></b></td><td>Supergrass</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/baby-girl-reggaeton/">Baby Girl</a></b></td><td>Reggaeton</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/big-girl-mika/">Big Girl (You Are Beautiful)</a></b></td><td>Mika</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/body-movin-beastie-boys/">Body Movin&#x27; (Fatboy Slim Remix)</a></b></td><td>Beastie Boys</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/call-me-blondie/">Call Me</a></b></td><td>Blondie</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/cheesy-cha-cha-christian-padovan/">Cheesy Cha Cha</a></b><small>Warm-up only</small></td><td>Christian Padovan, Stéphane Huguenin &amp; Yves Sanna</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/cosmic-girl-jamiroquai/">Cosmic Girl</a></b></td><td>Jamiroquai</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/crazy-in-love-beyonce/">Crazy in Love</a></b></td><td>Beyoncé featuring Jay-Z</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/d-a-n-c-e-justice/">D.A.N.C.E.</a></b></td><td>Justice</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/dagomba-sorcerer/">Dagomba</a></b></td><td>Sorcerer</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/funkytown-lipps-inc/">Funkytown</a></b><small>Best Buy edition only</small></td><td>Lipps Inc.</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/girlfriend-avril-lavigne/">Girlfriend</a></b></td><td>Avril Lavigne</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/hey-ya-outkast/">Hey Ya!</a></b></td><td>Outkast</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/holiday-madonna/">Holiday</a></b></td><td>Madonna</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/hot-stuff-donna-summer/">Hot Stuff</a></b></td><td>Donna Summer</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-got-you-james-brown/">I Got You (I Feel Good)</a></b></td><td>James Brown</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-want-you-back-jackson-5/">I Want You Back</a></b></td><td>The Jackson 5</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/idealistic-digitalism/">Idealistic</a></b></td><td>Digitalism</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/iko-iko-mardi-gras/">Iko Iko</a></b></td><td>Mardi Gras</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/it-s-raining-men-weather-girls/">It&#x27;s Raining Men</a></b></td><td>The Weather Girls</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/jai-ho-a-r-rahman/">Jai Ho! (You Are My Destiny)</a></b><small>Best Buy edition only</small></td><td>A. R. Rahman and The Pussycat Dolls</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/jump-kris-kross/">Jump</a></b></td><td>Kris Kross</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/jump-in-the-line-harry-belafonte/">Jump in the Line</a></b></td><td>Harry Belafonte</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/jungle-boogie-kool/">Jungle Boogie</a></b></td><td>Kool &amp; the Gang</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/katti-kalandal-tony-tape/">Katti Kalandal</a></b></td><td>Tony Tape, Veilumuth Chitralekha</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/monster-mash-bobby-boris-pickett/">Monster Mash</a></b></td><td>Bobby &quot;Boris&quot; Pickett</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/move-your-feet-junior-senior/">Move Your Feet</a></b></td><td>Junior Senior</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/mugsy-baloney-charleston/">Mugsy Baloney</a></b></td><td>Charleston</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/proud-mary-ike/">Proud Mary</a></b></td><td>Ike and Tina Turner</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/rasputin-boney-m/">Rasputin</a></b></td><td>Boney M.</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/rockafeller-skank-fatboy-slim/">Rockafeller Skank</a></b></td><td>Fatboy Slim</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/s-o-s-rihanna/">S.O.S.</a></b></td><td>Rihanna</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/satisfaction-benny-benassi-presents-the-biz/">Satisfaction (Isak Original Extended)</a></b></td><td>Benny Benassi presents The Biz</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/should-i-stay-or-should-i-go-clash/">Should I Stay or Should I Go</a></b><small>Best Buy edition only</small></td><td>The Clash</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/soul-bossa-nova-quincy-jones/">Soul Bossa Nova</a></b></td><td>Quincy Jones &amp; His Orchestra</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sway-michael-buble/">Sway (Quien Será)</a></b></td><td>Michael Bublé</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sympathy-for-the-devil-rolling-stones/">Sympathy for the Devil (Fatboy Slim Remix)</a></b></td><td>The Rolling Stones</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/take-me-out-franz-ferdinand/">Take Me Out</a></b></td><td>Franz Ferdinand</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/that-s-not-my-name-ting-tings/">That&#x27;s Not My Name</a></b></td><td>The Ting Tings</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/the-power-snap/">The Power</a></b></td><td>Snap!</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/the-shoop-shoop-song-cher/">The Shoop Shoop Song (It&#x27;s in His Kiss)</a></b></td><td>Cher</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/tik-tok-kesha/">TiK ToK</a></b></td><td>Ke$ha</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/toxic-britney-spears/">Toxic</a></b></td><td>Britney Spears</td><td class=also><a href="../just-dance-2023-edition/" style="background:#4361ee">Just Dance 2023 Edition</a><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/viva-las-vegas-elvis-presley/">Viva Las Vegas</a></b></td><td>Elvis Presley</td><td class=also><a href="../just-dance-greatest-hits/" style="background:#00a37a">Just Dance: Greatest Hits</a></td></tr>
+<tr><td><b><a href="../songs/wake-me-up-before-you-go-go-wham/">Wake Me Up Before You Go-Go</a></b></td><td>Wham!</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/walk-like-an-egyptian-bangles/">Walk Like an Egyptian</a></b></td><td>The Bangles</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/when-i-grow-up-pussycat-dolls/">When I Grow Up</a></b></td><td>The Pussycat Dolls</td><td class=also></td></tr>
 </tbody></table>
 <nav class="pn" aria-label="Other games"><div><a href="../just-dance-1/">← Just Dance</a></div><div><a href="../just-dance-3/">Just Dance 3 →</a></div></nav>
 </div></main>

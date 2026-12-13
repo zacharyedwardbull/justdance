@@ -49,6 +49,15 @@ footer{font-size:14px;color:var(--soft)}
 footer a{color:inherit}
 .all{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
 @media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 14px}}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.pick span{display:block;color:var(--soft);font-size:14px;font-weight:700}
+.pick a{font:600 18px/1.25 Fredoka,sans-serif;color:var(--ink)}
+main h2{font-size:26px;margin:0 0 14px}
+td a{color:var(--ink)}
+.more{columns:2 260px;padding-left:18px;margin:0 0 32px}
+.more a{color:var(--ink);font-weight:700}
+.hint{color:var(--soft);font-size:15px;margin:0 0 32px}
 </style>
 </head>
 <body>
@@ -61,46 +70,46 @@ footer a{color:inherit}
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
-<tr><td><b>Abracadabra</b></td><td>Lady Gaga</td><td class=also></td></tr>
-<tr><td><b>All Star</b></td><td>Smash Mouth</td><td class=also></td></tr>
-<tr><td><b>Anxiety</b></td><td>Doechii</td><td class=also></td></tr>
-<tr><td><b>APT.</b></td><td>Rosé and Bruno Mars</td><td class=also></td></tr>
-<tr><td><b>Azizam</b></td><td>Ed Sheeran</td><td class=also></td></tr>
-<tr><td><b>Big Bad Frog</b></td><td>Austin &amp; Colin</td><td class=also></td></tr>
-<tr><td><b>Bluey Medley</b></td><td>Bluey</td><td class=also></td></tr>
-<tr><td><b>Born to Be Alive (Reborn Version)</b></td><td>Patrick Hernandez</td><td class=also></td></tr>
-<tr><td><b>Chichika</b></td><td>MariaDennis featuring Metamami</td><td class=also></td></tr>
-<tr><td><b>Counting Stars</b></td><td>OneRepublic</td><td class=also></td></tr>
-<tr><td><b>Cry Baby</b></td><td>Melanie Martinez</td><td class=also></td></tr>
-<tr><td><b>Don Raja</b></td><td>Su Real and Distort</td><td class=also></td></tr>
-<tr><td><b>Don&#x27;t Go Breaking My Heart</b></td><td>Elton John and Kiki Dee</td><td class=also></td></tr>
-<tr><td><b>Drip</b></td><td>Babymonster</td><td class=also></td></tr>
-<tr><td><b>Feather</b></td><td>Sabrina Carpenter</td><td class=also></td></tr>
-<tr><td><b>Girls Just Want to Have Fun</b></td><td>Cyndi Lauper</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
-<tr><td><b>Good Girls</b></td><td>Zanillya and Humphrey Dennis</td><td class=also></td></tr>
-<tr><td><b>Good Luck, Babe!</b></td><td>Chappell Roan</td><td class=also></td></tr>
-<tr><td><b>Houdini</b></td><td>Dua Lipa</td><td class=also></td></tr>
-<tr><td><b>Hung Up</b></td><td>Madonna</td><td class=also></td></tr>
-<tr><td><b>I Had Some Help</b></td><td>Post Malone featuring Morgan Wallen</td><td class=also></td></tr>
-<tr><td><b>It&#x27;s OK I&#x27;m OK</b></td><td>Tate McRae</td><td class=also></td></tr>
-<tr><td><b>Kitipo</b></td><td>Dixson Waz, La Tukiti and Amenazandel</td><td class=also></td></tr>
-<tr><td><b>La Bamba</b></td><td>Los Lobos</td><td class=also></td></tr>
-<tr><td><b>Louder</b></td><td>Don Elektron and Derek</td><td class=also></td></tr>
-<tr><td><b>Love Again</b></td><td>Dua Lipa</td><td class=also></td></tr>
-<tr><td><b>Messy</b></td><td>Lola Young</td><td class=also></td></tr>
-<tr><td><b>Moonlight</b></td><td>Aileen-O</td><td class=also></td></tr>
-<tr><td><b>Pop Muzik</b></td><td>M and Robin Scott</td><td class=also></td></tr>
-<tr><td><b>Prehistorock</b></td><td>Ricky Stone</td><td class=also></td></tr>
-<tr><td><b>Rockin&#x27; Around the Christmas Tree</b></td><td>Brenda Lee</td><td class=also></td></tr>
-<tr><td><b>Say Cheese</b></td><td>Paul Russell</td><td class=also></td></tr>
-<tr><td><b>Show Me What You Got</b></td><td>Boomborg</td><td class=also></td></tr>
-<tr><td><b>Sokusu</b></td><td>Wanko Ni Mero Mero</td><td class=also></td></tr>
-<tr><td><b>Spin Your Love</b></td><td>Kevin J. Simon</td><td class=also></td></tr>
-<tr><td><b>Strangers</b></td><td>Sigrid</td><td class=also></td></tr>
-<tr><td><b>Thrift Shop</b></td><td>Macklemore &amp; Ryan Lewis featuring Wanz</td><td class=also></td></tr>
-<tr><td><b>Viva la Vida</b></td><td>Coldplay</td><td class=also></td></tr>
-<tr><td><b>We Just Begun</b></td><td>Stush and Wost</td><td class=also></td></tr>
-<tr><td><b>Zombieboy</b></td><td>Lady Gaga</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/abracadabra-lady-gaga/">Abracadabra</a></b></td><td>Lady Gaga</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/all-star-smash-mouth/">All Star</a></b></td><td>Smash Mouth</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/anxiety-doechii/">Anxiety</a></b></td><td>Doechii</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/apt-rose/">APT.</a></b></td><td>Rosé and Bruno Mars</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/azizam-ed-sheeran/">Azizam</a></b></td><td>Ed Sheeran</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/big-bad-frog-austin/">Big Bad Frog</a></b></td><td>Austin &amp; Colin</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bluey-medley-bluey/">Bluey Medley</a></b></td><td>Bluey</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/born-to-be-alive-patrick-hernandez/">Born to Be Alive (Reborn Version)</a></b></td><td>Patrick Hernandez</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/chichika-mariadennis/">Chichika</a></b></td><td>MariaDennis featuring Metamami</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/counting-stars-onerepublic/">Counting Stars</a></b></td><td>OneRepublic</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/cry-baby-melanie-martinez/">Cry Baby</a></b></td><td>Melanie Martinez</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/don-raja-su-real/">Don Raja</a></b></td><td>Su Real and Distort</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/don-t-go-breaking-my-heart-elton-john/">Don&#x27;t Go Breaking My Heart</a></b></td><td>Elton John and Kiki Dee</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/drip-babymonster/">Drip</a></b></td><td>Babymonster</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/feather-sabrina-carpenter/">Feather</a></b></td><td>Sabrina Carpenter</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/girls-just-want-to-have-fun-cyndi-lauper/">Girls Just Want to Have Fun</a></b></td><td>Cyndi Lauper</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
+<tr><td><b><a href="../songs/good-girls-zanillya/">Good Girls</a></b></td><td>Zanillya and Humphrey Dennis</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/good-luck-babe-chappell-roan/">Good Luck, Babe!</a></b></td><td>Chappell Roan</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/houdini-dua-lipa/">Houdini</a></b></td><td>Dua Lipa</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/hung-up-madonna/">Hung Up</a></b></td><td>Madonna</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-had-some-help-post-malone/">I Had Some Help</a></b></td><td>Post Malone featuring Morgan Wallen</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/it-s-ok-i-m-ok-tate-mcrae/">It&#x27;s OK I&#x27;m OK</a></b></td><td>Tate McRae</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/kitipo-dixson-waz/">Kitipo</a></b></td><td>Dixson Waz, La Tukiti and Amenazandel</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/la-bamba-los-lobos/">La Bamba</a></b></td><td>Los Lobos</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/louder-don-elektron/">Louder</a></b></td><td>Don Elektron and Derek</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/love-again-dua-lipa/">Love Again</a></b></td><td>Dua Lipa</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/messy-lola-young/">Messy</a></b></td><td>Lola Young</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/moonlight-aileen-o/">Moonlight</a></b></td><td>Aileen-O</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/pop-muzik-m/">Pop Muzik</a></b></td><td>M and Robin Scott</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/prehistorock-ricky-stone/">Prehistorock</a></b></td><td>Ricky Stone</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/rockin-around-the-christmas-tree-brenda-lee/">Rockin&#x27; Around the Christmas Tree</a></b></td><td>Brenda Lee</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/say-cheese-paul-russell/">Say Cheese</a></b></td><td>Paul Russell</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/show-me-what-you-got-boomborg/">Show Me What You Got</a></b></td><td>Boomborg</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sokusu-wanko-ni-mero-mero/">Sokusu</a></b></td><td>Wanko Ni Mero Mero</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/spin-your-love-kevin-j-simon/">Spin Your Love</a></b></td><td>Kevin J. Simon</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/strangers-sigrid/">Strangers</a></b></td><td>Sigrid</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/thrift-shop-macklemore/">Thrift Shop</a></b></td><td>Macklemore &amp; Ryan Lewis featuring Wanz</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/viva-la-vida-coldplay/">Viva la Vida</a></b></td><td>Coldplay</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/we-just-begun-stush/">We Just Begun</a></b></td><td>Stush and Wost</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/zombieboy-lady-gaga/">Zombieboy</a></b></td><td>Lady Gaga</td><td class=also></td></tr>
 </tbody></table>
 <nav class="pn" aria-label="Other games"><div><a href="../just-dance-2025-edition/">← Just Dance 2025 Edition</a></div><div></div></nav>
 </div></main>

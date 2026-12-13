@@ -49,6 +49,15 @@ footer{font-size:14px;color:var(--soft)}
 footer a{color:inherit}
 .all{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
 @media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 14px}}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.pick span{display:block;color:var(--soft);font-size:14px;font-weight:700}
+.pick a{font:600 18px/1.25 Fredoka,sans-serif;color:var(--ink)}
+main h2{font-size:26px;margin:0 0 14px}
+td a{color:var(--ink)}
+.more{columns:2 260px;padding-left:18px;margin:0 0 32px}
+.more a{color:var(--ink);font-weight:700}
+.hint{color:var(--soft);font-size:15px;margin:0 0 32px}
 </style>
 </head>
 <body>
@@ -61,42 +70,42 @@ footer a{color:inherit}
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
-<tr><td><b>Acceptable in the 80s</b></td><td>Calvin Harris</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
-<tr><td><b>Airplanes</b></td><td>B.o.B featuring Hayley Williams</td><td class=also><a href="../just-dance-3/" style="background:#0091d5">Just Dance 3</a></td></tr>
-<tr><td><b>Alright</b></td><td>Supergrass</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Baby Don&#x27;t Stop Now</b></td><td>Anja</td><td class=also><a href="../just-dance-3/" style="background:#0091d5">Just Dance 3</a></td></tr>
-<tr><td><b>Baby Girl</b><small>NTSC Wii only</small></td><td>Reggaeton</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Barbie Girl</b></td><td>Aqua</td><td class=also></td></tr>
-<tr><td><b>Body Movin&#x27; (Fatboy Slim Remix)</b></td><td>Beastie Boys</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Crazy in Love</b></td><td>Beyoncé featuring Jay-Z</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Dagomba</b></td><td>Sorcerer</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Dare</b></td><td>Gorillaz</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
-<tr><td><b>Eye of the Tiger</b></td><td>Survivor</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
-<tr><td><b>Fame</b></td><td>Irene Cara</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
-<tr><td><b>Firework</b></td><td>Katy Perry</td><td class=also></td></tr>
-<tr><td><b>Girlfriend</b></td><td>Avril Lavigne</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Hey Ya!</b></td><td>Outkast</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Hot &#x27;n Cold (Chick Version)</b></td><td>Katy Perry</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
-<tr><td><b>I Like to Move It</b></td><td>Reel 2 Real featuring The Mad Stuntman</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
-<tr><td><b>It&#x27;s Raining Men</b></td><td>The Weather Girls</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Jai Ho! (You Are My Destiny)</b></td><td>A. R. Rahman and The Pussycat Dolls</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Jin-Go-Lo-Ba</b></td><td>Fatboy Slim</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
-<tr><td><b>Jump</b></td><td>Kris Kross</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Jump in the Line</b></td><td>Harry Belafonte</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Katti Kalandal</b><small>NTSC Wii only</small></td><td>Tony Tape, Veilumuth Chitralekha</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Kung Fu Fighting</b></td><td>Carl Douglas</td><td class=also></td></tr>
-<tr><td><b>Pon de Replay</b></td><td>Rihanna</td><td class=also></td></tr>
-<tr><td><b>Proud Mary</b></td><td>Ike and Tina Turner</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Rasputin</b></td><td>Boney M.</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Ring My Bell</b></td><td>Anita Ward</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
-<tr><td><b>Satisfaction (Isak Original Extended)</b></td><td>Benny Benassi presents The Biz</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Step by Step</b></td><td>New Kids on the Block</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
-<tr><td><b>The Power</b></td><td>Snap!</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>TiK ToK</b></td><td>Ke$ha</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Toxic</b></td><td>Britney Spears</td><td class=also><a href="../just-dance-2023-edition/" style="background:#4361ee">Just Dance 2023 Edition</a><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>U Can&#x27;t Touch This</b></td><td>MC Hammer</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
-<tr><td><b>Viva Las Vegas</b></td><td>Elvis Presley</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
-<tr><td><b>Who Let the Dogs Out</b></td><td>Baha Men</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
+<tr><td><b><a href="../songs/acceptable-in-the-80s-calvin-harris/">Acceptable in the 80s</a></b></td><td>Calvin Harris</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
+<tr><td><b><a href="../songs/airplanes-b-o-b/">Airplanes</a></b></td><td>B.o.B featuring Hayley Williams</td><td class=also><a href="../just-dance-3/" style="background:#0091d5">Just Dance 3</a></td></tr>
+<tr><td><b><a href="../songs/alright-supergrass/">Alright</a></b></td><td>Supergrass</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/baby-don-t-stop-now-anja/">Baby Don&#x27;t Stop Now</a></b></td><td>Anja</td><td class=also><a href="../just-dance-3/" style="background:#0091d5">Just Dance 3</a></td></tr>
+<tr><td><b><a href="../songs/baby-girl-reggaeton/">Baby Girl</a></b><small>NTSC Wii only</small></td><td>Reggaeton</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/barbie-girl-aqua/">Barbie Girl</a></b></td><td>Aqua</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/body-movin-beastie-boys/">Body Movin&#x27; (Fatboy Slim Remix)</a></b></td><td>Beastie Boys</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/crazy-in-love-beyonce/">Crazy in Love</a></b></td><td>Beyoncé featuring Jay-Z</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/dagomba-sorcerer/">Dagomba</a></b></td><td>Sorcerer</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/dare-gorillaz/">Dare</a></b></td><td>Gorillaz</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
+<tr><td><b><a href="../songs/eye-of-the-tiger-survivor/">Eye of the Tiger</a></b></td><td>Survivor</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
+<tr><td><b><a href="../songs/fame-irene-cara/">Fame</a></b></td><td>Irene Cara</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
+<tr><td><b><a href="../songs/firework-katy-perry/">Firework</a></b></td><td>Katy Perry</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/girlfriend-avril-lavigne/">Girlfriend</a></b></td><td>Avril Lavigne</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/hey-ya-outkast/">Hey Ya!</a></b></td><td>Outkast</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/hot-n-cold-katy-perry/">Hot &#x27;n Cold (Chick Version)</a></b></td><td>Katy Perry</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
+<tr><td><b><a href="../songs/i-like-to-move-it-reel-2-real/">I Like to Move It</a></b></td><td>Reel 2 Real featuring The Mad Stuntman</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
+<tr><td><b><a href="../songs/it-s-raining-men-weather-girls/">It&#x27;s Raining Men</a></b></td><td>The Weather Girls</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/jai-ho-a-r-rahman/">Jai Ho! (You Are My Destiny)</a></b></td><td>A. R. Rahman and The Pussycat Dolls</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/jin-go-lo-ba-fatboy-slim/">Jin-Go-Lo-Ba</a></b></td><td>Fatboy Slim</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
+<tr><td><b><a href="../songs/jump-kris-kross/">Jump</a></b></td><td>Kris Kross</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/jump-in-the-line-harry-belafonte/">Jump in the Line</a></b></td><td>Harry Belafonte</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/katti-kalandal-tony-tape/">Katti Kalandal</a></b><small>NTSC Wii only</small></td><td>Tony Tape, Veilumuth Chitralekha</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/kung-fu-fighting-carl-douglas/">Kung Fu Fighting</a></b></td><td>Carl Douglas</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/pon-de-replay-rihanna/">Pon de Replay</a></b></td><td>Rihanna</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/proud-mary-ike/">Proud Mary</a></b></td><td>Ike and Tina Turner</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/rasputin-boney-m/">Rasputin</a></b></td><td>Boney M.</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/ring-my-bell-anita-ward/">Ring My Bell</a></b></td><td>Anita Ward</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
+<tr><td><b><a href="../songs/satisfaction-benny-benassi-presents-the-biz/">Satisfaction (Isak Original Extended)</a></b></td><td>Benny Benassi presents The Biz</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/step-by-step-new-kids-on-the-block/">Step by Step</a></b></td><td>New Kids on the Block</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
+<tr><td><b><a href="../songs/the-power-snap/">The Power</a></b></td><td>Snap!</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/tik-tok-kesha/">TiK ToK</a></b></td><td>Ke$ha</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/toxic-britney-spears/">Toxic</a></b></td><td>Britney Spears</td><td class=also><a href="../just-dance-2023-edition/" style="background:#4361ee">Just Dance 2023 Edition</a><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/u-can-t-touch-this-mc-hammer/">U Can&#x27;t Touch This</a></b></td><td>MC Hammer</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
+<tr><td><b><a href="../songs/viva-las-vegas-elvis-presley/">Viva Las Vegas</a></b></td><td>Elvis Presley</td><td class=also><a href="../just-dance-2/" style="background:#7a2ff2">Just Dance 2</a></td></tr>
+<tr><td><b><a href="../songs/who-let-the-dogs-out-baha-men/">Who Let the Dogs Out</a></b></td><td>Baha Men</td><td class=also><a href="../just-dance-1/" style="background:#e5007d">Just Dance</a></td></tr>
 </tbody></table>
 <nav class="pn" aria-label="Other games"><div><a href="../just-dance-3/">← Just Dance 3</a></div><div><a href="../just-dance-4/">Just Dance 4 →</a></div></nav>
 </div></main>

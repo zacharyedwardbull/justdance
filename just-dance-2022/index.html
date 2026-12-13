@@ -49,6 +49,15 @@ footer{font-size:14px;color:var(--soft)}
 footer a{color:inherit}
 .all{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
 @media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 14px}}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.pick span{display:block;color:var(--soft);font-size:14px;font-weight:700}
+.pick a{font:600 18px/1.25 Fredoka,sans-serif;color:var(--ink)}
+main h2{font-size:26px;margin:0 0 14px}
+td a{color:var(--ink)}
+.more{columns:2 260px;padding-left:18px;margin:0 0 32px}
+.more a{color:var(--ink);font-weight:700}
+.hint{color:var(--soft);font-size:15px;margin:0 0 32px}
 </style>
 </head>
 <body>
@@ -61,47 +70,47 @@ footer a{color:inherit}
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
-<tr><td><b>Baianá</b></td><td>Bakermat</td><td class=also></td></tr>
-<tr><td><b>Believer</b></td><td>Imagine Dragons</td><td class=also></td></tr>
-<tr><td><b>Black Mamba</b></td><td>Aespa</td><td class=also></td></tr>
-<tr><td><b>Boombayah</b></td><td>Blackpink</td><td class=also></td></tr>
-<tr><td><b>Boss Witch</b></td><td>Doja Cat</td><td class=also></td></tr>
-<tr><td><b>Build a Bitch</b></td><td>Bella Poarch</td><td class=also></td></tr>
-<tr><td><b>Buttons</b></td><td>The Pussycat Dolls featuring Snoop Dogg</td><td class=also></td></tr>
-<tr><td><b>Chacarron</b></td><td>El Chombo</td><td class=also></td></tr>
-<tr><td><b>Chandelier</b></td><td>Sia</td><td class=also></td></tr>
-<tr><td><b>China</b></td><td>Anuel AA, Daddy Yankee, Karol G, Ozuna and J Balvin</td><td class=also></td></tr>
-<tr><td><b>Don&#x27;t Go Yet</b></td><td>Camila Cabello</td><td class=also></td></tr>
-<tr><td><b>Flash Pose</b></td><td>Pabllo Vittar featuring Charli XCX</td><td class=also></td></tr>
-<tr><td><b>Freed from Desire</b></td><td>Gala</td><td class=also></td></tr>
-<tr><td><b>Funk</b></td><td>Meghan Trainor</td><td class=also></td></tr>
-<tr><td><b>Girl Like Me</b></td><td>Black Eyed Peas and Shakira</td><td class=also></td></tr>
-<tr><td><b>Good 4 U</b></td><td>Olivia Rodrigo</td><td class=also></td></tr>
-<tr><td><b>Happier Than Ever</b></td><td>Billie Eilish</td><td class=also></td></tr>
-<tr><td><b>Human</b></td><td>Sevdaliza</td><td class=also></td></tr>
-<tr><td><b>I&#x27;m Outta Love</b></td><td>Anastacia</td><td class=also></td></tr>
-<tr><td><b>Jerusalema</b></td><td>Master KG featuring Nomcebo Zikode</td><td class=also></td></tr>
-<tr><td><b>Jopping</b></td><td>SuperM</td><td class=also></td></tr>
-<tr><td><b>Judas</b></td><td>Lady Gaga</td><td class=also></td></tr>
-<tr><td><b>Last Friday Night (T.G.I.F.)</b></td><td>Katy Perry</td><td class=also></td></tr>
-<tr><td><b>Level Up</b></td><td>Ciara</td><td class=also></td></tr>
-<tr><td><b>Levitating</b></td><td>Dua Lipa</td><td class=also></td></tr>
-<tr><td><b>Love Story (Taylor&#x27;s Version)</b></td><td>Taylor Swift</td><td class=also></td></tr>
-<tr><td><b>Mood</b></td><td>24kGoldn featuring Iann Dior</td><td class=also></td></tr>
-<tr><td><b>Mr. Blue Sky</b></td><td>Electric Light Orchestra</td><td class=also></td></tr>
-<tr><td><b>My Way</b></td><td>Domino Saints</td><td class=also></td></tr>
-<tr><td><b>Nails, Hair, Hips, Heels</b></td><td>Todrick Hall</td><td class=also></td></tr>
-<tr><td><b>Pop/Stars</b></td><td>K/DA featuring Madison Beer, (G)I-dle and Jaira Burns</td><td class=also></td></tr>
-<tr><td><b>Poster Girl</b></td><td>Zara Larsson</td><td class=also></td></tr>
-<tr><td><b>Rock Your Body</b></td><td>Justin Timberlake</td><td class=also></td></tr>
-<tr><td><b>Run the World (Girls)</b></td><td>Beyoncé</td><td class=also></td></tr>
-<tr><td><b>Save Your Tears (Remix)</b></td><td>The Weeknd and Ariana Grande</td><td class=also></td></tr>
-<tr><td><b>Smalltown Boy</b></td><td>Bronski Beat</td><td class=also></td></tr>
-<tr><td><b>Stop Drop Roll</b></td><td>Ayo &amp; Teo</td><td class=also></td></tr>
-<tr><td><b>Sua Cara</b></td><td>Major Lazer featuring Anitta and Pabllo Vittar</td><td class=also></td></tr>
-<tr><td><b>Think About Things</b></td><td>Daði Freyr</td><td class=also></td></tr>
-<tr><td><b>You Can Dance</b></td><td>Chilly Gonzales</td><td class=also></td></tr>
-<tr><td><b>You Make Me Feel (Mighty Real)</b></td><td>Sylvester</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/baiana-bakermat/">Baianá</a></b></td><td>Bakermat</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/believer-imagine-dragons/">Believer</a></b></td><td>Imagine Dragons</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/black-mamba-aespa/">Black Mamba</a></b></td><td>Aespa</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/boombayah-blackpink/">Boombayah</a></b></td><td>Blackpink</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/boss-witch-doja-cat/">Boss Witch</a></b></td><td>Doja Cat</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/build-a-bitch-bella-poarch/">Build a Bitch</a></b></td><td>Bella Poarch</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/buttons-pussycat-dolls/">Buttons</a></b></td><td>The Pussycat Dolls featuring Snoop Dogg</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/chacarron-el-chombo/">Chacarron</a></b></td><td>El Chombo</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/chandelier-sia/">Chandelier</a></b></td><td>Sia</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/china-anuel-aa/">China</a></b></td><td>Anuel AA, Daddy Yankee, Karol G, Ozuna and J Balvin</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/don-t-go-yet-camila-cabello/">Don&#x27;t Go Yet</a></b></td><td>Camila Cabello</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/flash-pose-pabllo-vittar/">Flash Pose</a></b></td><td>Pabllo Vittar featuring Charli XCX</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/freed-from-desire-gala/">Freed from Desire</a></b></td><td>Gala</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/funk-meghan-trainor/">Funk</a></b></td><td>Meghan Trainor</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/girl-like-me-black-eyed-peas/">Girl Like Me</a></b></td><td>Black Eyed Peas and Shakira</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/good-4-u-olivia-rodrigo/">Good 4 U</a></b></td><td>Olivia Rodrigo</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/happier-than-ever-billie-eilish/">Happier Than Ever</a></b></td><td>Billie Eilish</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/human-sevdaliza/">Human</a></b></td><td>Sevdaliza</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-m-outta-love-anastacia/">I&#x27;m Outta Love</a></b></td><td>Anastacia</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/jerusalema-master-kg/">Jerusalema</a></b></td><td>Master KG featuring Nomcebo Zikode</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/jopping-superm/">Jopping</a></b></td><td>SuperM</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/judas-lady-gaga/">Judas</a></b></td><td>Lady Gaga</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/last-friday-night-katy-perry/">Last Friday Night (T.G.I.F.)</a></b></td><td>Katy Perry</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/level-up-ciara/">Level Up</a></b></td><td>Ciara</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/levitating-dua-lipa/">Levitating</a></b></td><td>Dua Lipa</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/love-story-taylor-swift/">Love Story (Taylor&#x27;s Version)</a></b></td><td>Taylor Swift</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/mood-24kgoldn/">Mood</a></b></td><td>24kGoldn featuring Iann Dior</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/mr-blue-sky-electric-light-orchestra/">Mr. Blue Sky</a></b></td><td>Electric Light Orchestra</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/my-way-domino-saints/">My Way</a></b></td><td>Domino Saints</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/nails-hair-hips-heels-todrick-hall/">Nails, Hair, Hips, Heels</a></b></td><td>Todrick Hall</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/pop-stars-k-da/">Pop/Stars</a></b></td><td>K/DA featuring Madison Beer, (G)I-dle and Jaira Burns</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/poster-girl-zara-larsson/">Poster Girl</a></b></td><td>Zara Larsson</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/rock-your-body-justin-timberlake/">Rock Your Body</a></b></td><td>Justin Timberlake</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/run-the-world-beyonce/">Run the World (Girls)</a></b></td><td>Beyoncé</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/save-your-tears-weeknd/">Save Your Tears (Remix)</a></b></td><td>The Weeknd and Ariana Grande</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/smalltown-boy-bronski-beat/">Smalltown Boy</a></b></td><td>Bronski Beat</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/stop-drop-roll-ayo/">Stop Drop Roll</a></b></td><td>Ayo &amp; Teo</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sua-cara-major-lazer/">Sua Cara</a></b></td><td>Major Lazer featuring Anitta and Pabllo Vittar</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/think-about-things-da-i-freyr/">Think About Things</a></b></td><td>Daði Freyr</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/you-can-dance-chilly-gonzales/">You Can Dance</a></b></td><td>Chilly Gonzales</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/you-make-me-feel-sylvester/">You Make Me Feel (Mighty Real)</a></b></td><td>Sylvester</td><td class=also></td></tr>
 </tbody></table>
 <nav class="pn" aria-label="Other games"><div><a href="../just-dance-2021/">← Just Dance 2021</a></div><div><a href="../just-dance-2023-edition/">Just Dance 2023 Edition →</a></div></nav>
 </div></main>

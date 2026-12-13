@@ -49,6 +49,15 @@ footer{font-size:14px;color:var(--soft)}
 footer a{color:inherit}
 .all{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
 @media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 14px}}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.pick span{display:block;color:var(--soft);font-size:14px;font-weight:700}
+.pick a{font:600 18px/1.25 Fredoka,sans-serif;color:var(--ink)}
+main h2{font-size:26px;margin:0 0 14px}
+td a{color:var(--ink)}
+.more{columns:2 260px;padding-left:18px;margin:0 0 32px}
+.more a{color:var(--ink);font-weight:700}
+.hint{color:var(--soft);font-size:15px;margin:0 0 32px}
 </style>
 </head>
 <body>
@@ -61,47 +70,47 @@ footer a{color:inherit}
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
-<tr><td><b>All About Us</b></td><td>Jordan Fisher</td><td class=also></td></tr>
-<tr><td><b>Bailar</b></td><td>Deorro featuring Elvis Crespo</td><td class=also></td></tr>
-<tr><td><b>Bang</b></td><td>Anitta</td><td class=also></td></tr>
-<tr><td><b>Bonbon</b></td><td>Era Istrefi</td><td class=also></td></tr>
-<tr><td><b>Cake by the Ocean</b></td><td>DNCE</td><td class=also></td></tr>
-<tr><td><b>Can&#x27;t Feel My Face</b></td><td>The Weeknd</td><td class=also></td></tr>
-<tr><td><b>Carnaval Boom</b></td><td>Latino Sunset</td><td class=also></td></tr>
-<tr><td><b>Cheap Thrills</b></td><td>Sia featuring Sean Paul</td><td class=also></td></tr>
-<tr><td><b>Chiwawa</b><small>Switch and Wii versions only</small></td><td>Wanko Ni Mero Mero</td><td class=also><a href="../just-dance-2016/" style="background:#009c9c">Just Dance 2016</a></td></tr>
-<tr><td><b>Cola Song</b></td><td>Inna featuring J Balvin</td><td class=also></td></tr>
-<tr><td><b>Daddy</b><small>not in Chinese version</small></td><td>Psy featuring CL</td><td class=also></td></tr>
-<tr><td><b>Don&#x27;t Stop Me Now</b></td><td>Queen</td><td class=also></td></tr>
-<tr><td><b>Don&#x27;t Wanna Know</b></td><td>Maroon 5</td><td class=also></td></tr>
-<tr><td><b>Dragostea Din Tei</b></td><td>O-Zone</td><td class=also></td></tr>
-<tr><td><b>El Tiki</b></td><td>Maluma</td><td class=also></td></tr>
-<tr><td><b>Ghost in the Keys</b></td><td>Halloween Thrills</td><td class=also></td></tr>
-<tr><td><b>Groove</b></td><td>Jack &amp; Jack</td><td class=also></td></tr>
-<tr><td><b>Hips Don&#x27;t Lie</b></td><td>Shakira featuring Wyclef Jean</td><td class=also></td></tr>
-<tr><td><b>I Love Rock &#x27;n&#x27; Roll</b></td><td>Joan Jett &amp; the Blackhearts</td><td class=also></td></tr>
-<tr><td><b>Into You</b></td><td>Ariana Grande</td><td class=also></td></tr>
-<tr><td><b>Karaoke Forever (Future Underworld Mix)</b><small>China only</small></td><td>Alan Tam</td><td class=also></td></tr>
-<tr><td><b>La Bicicleta</b></td><td>Carlos Vives and Shakira</td><td class=also></td></tr>
-<tr><td><b>Leg Song</b><small>China only</small></td><td>Lulu</td><td class=also></td></tr>
-<tr><td><b>Leila</b></td><td>Cheb Salama</td><td class=also></td></tr>
-<tr><td><b>Little Swing</b></td><td>AronChupa featuring Little Sis Nora</td><td class=also></td></tr>
-<tr><td><b>Oishii Oishii</b></td><td>Wanko Ni Mero Mero</td><td class=also></td></tr>
-<tr><td><b>PoPiPo</b></td><td>Hatsune Miku</td><td class=also></td></tr>
-<tr><td><b>Radical</b></td><td>Dyro and Dannic</td><td class=also></td></tr>
-<tr><td><b>Run the Night</b><small>China only</small></td><td>Gigi Rowe</td><td class=also></td></tr>
-<tr><td><b>Scream &amp; Shout</b></td><td>will.i.am featuring Britney Spears</td><td class=also></td></tr>
-<tr><td><b>September</b></td><td>Earth, Wind &amp; Fire</td><td class=also></td></tr>
-<tr><td><b>Single Ladies (Put a Ring on It)</b></td><td>Beyoncé</td><td class=also></td></tr>
-<tr><td><b>Sorry</b></td><td>Justin Bieber</td><td class=also></td></tr>
-<tr><td><b>Te Dominar</b><small>China only</small></td><td>Daya Luz</td><td class=also></td></tr>
-<tr><td><b>Tico-Tico no Fubá</b></td><td>Zequinha de Abreu</td><td class=also></td></tr>
-<tr><td><b>Titanium</b></td><td>David Guetta featuring Sia</td><td class=also></td></tr>
-<tr><td><b>Watch Me (Whip/Nae Nae)</b></td><td>Silento</td><td class=also></td></tr>
-<tr><td><b>What Is Love</b></td><td>Haddaway</td><td class=also></td></tr>
-<tr><td><b>Wherever I Go</b></td><td>OneRepublic</td><td class=also></td></tr>
-<tr><td><b>William Tell Overture</b><small>Switch version; unlockable elsewhere</small></td><td>Rossini</td><td class=also><a href="../just-dance-2016/" style="background:#009c9c">Just Dance 2016</a></td></tr>
-<tr><td><b>Worth It</b></td><td>Fifth Harmony featuring Kid Ink</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/all-about-us-jordan-fisher/">All About Us</a></b></td><td>Jordan Fisher</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bailar-deorro/">Bailar</a></b></td><td>Deorro featuring Elvis Crespo</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bang-anitta/">Bang</a></b></td><td>Anitta</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bonbon-era-istrefi/">Bonbon</a></b></td><td>Era Istrefi</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/cake-by-the-ocean-dnce/">Cake by the Ocean</a></b></td><td>DNCE</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/can-t-feel-my-face-weeknd/">Can&#x27;t Feel My Face</a></b></td><td>The Weeknd</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/carnaval-boom-latino-sunset/">Carnaval Boom</a></b></td><td>Latino Sunset</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/cheap-thrills-sia/">Cheap Thrills</a></b></td><td>Sia featuring Sean Paul</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/chiwawa-wanko-ni-mero-mero/">Chiwawa</a></b><small>Switch and Wii versions only</small></td><td>Wanko Ni Mero Mero</td><td class=also><a href="../just-dance-2016/" style="background:#009c9c">Just Dance 2016</a></td></tr>
+<tr><td><b><a href="../songs/cola-song-inna/">Cola Song</a></b></td><td>Inna featuring J Balvin</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/daddy-psy/">Daddy</a></b><small>not in Chinese version</small></td><td>Psy featuring CL</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/don-t-stop-me-now-queen/">Don&#x27;t Stop Me Now</a></b></td><td>Queen</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/don-t-wanna-know-maroon-5/">Don&#x27;t Wanna Know</a></b></td><td>Maroon 5</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/dragostea-din-tei-o-zone/">Dragostea Din Tei</a></b></td><td>O-Zone</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/el-tiki-maluma/">El Tiki</a></b></td><td>Maluma</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/ghost-in-the-keys-halloween-thrills/">Ghost in the Keys</a></b></td><td>Halloween Thrills</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/groove-jack/">Groove</a></b></td><td>Jack &amp; Jack</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/hips-don-t-lie-shakira/">Hips Don&#x27;t Lie</a></b></td><td>Shakira featuring Wyclef Jean</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-love-rock-n-roll-joan-jett/">I Love Rock &#x27;n&#x27; Roll</a></b></td><td>Joan Jett &amp; the Blackhearts</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/into-you-ariana-grande/">Into You</a></b></td><td>Ariana Grande</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/karaoke-forever-alan-tam/">Karaoke Forever (Future Underworld Mix)</a></b><small>China only</small></td><td>Alan Tam</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/la-bicicleta-carlos-vives/">La Bicicleta</a></b></td><td>Carlos Vives and Shakira</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/leg-song-lulu/">Leg Song</a></b><small>China only</small></td><td>Lulu</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/leila-cheb-salama/">Leila</a></b></td><td>Cheb Salama</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/little-swing-aronchupa/">Little Swing</a></b></td><td>AronChupa featuring Little Sis Nora</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/oishii-oishii-wanko-ni-mero-mero/">Oishii Oishii</a></b></td><td>Wanko Ni Mero Mero</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/popipo-hatsune-miku/">PoPiPo</a></b></td><td>Hatsune Miku</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/radical-dyro/">Radical</a></b></td><td>Dyro and Dannic</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/run-the-night-gigi-rowe/">Run the Night</a></b><small>China only</small></td><td>Gigi Rowe</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/scream-shout-will-i-am/">Scream &amp; Shout</a></b></td><td>will.i.am featuring Britney Spears</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/september-earth/">September</a></b></td><td>Earth, Wind &amp; Fire</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/single-ladies-beyonce/">Single Ladies (Put a Ring on It)</a></b></td><td>Beyoncé</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sorry-justin-bieber/">Sorry</a></b></td><td>Justin Bieber</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/te-dominar-daya-luz/">Te Dominar</a></b><small>China only</small></td><td>Daya Luz</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/tico-tico-no-fuba-zequinha-de-abreu/">Tico-Tico no Fubá</a></b></td><td>Zequinha de Abreu</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/titanium-david-guetta/">Titanium</a></b></td><td>David Guetta featuring Sia</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/watch-me-silento/">Watch Me (Whip/Nae Nae)</a></b></td><td>Silento</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/what-is-love-haddaway/">What Is Love</a></b></td><td>Haddaway</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/wherever-i-go-onerepublic/">Wherever I Go</a></b></td><td>OneRepublic</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/william-tell-overture-rossini/">William Tell Overture</a></b><small>Switch version; unlockable elsewhere</small></td><td>Rossini</td><td class=also><a href="../just-dance-2016/" style="background:#009c9c">Just Dance 2016</a></td></tr>
+<tr><td><b><a href="../songs/worth-it-fifth-harmony/">Worth It</a></b></td><td>Fifth Harmony featuring Kid Ink</td><td class=also></td></tr>
 </tbody></table>
 <nav class="pn" aria-label="Other games"><div><a href="../just-dance-2016/">← Just Dance 2016</a></div><div><a href="../just-dance-2018/">Just Dance 2018 →</a></div></nav>
 </div></main>

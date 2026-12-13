@@ -49,6 +49,15 @@ footer{font-size:14px;color:var(--soft)}
 footer a{color:inherit}
 .all{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
 @media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 14px}}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.pick span{display:block;color:var(--soft);font-size:14px;font-weight:700}
+.pick a{font:600 18px/1.25 Fredoka,sans-serif;color:var(--ink)}
+main h2{font-size:26px;margin:0 0 14px}
+td a{color:var(--ink)}
+.more{columns:2 260px;padding-left:18px;margin:0 0 32px}
+.more a{color:var(--ink);font-weight:700}
+.hint{color:var(--soft);font-size:15px;margin:0 0 32px}
 </style>
 </head>
 <body>
@@ -61,49 +70,49 @@ footer a{color:inherit}
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
-<tr><td><b>All About That Bass</b></td><td>Meghan Trainor</td><td class=also></td></tr>
-<tr><td><b>Animals</b></td><td>Martin Garrix</td><td class=also></td></tr>
-<tr><td><b>Balkan Blast Remix</b></td><td>Angry Birds</td><td class=also></td></tr>
-<tr><td><b>Blame</b></td><td>Calvin Harris featuring John Newman</td><td class=also></td></tr>
-<tr><td><b>Born This Way</b></td><td>Lady Gaga</td><td class=also></td></tr>
-<tr><td><b>Boys (Summertime Love)</b></td><td>Sabrina</td><td class=also></td></tr>
-<tr><td><b>Chiwawa</b></td><td>Wanko Ni Mero Mero</td><td class=also><a href="../just-dance-2017/" style="background:#c2185b">Just Dance 2017</a></td></tr>
-<tr><td><b>Circus</b></td><td>Britney Spears</td><td class=also></td></tr>
-<tr><td><b>Cool for the Summer</b></td><td>Demi Lovato</td><td class=also></td></tr>
-<tr><td><b>Copacabana</b></td><td>Barry Manilow</td><td class=also></td></tr>
-<tr><td><b>Drop the Mambo</b></td><td>Diva Carmina</td><td class=also></td></tr>
-<tr><td><b>Fancy</b></td><td>Iggy Azalea featuring Charli XCX</td><td class=also></td></tr>
-<tr><td><b>Fun</b></td><td>Pitbull featuring Chris Brown</td><td class=also></td></tr>
-<tr><td><b>Gibberish</b></td><td>MAX</td><td class=also></td></tr>
-<tr><td><b>Hangover (BaBaBa)</b></td><td>Buraka Som Sistema</td><td class=also></td></tr>
-<tr><td><b>Heartbeat Song</b></td><td>Kelly Clarkson</td><td class=also></td></tr>
-<tr><td><b>Hey Mama</b></td><td>David Guetta featuring Nicki Minaj, Bebe Rexha and Afrojack</td><td class=also></td></tr>
-<tr><td><b>Hit the Road Jack</b></td><td>Ray Charles</td><td class=also></td></tr>
-<tr><td><b>I Gotta Feeling</b></td><td>The Black Eyed Peas</td><td class=also></td></tr>
-<tr><td><b>I&#x27;m an Albatraoz</b></td><td>AronChupa</td><td class=also></td></tr>
-<tr><td><b>Ievan Polkka</b></td><td>Hatsune Miku</td><td class=also></td></tr>
-<tr><td><b>Irish Meadow Dance</b></td><td>O&#x27;Callaghan&#x27;s Orchestra</td><td class=also></td></tr>
-<tr><td><b>Junto a Ti</b></td><td>Cast of Disney&#x27;s Violetta</td><td class=also></td></tr>
-<tr><td><b>Kaboom Pow</b></td><td>Nikki Yanofsky</td><td class=also></td></tr>
-<tr><td><b>Kool Kontact</b></td><td>Glorious Black Belts</td><td class=also></td></tr>
-<tr><td><b>Let&#x27;s Groove</b></td><td>Earth, Wind &amp; Fire</td><td class=also></td></tr>
-<tr><td><b>Lights</b></td><td>Ellie Goulding</td><td class=also></td></tr>
-<tr><td><b>No Control</b></td><td>One Direction</td><td class=also></td></tr>
-<tr><td><b>Rabiosa</b></td><td>Shakira featuring El Cata</td><td class=also></td></tr>
-<tr><td><b>Same Old Love</b></td><td>Selena Gomez</td><td class=also></td></tr>
-<tr><td><b>Stadium Flow</b></td><td>Imposs</td><td class=also></td></tr>
-<tr><td><b>Stuck on a Feeling</b></td><td>Prince Royce</td><td class=also></td></tr>
-<tr><td><b>Teacher</b></td><td>Nick Jonas</td><td class=also></td></tr>
-<tr><td><b>The Choice Is Yours</b></td><td>Darius Dante Van Dijk</td><td class=also></td></tr>
-<tr><td><b>These Boots Are Made for Walkin&#x27;</b></td><td>Nancy Sinatra</td><td class=also></td></tr>
-<tr><td><b>This Is How We Do</b></td><td>Katy Perry</td><td class=also></td></tr>
-<tr><td><b>Under the Sea</b></td><td>Samuel E. Wright</td><td class=also></td></tr>
-<tr><td><b>Uptown Funk</b></td><td>Mark Ronson featuring Bruno Mars</td><td class=also></td></tr>
-<tr><td><b>Want to Want Me</b></td><td>Jason Derulo</td><td class=also></td></tr>
-<tr><td><b>When the Rain Begins to Fall</b></td><td>Jermaine Jackson and Pia Zadora</td><td class=also></td></tr>
-<tr><td><b>William Tell Overture</b></td><td>Rossini</td><td class=also><a href="../just-dance-2017/" style="background:#c2185b">Just Dance 2017</a></td></tr>
-<tr><td><b>You Never Can Tell</b></td><td>Chuck Berry</td><td class=also></td></tr>
-<tr><td><b>You&#x27;re the One That I Want</b></td><td>John Travolta and Olivia Newton-John</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/all-about-that-bass-meghan-trainor/">All About That Bass</a></b></td><td>Meghan Trainor</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/animals-martin-garrix/">Animals</a></b></td><td>Martin Garrix</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/balkan-blast-remix-angry-birds/">Balkan Blast Remix</a></b></td><td>Angry Birds</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/blame-calvin-harris/">Blame</a></b></td><td>Calvin Harris featuring John Newman</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/born-this-way-lady-gaga/">Born This Way</a></b></td><td>Lady Gaga</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/boys-sabrina/">Boys (Summertime Love)</a></b></td><td>Sabrina</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/chiwawa-wanko-ni-mero-mero/">Chiwawa</a></b></td><td>Wanko Ni Mero Mero</td><td class=also><a href="../just-dance-2017/" style="background:#c2185b">Just Dance 2017</a></td></tr>
+<tr><td><b><a href="../songs/circus-britney-spears/">Circus</a></b></td><td>Britney Spears</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/cool-for-the-summer-demi-lovato/">Cool for the Summer</a></b></td><td>Demi Lovato</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/copacabana-barry-manilow/">Copacabana</a></b></td><td>Barry Manilow</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/drop-the-mambo-diva-carmina/">Drop the Mambo</a></b></td><td>Diva Carmina</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/fancy-iggy-azalea/">Fancy</a></b></td><td>Iggy Azalea featuring Charli XCX</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/fun-pitbull/">Fun</a></b></td><td>Pitbull featuring Chris Brown</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/gibberish-max/">Gibberish</a></b></td><td>MAX</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/hangover-buraka-som-sistema/">Hangover (BaBaBa)</a></b></td><td>Buraka Som Sistema</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/heartbeat-song-kelly-clarkson/">Heartbeat Song</a></b></td><td>Kelly Clarkson</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/hey-mama-david-guetta/">Hey Mama</a></b></td><td>David Guetta featuring Nicki Minaj, Bebe Rexha and Afrojack</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/hit-the-road-jack-ray-charles/">Hit the Road Jack</a></b></td><td>Ray Charles</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-gotta-feeling-black-eyed-peas/">I Gotta Feeling</a></b></td><td>The Black Eyed Peas</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-m-an-albatraoz-aronchupa/">I&#x27;m an Albatraoz</a></b></td><td>AronChupa</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/ievan-polkka-hatsune-miku/">Ievan Polkka</a></b></td><td>Hatsune Miku</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/irish-meadow-dance-o-callaghan-s-orchestra/">Irish Meadow Dance</a></b></td><td>O&#x27;Callaghan&#x27;s Orchestra</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/junto-a-ti-cast-of-disney-s-violetta/">Junto a Ti</a></b></td><td>Cast of Disney&#x27;s Violetta</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/kaboom-pow-nikki-yanofsky/">Kaboom Pow</a></b></td><td>Nikki Yanofsky</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/kool-kontact-glorious-black-belts/">Kool Kontact</a></b></td><td>Glorious Black Belts</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/let-s-groove-earth/">Let&#x27;s Groove</a></b></td><td>Earth, Wind &amp; Fire</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/lights-ellie-goulding/">Lights</a></b></td><td>Ellie Goulding</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/no-control-one-direction/">No Control</a></b></td><td>One Direction</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/rabiosa-shakira/">Rabiosa</a></b></td><td>Shakira featuring El Cata</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/same-old-love-selena-gomez/">Same Old Love</a></b></td><td>Selena Gomez</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/stadium-flow-imposs/">Stadium Flow</a></b></td><td>Imposs</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/stuck-on-a-feeling-prince-royce/">Stuck on a Feeling</a></b></td><td>Prince Royce</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/teacher-nick-jonas/">Teacher</a></b></td><td>Nick Jonas</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/the-choice-is-yours-darius-dante-van-dijk/">The Choice Is Yours</a></b></td><td>Darius Dante Van Dijk</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/these-boots-are-made-for-walkin-nancy-sinatra/">These Boots Are Made for Walkin&#x27;</a></b></td><td>Nancy Sinatra</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/this-is-how-we-do-katy-perry/">This Is How We Do</a></b></td><td>Katy Perry</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/under-the-sea-samuel-e-wright/">Under the Sea</a></b></td><td>Samuel E. Wright</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/uptown-funk-mark-ronson/">Uptown Funk</a></b></td><td>Mark Ronson featuring Bruno Mars</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/want-to-want-me-jason-derulo/">Want to Want Me</a></b></td><td>Jason Derulo</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/when-the-rain-begins-to-fall-jermaine-jackson/">When the Rain Begins to Fall</a></b></td><td>Jermaine Jackson and Pia Zadora</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/william-tell-overture-rossini/">William Tell Overture</a></b></td><td>Rossini</td><td class=also><a href="../just-dance-2017/" style="background:#c2185b">Just Dance 2017</a></td></tr>
+<tr><td><b><a href="../songs/you-never-can-tell-chuck-berry/">You Never Can Tell</a></b></td><td>Chuck Berry</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/you-re-the-one-that-i-want-john-travolta/">You&#x27;re the One That I Want</a></b></td><td>John Travolta and Olivia Newton-John</td><td class=also></td></tr>
 </tbody></table>
 <nav class="pn" aria-label="Other games"><div><a href="../just-dance-2015/">← Just Dance 2015</a></div><div><a href="../just-dance-2017/">Just Dance 2017 →</a></div></nav>
 </div></main>

@@ -49,6 +49,15 @@ footer{font-size:14px;color:var(--soft)}
 footer a{color:inherit}
 .all{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
 @media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 14px}}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.pick span{display:block;color:var(--soft);font-size:14px;font-weight:700}
+.pick a{font:600 18px/1.25 Fredoka,sans-serif;color:var(--ink)}
+main h2{font-size:26px;margin:0 0 14px}
+td a{color:var(--ink)}
+.more{columns:2 260px;padding-left:18px;margin:0 0 32px}
+.more a{color:var(--ink);font-weight:700}
+.hint{color:var(--soft);font-size:15px;margin:0 0 32px}
 </style>
 </head>
 <body>
@@ -61,47 +70,47 @@ footer a{color:inherit}
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
-<tr><td><b>A Little Party Never Killed Nobody (All We Got)</b></td><td>Fergie featuring Q-Tip and GoonRock</td><td class=also></td></tr>
-<tr><td><b>Adeyyo</b></td><td>Ece Seçkin</td><td class=also></td></tr>
-<tr><td><b>Bang Bang Bang</b></td><td>Big Bang</td><td class=also></td></tr>
-<tr><td><b>Bum Bum Tam Tam</b></td><td>MC Fioti, Future, J Balvin, Stefflon Don and Juan Magán</td><td class=also></td></tr>
-<tr><td><b>Ça Plane Pour Moi</b></td><td>Plastic Bertrand</td><td class=also></td></tr>
-<tr><td><b>Calypso</b></td><td>Luis Fonsi featuring Stefflon Don</td><td class=also></td></tr>
-<tr><td><b>Ddu-Du Ddu-Du</b></td><td>Blackpink</td><td class=also></td></tr>
-<tr><td><b>Familiar</b></td><td>Liam Payne and J Balvin</td><td class=also></td></tr>
-<tr><td><b>Finesse (Remix)</b></td><td>Bruno Mars featuring Cardi B</td><td class=also></td></tr>
-<tr><td><b>Fire</b></td><td>LLP featuring Mike Diamondz</td><td class=also></td></tr>
-<tr><td><b>Fire on the Dancefloor</b><small>PS4, Xbox One and Switch only; unlock code</small></td><td>Michelle Delamor</td><td class=also></td></tr>
-<tr><td><b>Havana</b></td><td>Camila Cabello</td><td class=also></td></tr>
-<tr><td><b>I Feel It Coming</b></td><td>The Weeknd featuring Daft Punk</td><td class=also></td></tr>
-<tr><td><b>I&#x27;m Still Standing</b></td><td>Elton John</td><td class=also></td></tr>
-<tr><td><b>Mad Love</b></td><td>Sean Paul and David Guetta featuring Becky G</td><td class=also></td></tr>
-<tr><td><b>Make Me Feel</b><small>PS4, Xbox One and Switch only</small></td><td>Janelle Monáe</td><td class=also></td></tr>
-<tr><td><b>Mama Mia</b></td><td>Mayra Verónica</td><td class=also></td></tr>
-<tr><td><b>Mi Mi Mi</b></td><td>Serebro</td><td class=also></td></tr>
-<tr><td><b>Miłość w Zakopanem</b></td><td>Sławomir</td><td class=also></td></tr>
-<tr><td><b>Narco</b></td><td>Blasterjaxx and Timmy Trumpet</td><td class=also></td></tr>
-<tr><td><b>New Reality</b></td><td>Gigi Rowe</td><td class=also></td></tr>
-<tr><td><b>New Rules</b></td><td>Dua Lipa</td><td class=also></td></tr>
-<tr><td><b>New World</b></td><td>Krewella and Yellow Claw featuring Vava</td><td class=also></td></tr>
-<tr><td><b>No Tears Left to Cry</b></td><td>Ariana Grande</td><td class=also></td></tr>
-<tr><td><b>Not Your Ordinary</b></td><td>Stella Mwangi</td><td class=also></td></tr>
-<tr><td><b>Obsesión</b></td><td>Aventura</td><td class=also></td></tr>
-<tr><td><b>OMG</b></td><td>Arash featuring Snoop Dogg</td><td class=also></td></tr>
-<tr><td><b>One Kiss</b></td><td>Calvin Harris and Dua Lipa</td><td class=also></td></tr>
-<tr><td><b>Pac-Man</b></td><td>Dancing Bros.</td><td class=also></td></tr>
-<tr><td><b>Rave in the Grave</b></td><td>AronChupa featuring Little Sis Nora</td><td class=also></td></tr>
-<tr><td><b>Sangria Wine</b></td><td>Pharrell Williams and Camila Cabello</td><td class=also></td></tr>
-<tr><td><b>Shaky Shaky</b></td><td>Daddy Yankee</td><td class=also></td></tr>
-<tr><td><b>Sugar</b></td><td>Maroon 5</td><td class=also></td></tr>
-<tr><td><b>Sweet Little Unforgettable Thing</b></td><td>Bea Miller</td><td class=also></td></tr>
-<tr><td><b>Sweet Sensation</b></td><td>Flo Rida</td><td class=also></td></tr>
-<tr><td><b>The Rhythm of the Night</b></td><td>Corona</td><td class=also></td></tr>
-<tr><td><b>Toy</b></td><td>Netta</td><td class=also></td></tr>
-<tr><td><b>Un Poco Loco</b></td><td>Anthony Gonzalez and Gael García Bernal</td><td class=also></td></tr>
-<tr><td><b>Water Me</b></td><td>Lizzo</td><td class=also></td></tr>
-<tr><td><b>Where Are You Now?</b></td><td>Lady Leshurr featuring Wiley</td><td class=also></td></tr>
-<tr><td><b>Work Work</b></td><td>Britney Spears</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/a-little-party-never-killed-nobody-fergie/">A Little Party Never Killed Nobody (All We Got)</a></b></td><td>Fergie featuring Q-Tip and GoonRock</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/adeyyo-ece-seckin/">Adeyyo</a></b></td><td>Ece Seçkin</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bang-bang-bang-big-bang/">Bang Bang Bang</a></b></td><td>Big Bang</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bum-bum-tam-tam-mc-fioti/">Bum Bum Tam Tam</a></b></td><td>MC Fioti, Future, J Balvin, Stefflon Don and Juan Magán</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/ca-plane-pour-moi-plastic-bertrand/">Ça Plane Pour Moi</a></b></td><td>Plastic Bertrand</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/calypso-luis-fonsi/">Calypso</a></b></td><td>Luis Fonsi featuring Stefflon Don</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/ddu-du-ddu-du-blackpink/">Ddu-Du Ddu-Du</a></b></td><td>Blackpink</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/familiar-liam-payne/">Familiar</a></b></td><td>Liam Payne and J Balvin</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/finesse-bruno-mars/">Finesse (Remix)</a></b></td><td>Bruno Mars featuring Cardi B</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/fire-llp/">Fire</a></b></td><td>LLP featuring Mike Diamondz</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/fire-on-the-dancefloor-michelle-delamor/">Fire on the Dancefloor</a></b><small>PS4, Xbox One and Switch only; unlock code</small></td><td>Michelle Delamor</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/havana-camila-cabello/">Havana</a></b></td><td>Camila Cabello</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-feel-it-coming-weeknd/">I Feel It Coming</a></b></td><td>The Weeknd featuring Daft Punk</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-m-still-standing-elton-john/">I&#x27;m Still Standing</a></b></td><td>Elton John</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/mad-love-sean-paul/">Mad Love</a></b></td><td>Sean Paul and David Guetta featuring Becky G</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/make-me-feel-janelle-monae/">Make Me Feel</a></b><small>PS4, Xbox One and Switch only</small></td><td>Janelle Monáe</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/mama-mia-mayra-veronica/">Mama Mia</a></b></td><td>Mayra Verónica</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/mi-mi-mi-serebro/">Mi Mi Mi</a></b></td><td>Serebro</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/milosc-w-zakopanem-slawomir/">Miłość w Zakopanem</a></b></td><td>Sławomir</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/narco-blasterjaxx/">Narco</a></b></td><td>Blasterjaxx and Timmy Trumpet</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/new-reality-gigi-rowe/">New Reality</a></b></td><td>Gigi Rowe</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/new-rules-dua-lipa/">New Rules</a></b></td><td>Dua Lipa</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/new-world-krewella/">New World</a></b></td><td>Krewella and Yellow Claw featuring Vava</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/no-tears-left-to-cry-ariana-grande/">No Tears Left to Cry</a></b></td><td>Ariana Grande</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/not-your-ordinary-stella-mwangi/">Not Your Ordinary</a></b></td><td>Stella Mwangi</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/obsesion-aventura/">Obsesión</a></b></td><td>Aventura</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/omg-arash/">OMG</a></b></td><td>Arash featuring Snoop Dogg</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/one-kiss-calvin-harris/">One Kiss</a></b></td><td>Calvin Harris and Dua Lipa</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/pac-man-dancing-bros/">Pac-Man</a></b></td><td>Dancing Bros.</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/rave-in-the-grave-aronchupa/">Rave in the Grave</a></b></td><td>AronChupa featuring Little Sis Nora</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sangria-wine-pharrell-williams/">Sangria Wine</a></b></td><td>Pharrell Williams and Camila Cabello</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/shaky-shaky-daddy-yankee/">Shaky Shaky</a></b></td><td>Daddy Yankee</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sugar-maroon-5/">Sugar</a></b></td><td>Maroon 5</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sweet-little-unforgettable-thing-bea-miller/">Sweet Little Unforgettable Thing</a></b></td><td>Bea Miller</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sweet-sensation-flo-rida/">Sweet Sensation</a></b></td><td>Flo Rida</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/the-rhythm-of-the-night-corona/">The Rhythm of the Night</a></b></td><td>Corona</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/toy-netta/">Toy</a></b></td><td>Netta</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/un-poco-loco-anthony-gonzalez/">Un Poco Loco</a></b></td><td>Anthony Gonzalez and Gael García Bernal</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/water-me-lizzo/">Water Me</a></b></td><td>Lizzo</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/where-are-you-now-lady-leshurr/">Where Are You Now?</a></b></td><td>Lady Leshurr featuring Wiley</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/work-work-britney-spears/">Work Work</a></b></td><td>Britney Spears</td><td class=also></td></tr>
 </tbody></table>
 <nav class="pn" aria-label="Other games"><div><a href="../just-dance-2018/">← Just Dance 2018</a></div><div><a href="../just-dance-2020/">Just Dance 2020 →</a></div></nav>
 </div></main>

@@ -49,6 +49,15 @@ footer{font-size:14px;color:var(--soft)}
 footer a{color:inherit}
 .all{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
 @media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 14px}}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.pick span{display:block;color:var(--soft);font-size:14px;font-weight:700}
+.pick a{font:600 18px/1.25 Fredoka,sans-serif;color:var(--ink)}
+main h2{font-size:26px;margin:0 0 14px}
+td a{color:var(--ink)}
+.more{columns:2 260px;padding-left:18px;margin:0 0 32px}
+.more a{color:var(--ink);font-weight:700}
+.hint{color:var(--soft);font-size:15px;margin:0 0 32px}
 </style>
 </head>
 <body>
@@ -61,47 +70,47 @@ footer a{color:inherit}
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
-<tr><td><b>Bang Bang! (My Neurodivergent Anthem)</b></td><td>Galantis</td><td class=also></td></tr>
-<tr><td><b>Basket Case</b></td><td>Green Day</td><td class=also></td></tr>
-<tr><td><b>Break Up with Your Girlfriend, I&#x27;m Bored</b></td><td>Ariana Grande</td><td class=also></td></tr>
-<tr><td><b>Calabria 2007</b></td><td>Enur featuring Natasja</td><td class=also></td></tr>
-<tr><td><b>Chattahoochee</b></td><td>Alan Jackson</td><td class=also></td></tr>
-<tr><td><b>Control Response</b></td><td>Hyper</td><td class=also></td></tr>
-<tr><td><b>Dubidubidu (Chipi Chipi Chapa Chapa)</b></td><td>Christell</td><td class=also></td></tr>
-<tr><td><b>Espresso</b></td><td>Sabrina Carpenter</td><td class=also></td></tr>
-<tr><td><b>Exes</b></td><td>Tate McRae</td><td class=also></td></tr>
-<tr><td><b>Halloween&#x27;s Here</b></td><td>The Just Dance Band</td><td class=also></td></tr>
-<tr><td><b>In the Shadows</b></td><td>The Rasmus</td><td class=also></td></tr>
-<tr><td><b>In Your Eyes (Remix)</b></td><td>The Weeknd featuring Doja Cat</td><td class=also></td></tr>
-<tr><td><b>Lovin on Me</b></td><td>Jack Harlow</td><td class=also></td></tr>
-<tr><td><b>Lunch</b></td><td>Billie Eilish</td><td class=also></td></tr>
-<tr><td><b>Mi Gente lo Siente</b></td><td>Don Elektron and Gotopo</td><td class=also></td></tr>
-<tr><td><b>Move Your Body</b></td><td>The Sunlight Shakers</td><td class=also></td></tr>
-<tr><td><b>My Heart Will Go On</b></td><td>Celine Dion</td><td class=also></td></tr>
-<tr><td><b>One Last Time</b></td><td>Ariana Grande</td><td class=also></td></tr>
-<tr><td><b>Padam Padam</b></td><td>Kylie Minogue</td><td class=also></td></tr>
-<tr><td><b>Paint the Town Red</b></td><td>Doja Cat</td><td class=also></td></tr>
-<tr><td><b>Party in the U.S.A.</b></td><td>Miley Cyrus</td><td class=also></td></tr>
-<tr><td><b>Payphone</b></td><td>Maroon 5 featuring Wiz Khalifa</td><td class=also></td></tr>
-<tr><td><b>Pink Venom</b></td><td>Blackpink</td><td class=also></td></tr>
-<tr><td><b>Play Date</b></td><td>Melanie Martinez</td><td class=also></td></tr>
-<tr><td><b>Poker Face</b></td><td>Lady Gaga</td><td class=also></td></tr>
-<tr><td><b>Sleigh Ride</b></td><td>The Ronettes</td><td class=also></td></tr>
-<tr><td><b>Something I Can Feel</b></td><td>Mandy Harvey</td><td class=also></td></tr>
-<tr><td><b>SpongeBob&#x27;s Birthday</b></td><td>Groove Century</td><td class=also></td></tr>
-<tr><td><b>Stop This Fire</b></td><td>Nius</td><td class=also></td></tr>
-<tr><td><b>Sunlight</b></td><td>The Just Dance Band</td><td class=also></td></tr>
-<tr><td><b>Sweet Melody</b></td><td>Little Mix</td><td class=also></td></tr>
-<tr><td><b>The Boy Is Mine</b></td><td>Ariana Grande</td><td class=also></td></tr>
-<tr><td><b>The Lion Sleeps Tonight (Wimoweh)</b></td><td>The Tokens</td><td class=also></td></tr>
-<tr><td><b>Training Season</b></td><td>Dua Lipa</td><td class=also></td></tr>
-<tr><td><b>Unstoppable</b></td><td>Sia</td><td class=also></td></tr>
-<tr><td><b>Vogue</b></td><td>Madonna</td><td class=also></td></tr>
-<tr><td><b>We Can&#x27;t Be Friends (Wait for Your Love)</b></td><td>Ariana Grande</td><td class=also></td></tr>
-<tr><td><b>Whenever, Wherever</b></td><td>Shakira</td><td class=also></td></tr>
-<tr><td><b>Yeah!</b></td><td>Usher featuring Lil Jon</td><td class=also></td></tr>
-<tr><td><b>Yes, And?</b></td><td>Ariana Grande</td><td class=also></td></tr>
-<tr><td><b>You Love Who You Love</b></td><td>Zara Larsson</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bang-bang-galantis/">Bang Bang! (My Neurodivergent Anthem)</a></b></td><td>Galantis</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/basket-case-green-day/">Basket Case</a></b></td><td>Green Day</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/break-up-with-your-girlfriend-i-m-bored-ariana-grande/">Break Up with Your Girlfriend, I&#x27;m Bored</a></b></td><td>Ariana Grande</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/calabria-2007-enur/">Calabria 2007</a></b></td><td>Enur featuring Natasja</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/chattahoochee-alan-jackson/">Chattahoochee</a></b></td><td>Alan Jackson</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/control-response-hyper/">Control Response</a></b></td><td>Hyper</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/dubidubidu-christell/">Dubidubidu (Chipi Chipi Chapa Chapa)</a></b></td><td>Christell</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/espresso-sabrina-carpenter/">Espresso</a></b></td><td>Sabrina Carpenter</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/exes-tate-mcrae/">Exes</a></b></td><td>Tate McRae</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/halloween-s-here-just-dance-band/">Halloween&#x27;s Here</a></b></td><td>The Just Dance Band</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/in-the-shadows-rasmus/">In the Shadows</a></b></td><td>The Rasmus</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/in-your-eyes-weeknd/">In Your Eyes (Remix)</a></b></td><td>The Weeknd featuring Doja Cat</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/lovin-on-me-jack-harlow/">Lovin on Me</a></b></td><td>Jack Harlow</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/lunch-billie-eilish/">Lunch</a></b></td><td>Billie Eilish</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/mi-gente-lo-siente-don-elektron/">Mi Gente lo Siente</a></b></td><td>Don Elektron and Gotopo</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/move-your-body-sunlight-shakers/">Move Your Body</a></b></td><td>The Sunlight Shakers</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/my-heart-will-go-on-celine-dion/">My Heart Will Go On</a></b></td><td>Celine Dion</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/one-last-time-ariana-grande/">One Last Time</a></b></td><td>Ariana Grande</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/padam-padam-kylie-minogue/">Padam Padam</a></b></td><td>Kylie Minogue</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/paint-the-town-red-doja-cat/">Paint the Town Red</a></b></td><td>Doja Cat</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/party-in-the-u-s-a-miley-cyrus/">Party in the U.S.A.</a></b></td><td>Miley Cyrus</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/payphone-maroon-5/">Payphone</a></b></td><td>Maroon 5 featuring Wiz Khalifa</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/pink-venom-blackpink/">Pink Venom</a></b></td><td>Blackpink</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/play-date-melanie-martinez/">Play Date</a></b></td><td>Melanie Martinez</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/poker-face-lady-gaga/">Poker Face</a></b></td><td>Lady Gaga</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sleigh-ride-ronettes/">Sleigh Ride</a></b></td><td>The Ronettes</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/something-i-can-feel-mandy-harvey/">Something I Can Feel</a></b></td><td>Mandy Harvey</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/spongebob-s-birthday-groove-century/">SpongeBob&#x27;s Birthday</a></b></td><td>Groove Century</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/stop-this-fire-nius/">Stop This Fire</a></b></td><td>Nius</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sunlight-just-dance-band/">Sunlight</a></b></td><td>The Just Dance Band</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sweet-melody-little-mix/">Sweet Melody</a></b></td><td>Little Mix</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/the-boy-is-mine-ariana-grande/">The Boy Is Mine</a></b></td><td>Ariana Grande</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/the-lion-sleeps-tonight-tokens/">The Lion Sleeps Tonight (Wimoweh)</a></b></td><td>The Tokens</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/training-season-dua-lipa/">Training Season</a></b></td><td>Dua Lipa</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/unstoppable-sia/">Unstoppable</a></b></td><td>Sia</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/vogue-madonna/">Vogue</a></b></td><td>Madonna</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/we-can-t-be-friends-ariana-grande/">We Can&#x27;t Be Friends (Wait for Your Love)</a></b></td><td>Ariana Grande</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/whenever-wherever-shakira/">Whenever, Wherever</a></b></td><td>Shakira</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/yeah-usher/">Yeah!</a></b></td><td>Usher featuring Lil Jon</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/yes-and-ariana-grande/">Yes, And?</a></b></td><td>Ariana Grande</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/you-love-who-you-love-zara-larsson/">You Love Who You Love</a></b></td><td>Zara Larsson</td><td class=also></td></tr>
 </tbody></table>
 <nav class="pn" aria-label="Other games"><div><a href="../just-dance-2024-edition/">← Just Dance 2024 Edition</a></div><div><a href="../just-dance-2026-edition/">Just Dance 2026 Edition →</a></div></nav>
 </div></main>

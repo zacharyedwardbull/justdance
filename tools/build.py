@@ -96,33 +96,50 @@ Tracklists are each game's on-disc songs as listed on <a href="https://en.wikipe
 <nav class="all" aria-label="Song lists by game">{links}</nav>
 </div></footer>"""
 
-by_year = sorted(games, key=lambda g: (g["year"], games.index(g)))
-urls = [SITE + "/"]
-for idx, g in enumerate(by_year):
-    songs = sorted(g["songs"], key=sort_key)
-    n = len(songs)
-    pl = join_list(plats(g))
-    title = f"{g['name']} song list: all {n} songs"
-    desc = (f"Every song on {g['name']} ({g['year']}): all {n} tracks with artists, "
-            f"which other Just Dance games have them, and console or region notes. "
-            f"Released on {pl}.")
-    extra = ""
-    if g["id"] == "jdgh":
-        extra = " In Europe the Wii version was sold as Just Dance: Best Of."
-    rows = []
-    for s in songs:
-        others = [o for o in where[key(s["t"], s["a"])] if o is not g]
-        others = sorted({o["id"]: o for o in others}.values(), key=lambda o: -o["year"])
-        also = "".join(f'<a href="../{o["s"]}/" style="background:{o["c"]}">{e(o["name"])}</a>' for o in others)
-        note = f"<small>{e(s['n'])}</small>" if s["n"] else ""
-        rows.append(f"<tr><td><b>{e(s['t'])}</b>{note}</td><td>{e(s['a'])}</td><td class=also>{also}</td></tr>")
-    prev = by_year[idx - 1] if idx > 0 else None
-    nxt = by_year[idx + 1] if idx + 1 < len(by_year) else None
-    pn = (f'<div>{f"<a href=\"../{prev["s"]}/\">← {e(prev["name"])}</a>" if prev else ""}</div>'
-          f'<div>{f"<a href=\"../{nxt["s"]}/\">{e(nxt["name"])} →</a>" if nxt else ""}</div>')
-    url = f"{SITE}/{g['s']}/"
-    urls.append(url)
-    page = f"""<!DOCTYPE html>
+# ---------- song records (same merging rules as the finder's JavaScript) ----------
+CONSOLES = ["Wii", "Wii U", "Switch", "PS3", "PS4", "PS5", "Xbox 360", "Xbox One", "Xbox Series"]
+PRX = {"Wii": r"\bWii\b(?! U)", "Wii U": r"Wii U", "Switch": r"Switch", "PS3": r"PS3", "PS4": r"PS4",
+       "PS5": r"PS5", "Xbox 360": r"Xbox 360", "Xbox One": r"Xbox One", "Xbox Series": r"Xbox Series"}
+
+def hide_for(n, p):
+    if not n:
+        return False
+    if p == "Wii" and re.search(r"not on Wii\b|China only", n):
+        return True
+    if re.search(r" only\b", n) and re.search(r"PS\d|Xbox|Switch|Wii", n):
+        return not re.search(PRX[p], n)
+    return False
+
+def lead_name(a):
+    return re.split(r" featuring | feat\. | and | vs\. |, | & ", a)[0].strip()
+
+def slugify(x):
+    return re.sub(r"[^a-z0-9]+", "-", fold(x).replace("$", "s").replace("ł", "l")).strip("-")
+
+def song_slug(t, a):
+    lead = re.sub(r"^the ", "", fold(lead_name(a)))
+    return slugify(re.sub(r"\(.*?\)", "", t)) + "-" + slugify(lead)
+
+records = {}
+for g in games:
+    for s in g["songs"]:
+        k = key(s["t"], s["a"])
+        if k not in records:
+            records[k] = {"t": s["t"], "a": s["a"], "slug": song_slug(s["t"], s["a"]), "in": []}
+        records[k]["in"].append((g, s["n"]))
+slugs = [r["slug"] for r in records.values()]
+dupes = {x for x in slugs if slugs.count(x) > 1}
+assert not dupes, f"song slugs clash: {dupes}"
+
+by_artist = {}
+for r in records.values():
+    by_artist.setdefault(re.sub(r"^the ", "", fold(lead_name(r["a"]))), []).append(r)
+
+def song_href(s, up):
+    return f'{up}songs/{records[key(s["t"], s["a"])]["slug"]}/'
+
+def head(title, desc, url, og_title, up):
+    return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -132,26 +149,71 @@ for idx, g in enumerate(by_year):
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Just Dance song finder">
-<meta property="og:title" content="{e(g['name'])} song list">
+<meta property="og:title" content="{e(og_title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{up}favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 {CSS}
+.pick{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}}
+.pick li{{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}}
+.pick span{{display:block;color:var(--soft);font-size:14px;font-weight:700}}
+.pick a{{font:600 18px/1.25 Fredoka,sans-serif;color:var(--ink)}}
+main h2{{font-size:26px;margin:0 0 14px}}
+td a{{color:var(--ink)}}
+.more{{columns:2 260px;padding-left:18px;margin:0 0 32px}}
+.more a{{color:var(--ink);font-weight:700}}
+.hint{{color:var(--soft);font-size:15px;margin:0 0 32px}}
 </style>
 </head>
-<body>
+<body>"""
+
+def search_form(up):
+    return (f'<form action="{up}" method="get" role="search"><input name="q" type="search" '
+            f'placeholder="Find a song in any Just Dance game" aria-label="Search all Just Dance songs">'
+            f'<button>Search</button></form>')
+
+def write(path, page):
+    out = ROOT / path / "index.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(page)
+
+# ---------- game pages ----------
+by_year = sorted(games, key=lambda g: (g["year"], games.index(g)))
+urls = [SITE + "/"]
+for idx, g in enumerate(by_year):
+    songs = sorted(g["songs"], key=sort_key)
+    n = len(songs)
+    pl = join_list(plats(g))
+    desc = (f"Every song on {g['name']} ({g['year']}): all {n} tracks with artists, "
+            f"which other Just Dance games have them, and console or region notes. Released on {pl}.")
+    extra = " In Europe the Wii version was sold as Just Dance: Best Of." if g["id"] == "jdgh" else ""
+    rows = []
+    for s in songs:
+        others = [o for o, _ in records[key(s["t"], s["a"])]["in"] if o is not g]
+        others = sorted({o["id"]: o for o in others}.values(), key=lambda o: -o["year"])
+        also = "".join(f'<a href="../{o["s"]}/" style="background:{o["c"]}">{e(o["name"])}</a>' for o in others)
+        note = f"<small>{e(s['n'])}</small>" if s["n"] else ""
+        rows.append(f'<tr><td><b><a href="{song_href(s, "../")}">{e(s["t"])}</a></b>{note}</td>'
+                    f'<td>{e(s["a"])}</td><td class=also>{also}</td></tr>')
+    prev = by_year[idx - 1] if idx > 0 else None
+    nxt = by_year[idx + 1] if idx + 1 < len(by_year) else None
+    pn = (f'<div>{f"<a href=\"../{prev["s"]}/\">← {e(prev["name"])}</a>" if prev else ""}</div>'
+          f'<div>{f"<a href=\"../{nxt["s"]}/\">{e(nxt["name"])} →</a>" if nxt else ""}</div>')
+    url = f"{SITE}/{g['s']}/"
+    urls.append(url)
+    write(g["s"], head(f"{g['name']} song list: all {n} songs", desc, url, f"{g['name']} song list", "../") + f"""
 <header class="band"><div class="wrap">
 <a class="crumb" href="../">← Search all Just Dance songs</a>
 <h1>{e(g['name'])} song list</h1>
 <p>{e(g['name'])} came out in {g['year']} on {e(pl)}. It has {n} songs on the disc, listed below with the other Just Dance games that also include each one.{e(extra)}</p>
 <div class="chips">{''.join(f'<span>{e(p)}</span>' for p in plats(g))}</div>
-<form action="../" method="get" role="search"><input name="q" type="search" placeholder="Find a song in any Just Dance game" aria-label="Search all Just Dance songs"><button>Search</button></form>
+{search_form("../")}
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
@@ -162,10 +224,61 @@ for idx, g in enumerate(by_year):
 {FOOTER.format(links=game_links(g, "../"))}
 </body>
 </html>
-"""
-    out = ROOT / g["s"] / "index.html"
-    out.parent.mkdir(exist_ok=True)
-    out.write_text(page)
+""")
+
+# ---------- song pages ----------
+for r in sorted(records.values(), key=sort_key):
+    up = "../../"
+    ins = sorted(r["in"], key=lambda x: -x[0]["year"])
+    gnames = [f"{g['name']} ({g['year']})" for g, _ in ins]
+    if len(ins) == 1:
+        answer = f"{r['t']} by {r['a']} is on {gnames[0]}."
+    else:
+        answer = f"{r['t']} by {r['a']} is on {len(ins)} Just Dance games: {join_list(gnames)}."
+    picks = []
+    for c in CONSOLES:
+        best = next(((g, n) for g, n in ins if c in g["p"] and not hide_for(n, c)), None)
+        if best:
+            g, n = best
+            note = f" <small>({e(n)})</small>" if n else ""
+            picks.append(f'<li><span>On {e(PLAT_NAMES.get(c, c))}</span><a href="{up}{g["s"]}/">{e(g["name"])}</a>{note}</li>')
+    rows = "".join(
+        f'<tr><td><b><a href="{up}{g["s"]}/">{e(g["name"])}</a></b>{f"<small>{e(n)}</small>" if n else ""}</td>'
+        f'<td>{g["year"]}</td><td>{e(", ".join(plats(g)))}</td></tr>' for g, n in ins)
+    artist = lead_name(r["a"])
+    more = [o for o in by_artist[re.sub(r"^the ", "", fold(artist))] if o is not r]
+    more_html = ""
+    if more:
+        items = "".join(
+            f'<li><a href="{up}songs/{o["slug"]}/">{e(o["t"])}</a> · '
+            f'{e(join_list(sorted({g["name"] for g, _ in o["in"]})))}</li>' for o in sorted(more, key=sort_key))
+        more_html = f"<h2>More {e(artist)} songs in Just Dance</h2><ul class=more>{items}</ul>"
+    platforms_note = ("Where several games have it, this shows the newest one for each console. " if len(ins) > 1 else "")
+    desc = (f"{answer} See which Just Dance disc to play it on for Wii, Switch, PlayStation or Xbox, "
+            f"with region and console notes.")
+    url = f"{SITE}/songs/{r['slug']}/"
+    urls.append(url)
+    write(f"songs/{r['slug']}", head(f"{r['t']} ({artist}) in Just Dance: which game has it", desc, url,
+                                     f"Which Just Dance has {r['t']}?", up) + f"""
+<header class="band"><div class="wrap">
+<a class="crumb" href="{up}">← Search all Just Dance songs</a>
+<h1>Which Just Dance has {e(r['t'])}?</h1>
+<p>{e(answer)}</p>
+{search_form(up)}
+</div></header>
+<main class="band"><div class="wrap">
+<h2>Which disc to play it on</h2>
+<p class="hint">{platforms_note}Consoles not listed have no Just Dance disc with this song.</p>
+<ul class="pick">{''.join(picks) or '<li>Not on any disc for the consoles covered here.</li>'}</ul>
+<h2>Every Just Dance game with this song</h2>
+<table><thead><tr><th>Game</th><th>Year</th><th>Consoles</th></tr></thead><tbody>{rows}</tbody></table>
+<p class="hint" style="margin-top:14px">It may also be on Just Dance Unlimited or Just Dance+, which aren't covered here.</p>
+{more_html}
+</div></main>
+{FOOTER.format(links=game_links(None, up))}
+</body>
+</html>
+""")
 
 # footer links on the main page
 new = re.sub(r"<!--games-->.*?<!--/games-->", lambda _: "<!--games-->" + game_links() + "<!--/games-->", src, flags=re.S)
@@ -175,4 +288,4 @@ INDEX.write_text(new)
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
 (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
-print(f"Built {len(games)} game pages, sitemap with {len(urls)} URLs")
+print(f"Built {len(games)} game pages and {len(records)} song pages; sitemap has {len(urls)} URLs")

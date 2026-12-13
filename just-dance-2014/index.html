@@ -49,6 +49,15 @@ footer{font-size:14px;color:var(--soft)}
 footer a{color:inherit}
 .all{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
 @media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 14px}}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.pick span{display:block;color:var(--soft);font-size:14px;font-weight:700}
+.pick a{font:600 18px/1.25 Fredoka,sans-serif;color:var(--ink)}
+main h2{font-size:26px;margin:0 0 14px}
+td a{color:var(--ink)}
+.more{columns:2 260px;padding-left:18px;margin:0 0 32px}
+.more a{color:var(--ink);font-weight:700}
+.hint{color:var(--soft);font-size:15px;margin:0 0 32px}
 </style>
 </head>
 <body>
@@ -61,56 +70,56 @@ footer a{color:inherit}
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
-<tr><td><b>99 Luftballons</b></td><td>Nena</td><td class=also></td></tr>
-<tr><td><b>Alfonso Signorini (Eroe Nazionale)</b><small>PAL only</small></td><td>Fedez</td><td class=also></td></tr>
-<tr><td><b>Applause</b></td><td>Lady Gaga</td><td class=also></td></tr>
-<tr><td><b>Aquarius/Let the Sunshine In</b></td><td>The 5th Dimension</td><td class=also></td></tr>
-<tr><td><b>Blame It on the Boogie</b></td><td>The Jacksons</td><td class=also></td></tr>
-<tr><td><b>Blurred Lines</b></td><td>Robin Thicke featuring Pharrell Williams</td><td class=also></td></tr>
-<tr><td><b>C&#x27;mon</b></td><td>Ke$ha</td><td class=also></td></tr>
-<tr><td><b>Candy</b></td><td>Robbie Williams</td><td class=also></td></tr>
-<tr><td><b>Careless Whisper</b></td><td>George Michael</td><td class=also></td></tr>
-<tr><td><b>Could You Be Loved</b></td><td>Bob Marley</td><td class=also></td></tr>
-<tr><td><b>Dançando</b><small>NTSC only</small></td><td>Ivete Sangalo</td><td class=also></td></tr>
-<tr><td><b>Danse (Pop Version)</b><small>PAL only</small></td><td>Tal</td><td class=also></td></tr>
-<tr><td><b>Feel So Right</b></td><td>Imposs featuring Konshens</td><td class=also></td></tr>
-<tr><td><b>Feel This Moment</b></td><td>Pitbull featuring Christina Aguilera</td><td class=also></td></tr>
-<tr><td><b>Fine China</b></td><td>Chris Brown</td><td class=also></td></tr>
-<tr><td><b>Flashdance... What a Feeling</b></td><td>Irene Cara</td><td class=also></td></tr>
-<tr><td><b>Follow the Leader</b></td><td>Wisin &amp; Yandel featuring Jennifer Lopez</td><td class=also></td></tr>
-<tr><td><b>Gentleman</b></td><td>Psy</td><td class=also></td></tr>
-<tr><td><b>Get Lucky</b></td><td>Daft Punk featuring Pharrell Williams</td><td class=also></td></tr>
-<tr><td><b>Ghostbusters</b></td><td>Ray Parker Jr.</td><td class=also></td></tr>
-<tr><td><b>Gimme! Gimme! Gimme! (A Man After Midnight)</b></td><td>ABBA</td><td class=also></td></tr>
-<tr><td><b>I Kissed a Girl</b></td><td>Katy Perry</td><td class=also></td></tr>
-<tr><td><b>I Will Survive</b></td><td>Gloria Gaynor</td><td class=also></td></tr>
-<tr><td><b>In the Summertime</b></td><td>Mungo Jerry</td><td class=also></td></tr>
-<tr><td><b>Isidora</b></td><td>Bog Bog Orkestar</td><td class=also></td></tr>
-<tr><td><b>It&#x27;s You</b></td><td>Duck Sauce</td><td class=also></td></tr>
-<tr><td><b>Just a Gigolo</b></td><td>Louis Prima</td><td class=also></td></tr>
-<tr><td><b>Just Dance</b></td><td>Lady Gaga featuring Colby O&#x27;Donis</td><td class=also></td></tr>
-<tr><td><b>Kiss You</b></td><td>One Direction</td><td class=also></td></tr>
-<tr><td><b>Limbo</b></td><td>Daddy Yankee</td><td class=also></td></tr>
-<tr><td><b>Love Boat</b></td><td>Jack Jones</td><td class=also></td></tr>
-<tr><td><b>María</b></td><td>Ricky Martin</td><td class=also></td></tr>
-<tr><td><b>Miss Understood</b></td><td>Sammie</td><td class=also></td></tr>
-<tr><td><b>Moskau</b></td><td>Dschinghis Khan</td><td class=also></td></tr>
-<tr><td><b>Nitro Bot</b></td><td>Sentai Express</td><td class=also><a href="../just-dance-2015/" style="background:#3a52d9">Just Dance 2015</a></td></tr>
-<tr><td><b>Pound the Alarm</b></td><td>Nicki Minaj</td><td class=also></td></tr>
-<tr><td><b>Prince Ali</b></td><td>Robin Williams</td><td class=also></td></tr>
-<tr><td><b>Rich Girl</b></td><td>Gwen Stefani featuring Eve</td><td class=also></td></tr>
-<tr><td><b>Safe and Sound</b><small>Garnier promo code unlock</small></td><td>Capital Cities</td><td class=also></td></tr>
-<tr><td><b>She Wolf (Falling to Pieces)</b></td><td>David Guetta featuring Sia</td><td class=also></td></tr>
-<tr><td><b>Starships</b></td><td>Nicki Minaj</td><td class=also></td></tr>
-<tr><td><b>#thatPOWER</b></td><td>will.i.am featuring Justin Bieber</td><td class=also></td></tr>
-<tr><td><b>The Other Side</b><small>NTSC only</small></td><td>Jason Derulo</td><td class=also></td></tr>
-<tr><td><b>The Way</b></td><td>Ariana Grande featuring Mac Miller</td><td class=also></td></tr>
-<tr><td><b>Troublemaker</b></td><td>Olly Murs featuring Flo Rida</td><td class=also></td></tr>
-<tr><td><b>Turn Up the Love</b></td><td>Far East Movement featuring Cover Drive</td><td class=also></td></tr>
-<tr><td><b>Waking Up in Vegas</b><small>Popchips promo code unlock</small></td><td>Katy Perry</td><td class=also></td></tr>
-<tr><td><b>Where Have You Been</b></td><td>Rihanna</td><td class=also></td></tr>
-<tr><td><b>Wild</b></td><td>Jessie J featuring Big Sean</td><td class=also></td></tr>
-<tr><td><b>Y.M.C.A.</b></td><td>Village People</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/99-luftballons-nena/">99 Luftballons</a></b></td><td>Nena</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/alfonso-signorini-fedez/">Alfonso Signorini (Eroe Nazionale)</a></b><small>PAL only</small></td><td>Fedez</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/applause-lady-gaga/">Applause</a></b></td><td>Lady Gaga</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/aquarius-let-the-sunshine-in-5th-dimension/">Aquarius/Let the Sunshine In</a></b></td><td>The 5th Dimension</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/blame-it-on-the-boogie-jacksons/">Blame It on the Boogie</a></b></td><td>The Jacksons</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/blurred-lines-robin-thicke/">Blurred Lines</a></b></td><td>Robin Thicke featuring Pharrell Williams</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/c-mon-kesha/">C&#x27;mon</a></b></td><td>Ke$ha</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/candy-robbie-williams/">Candy</a></b></td><td>Robbie Williams</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/careless-whisper-george-michael/">Careless Whisper</a></b></td><td>George Michael</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/could-you-be-loved-bob-marley/">Could You Be Loved</a></b></td><td>Bob Marley</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/dancando-ivete-sangalo/">Dançando</a></b><small>NTSC only</small></td><td>Ivete Sangalo</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/danse-tal/">Danse (Pop Version)</a></b><small>PAL only</small></td><td>Tal</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/feel-so-right-imposs/">Feel So Right</a></b></td><td>Imposs featuring Konshens</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/feel-this-moment-pitbull/">Feel This Moment</a></b></td><td>Pitbull featuring Christina Aguilera</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/fine-china-chris-brown/">Fine China</a></b></td><td>Chris Brown</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/flashdance-what-a-feeling-irene-cara/">Flashdance... What a Feeling</a></b></td><td>Irene Cara</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/follow-the-leader-wisin/">Follow the Leader</a></b></td><td>Wisin &amp; Yandel featuring Jennifer Lopez</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/gentleman-psy/">Gentleman</a></b></td><td>Psy</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/get-lucky-daft-punk/">Get Lucky</a></b></td><td>Daft Punk featuring Pharrell Williams</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/ghostbusters-ray-parker-jr/">Ghostbusters</a></b></td><td>Ray Parker Jr.</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/gimme-gimme-gimme-abba/">Gimme! Gimme! Gimme! (A Man After Midnight)</a></b></td><td>ABBA</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-kissed-a-girl-katy-perry/">I Kissed a Girl</a></b></td><td>Katy Perry</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-will-survive-gloria-gaynor/">I Will Survive</a></b></td><td>Gloria Gaynor</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/in-the-summertime-mungo-jerry/">In the Summertime</a></b></td><td>Mungo Jerry</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/isidora-bog-bog-orkestar/">Isidora</a></b></td><td>Bog Bog Orkestar</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/it-s-you-duck-sauce/">It&#x27;s You</a></b></td><td>Duck Sauce</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/just-a-gigolo-louis-prima/">Just a Gigolo</a></b></td><td>Louis Prima</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/just-dance-lady-gaga/">Just Dance</a></b></td><td>Lady Gaga featuring Colby O&#x27;Donis</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/kiss-you-one-direction/">Kiss You</a></b></td><td>One Direction</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/limbo-daddy-yankee/">Limbo</a></b></td><td>Daddy Yankee</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/love-boat-jack-jones/">Love Boat</a></b></td><td>Jack Jones</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/maria-ricky-martin/">María</a></b></td><td>Ricky Martin</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/miss-understood-sammie/">Miss Understood</a></b></td><td>Sammie</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/moskau-dschinghis-khan/">Moskau</a></b></td><td>Dschinghis Khan</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/nitro-bot-sentai-express/">Nitro Bot</a></b></td><td>Sentai Express</td><td class=also><a href="../just-dance-2015/" style="background:#3a52d9">Just Dance 2015</a></td></tr>
+<tr><td><b><a href="../songs/pound-the-alarm-nicki-minaj/">Pound the Alarm</a></b></td><td>Nicki Minaj</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/prince-ali-robin-williams/">Prince Ali</a></b></td><td>Robin Williams</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/rich-girl-gwen-stefani/">Rich Girl</a></b></td><td>Gwen Stefani featuring Eve</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/safe-and-sound-capital-cities/">Safe and Sound</a></b><small>Garnier promo code unlock</small></td><td>Capital Cities</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/she-wolf-david-guetta/">She Wolf (Falling to Pieces)</a></b></td><td>David Guetta featuring Sia</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/starships-nicki-minaj/">Starships</a></b></td><td>Nicki Minaj</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/thatpower-will-i-am/">#thatPOWER</a></b></td><td>will.i.am featuring Justin Bieber</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/the-other-side-jason-derulo/">The Other Side</a></b><small>NTSC only</small></td><td>Jason Derulo</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/the-way-ariana-grande/">The Way</a></b></td><td>Ariana Grande featuring Mac Miller</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/troublemaker-olly-murs/">Troublemaker</a></b></td><td>Olly Murs featuring Flo Rida</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/turn-up-the-love-far-east-movement/">Turn Up the Love</a></b></td><td>Far East Movement featuring Cover Drive</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/waking-up-in-vegas-katy-perry/">Waking Up in Vegas</a></b><small>Popchips promo code unlock</small></td><td>Katy Perry</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/where-have-you-been-rihanna/">Where Have You Been</a></b></td><td>Rihanna</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/wild-jessie-j/">Wild</a></b></td><td>Jessie J featuring Big Sean</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/y-m-c-a-village-people/">Y.M.C.A.</a></b></td><td>Village People</td><td class=also></td></tr>
 </tbody></table>
 <nav class="pn" aria-label="Other games"><div><a href="../just-dance-4/">← Just Dance 4</a></div><div><a href="../just-dance-2015/">Just Dance 2015 →</a></div></nav>
 </div></main>

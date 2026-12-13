@@ -49,6 +49,15 @@ footer{font-size:14px;color:var(--soft)}
 footer a{color:inherit}
 .all{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
 @media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 14px}}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.pick span{display:block;color:var(--soft);font-size:14px;font-weight:700}
+.pick a{font:600 18px/1.25 Fredoka,sans-serif;color:var(--ink)}
+main h2{font-size:26px;margin:0 0 14px}
+td a{color:var(--ink)}
+.more{columns:2 260px;padding-left:18px;margin:0 0 32px}
+.more a{color:var(--ink);font-weight:700}
+.hint{color:var(--soft);font-size:15px;margin:0 0 32px}
 </style>
 </head>
 <body>
@@ -61,56 +70,56 @@ footer a{color:inherit}
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
-<tr><td><b>Ain&#x27;t No Other Man</b><small>Wii U only</small></td><td>Christina Aguilera</td><td class=also></td></tr>
-<tr><td><b>Aserejé (The Ketchup Song)</b></td><td>Las Ketchup</td><td class=also></td></tr>
-<tr><td><b>Beauty and a Beat</b></td><td>Justin Bieber featuring Nicki Minaj</td><td class=also></td></tr>
-<tr><td><b>Beware of the Boys (Mundian To Bach Ke)</b></td><td>Panjabi MC</td><td class=also></td></tr>
-<tr><td><b>Brand New Start</b><small>Cheetos code unlock</small></td><td>Anja</td><td class=also></td></tr>
-<tr><td><b>Call Me Maybe</b></td><td>Carly Rae Jepsen</td><td class=also></td></tr>
-<tr><td><b>Can&#x27;t Take My Eyes Off You</b></td><td>Boys Town Gang</td><td class=also></td></tr>
-<tr><td><b>Cercavo Amore</b><small>PAL only</small></td><td>Emma</td><td class=also></td></tr>
-<tr><td><b>Crazy Little Thing</b></td><td>Anja</td><td class=also></td></tr>
-<tr><td><b>Crucified</b></td><td>Army of Lovers</td><td class=also></td></tr>
-<tr><td><b>Diggin&#x27; in the Dirt</b><small>PAL only</small></td><td>Stefanie Heinzmann</td><td class=also></td></tr>
-<tr><td><b>Disturbia</b></td><td>Rihanna</td><td class=also></td></tr>
-<tr><td><b>Domino</b><small>Wii U only</small></td><td>Jessie J</td><td class=also></td></tr>
-<tr><td><b>Everybody Needs Somebody to Love</b></td><td>The Blues Brothers</td><td class=also></td></tr>
-<tr><td><b>Good Feeling</b></td><td>Flo Rida</td><td class=also></td></tr>
-<tr><td><b>Good Girl</b><small>NTSC only</small></td><td>Carrie Underwood</td><td class=also></td></tr>
-<tr><td><b>Hit &#x27;Em Up Style (Oops!)</b></td><td>Blu Cantrell</td><td class=also></td></tr>
-<tr><td><b>Hot for Me</b></td><td>A.K.A</td><td class=also></td></tr>
-<tr><td><b>I Like It</b></td><td>The Blackout All-Stars</td><td class=also></td></tr>
-<tr><td><b>(I&#x27;ve Had) The Time of My Life</b></td><td>Bill Medley and Jennifer Warnes</td><td class=also></td></tr>
-<tr><td><b>Istanbul (Not Constantinople)</b></td><td>They Might Be Giants</td><td class=also></td></tr>
-<tr><td><b>Jailhouse Rock</b></td><td>Elvis Presley</td><td class=also></td></tr>
-<tr><td><b>Livin&#x27; la Vida Loca</b></td><td>Ricky Martin</td><td class=also></td></tr>
-<tr><td><b>Love You Like a Love Song</b></td><td>Selena Gomez &amp; the Scene</td><td class=also></td></tr>
-<tr><td><b>Make the Party (Don&#x27;t Stop)</b><small>not on NTSC Wii</small></td><td>Bunny Beatz featuring Liquid</td><td class=also></td></tr>
-<tr><td><b>Maneater</b></td><td>Nelly Furtado</td><td class=also></td></tr>
-<tr><td><b>Mas Que Nada</b></td><td>Sérgio Mendes featuring The Black Eyed Peas</td><td class=also></td></tr>
-<tr><td><b>Moves Like Jagger</b></td><td>Maroon 5 featuring Christina Aguilera</td><td class=also></td></tr>
-<tr><td><b>Mr. Saxobeat</b></td><td>Alexandra Stan</td><td class=also></td></tr>
-<tr><td><b>Never Gonna Give You Up</b></td><td>Rick Astley</td><td class=also></td></tr>
-<tr><td><b>Oh No!</b></td><td>Marina and the Diamonds</td><td class=also></td></tr>
-<tr><td><b>On the Floor</b></td><td>Jennifer Lopez featuring Pitbull</td><td class=also></td></tr>
-<tr><td><b>Oops!... I Did It Again</b></td><td>Britney Spears</td><td class=also></td></tr>
-<tr><td><b>Rock Lobster</b></td><td>The B-52&#x27;s</td><td class=also></td></tr>
-<tr><td><b>Rock n&#x27; Roll (Will Take You to the Mountain)</b></td><td>Skrillex</td><td class=also></td></tr>
-<tr><td><b>Run the Show</b></td><td>Kat DeLuna featuring Busta Rhymes</td><td class=also></td></tr>
-<tr><td><b>So What</b></td><td>P!nk</td><td class=also></td></tr>
-<tr><td><b>Some Catchin&#x27; Up to Do</b></td><td>Sammy</td><td class=also></td></tr>
-<tr><td><b>Super Bass</b></td><td>Nicki Minaj</td><td class=also></td></tr>
-<tr><td><b>Superstition</b></td><td>Stevie Wonder</td><td class=also></td></tr>
-<tr><td><b>The Final Countdown</b></td><td>Europe</td><td class=also></td></tr>
-<tr><td><b>Time Warp</b></td><td>The Cast of The Rocky Horror Picture Show</td><td class=also></td></tr>
-<tr><td><b>Tribal Dance</b></td><td>2 Unlimited</td><td class=also></td></tr>
-<tr><td><b>Umbrella</b><small>PAL Wii special edition only</small></td><td>Rihanna featuring Jay-Z</td><td class=also></td></tr>
-<tr><td><b>Want U Back</b><small>Wii U only</small></td><td>Cher Lloyd featuring Astro</td><td class=also></td></tr>
-<tr><td><b>We No Speak Americano</b></td><td>Yolanda Be Cool and DCUP</td><td class=also></td></tr>
-<tr><td><b>What Makes You Beautiful</b></td><td>One Direction</td><td class=also></td></tr>
-<tr><td><b>Wild Wild West</b></td><td>Will Smith</td><td class=also></td></tr>
-<tr><td><b>You Make Me Feel...</b><small>Cheetos code unlock</small></td><td>Cobra Starship featuring Sabi</td><td class=also></td></tr>
-<tr><td><b>You&#x27;re the First, the Last, My Everything</b></td><td>Barry White</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/ain-t-no-other-man-christina-aguilera/">Ain&#x27;t No Other Man</a></b><small>Wii U only</small></td><td>Christina Aguilera</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/asereje-las-ketchup/">Aserejé (The Ketchup Song)</a></b></td><td>Las Ketchup</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/beauty-and-a-beat-justin-bieber/">Beauty and a Beat</a></b></td><td>Justin Bieber featuring Nicki Minaj</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/beware-of-the-boys-panjabi-mc/">Beware of the Boys (Mundian To Bach Ke)</a></b></td><td>Panjabi MC</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/brand-new-start-anja/">Brand New Start</a></b><small>Cheetos code unlock</small></td><td>Anja</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/call-me-maybe-carly-rae-jepsen/">Call Me Maybe</a></b></td><td>Carly Rae Jepsen</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/can-t-take-my-eyes-off-you-boys-town-gang/">Can&#x27;t Take My Eyes Off You</a></b></td><td>Boys Town Gang</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/cercavo-amore-emma/">Cercavo Amore</a></b><small>PAL only</small></td><td>Emma</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/crazy-little-thing-anja/">Crazy Little Thing</a></b></td><td>Anja</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/crucified-army-of-lovers/">Crucified</a></b></td><td>Army of Lovers</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/diggin-in-the-dirt-stefanie-heinzmann/">Diggin&#x27; in the Dirt</a></b><small>PAL only</small></td><td>Stefanie Heinzmann</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/disturbia-rihanna/">Disturbia</a></b></td><td>Rihanna</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/domino-jessie-j/">Domino</a></b><small>Wii U only</small></td><td>Jessie J</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/everybody-needs-somebody-to-love-blues-brothers/">Everybody Needs Somebody to Love</a></b></td><td>The Blues Brothers</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/good-feeling-flo-rida/">Good Feeling</a></b></td><td>Flo Rida</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/good-girl-carrie-underwood/">Good Girl</a></b><small>NTSC only</small></td><td>Carrie Underwood</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/hit-em-up-style-blu-cantrell/">Hit &#x27;Em Up Style (Oops!)</a></b></td><td>Blu Cantrell</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/hot-for-me-a-k-a/">Hot for Me</a></b></td><td>A.K.A</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-like-it-blackout-all-stars/">I Like It</a></b></td><td>The Blackout All-Stars</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/the-time-of-my-life-bill-medley/">(I&#x27;ve Had) The Time of My Life</a></b></td><td>Bill Medley and Jennifer Warnes</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/istanbul-they-might-be-giants/">Istanbul (Not Constantinople)</a></b></td><td>They Might Be Giants</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/jailhouse-rock-elvis-presley/">Jailhouse Rock</a></b></td><td>Elvis Presley</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/livin-la-vida-loca-ricky-martin/">Livin&#x27; la Vida Loca</a></b></td><td>Ricky Martin</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/love-you-like-a-love-song-selena-gomez/">Love You Like a Love Song</a></b></td><td>Selena Gomez &amp; the Scene</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/make-the-party-bunny-beatz/">Make the Party (Don&#x27;t Stop)</a></b><small>not on NTSC Wii</small></td><td>Bunny Beatz featuring Liquid</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/maneater-nelly-furtado/">Maneater</a></b></td><td>Nelly Furtado</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/mas-que-nada-sergio-mendes/">Mas Que Nada</a></b></td><td>Sérgio Mendes featuring The Black Eyed Peas</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/moves-like-jagger-maroon-5/">Moves Like Jagger</a></b></td><td>Maroon 5 featuring Christina Aguilera</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/mr-saxobeat-alexandra-stan/">Mr. Saxobeat</a></b></td><td>Alexandra Stan</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/never-gonna-give-you-up-rick-astley/">Never Gonna Give You Up</a></b></td><td>Rick Astley</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/oh-no-marina/">Oh No!</a></b></td><td>Marina and the Diamonds</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/on-the-floor-jennifer-lopez/">On the Floor</a></b></td><td>Jennifer Lopez featuring Pitbull</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/oops-i-did-it-again-britney-spears/">Oops!... I Did It Again</a></b></td><td>Britney Spears</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/rock-lobster-b-52-s/">Rock Lobster</a></b></td><td>The B-52&#x27;s</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/rock-n-roll-skrillex/">Rock n&#x27; Roll (Will Take You to the Mountain)</a></b></td><td>Skrillex</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/run-the-show-kat-deluna/">Run the Show</a></b></td><td>Kat DeLuna featuring Busta Rhymes</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/so-what-p-nk/">So What</a></b></td><td>P!nk</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/some-catchin-up-to-do-sammy/">Some Catchin&#x27; Up to Do</a></b></td><td>Sammy</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/super-bass-nicki-minaj/">Super Bass</a></b></td><td>Nicki Minaj</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/superstition-stevie-wonder/">Superstition</a></b></td><td>Stevie Wonder</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/the-final-countdown-europe/">The Final Countdown</a></b></td><td>Europe</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/time-warp-cast-of-the-rocky-horror-picture-show/">Time Warp</a></b></td><td>The Cast of The Rocky Horror Picture Show</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/tribal-dance-2-unlimited/">Tribal Dance</a></b></td><td>2 Unlimited</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/umbrella-rihanna/">Umbrella</a></b><small>PAL Wii special edition only</small></td><td>Rihanna featuring Jay-Z</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/want-u-back-cher-lloyd/">Want U Back</a></b><small>Wii U only</small></td><td>Cher Lloyd featuring Astro</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/we-no-speak-americano-yolanda-be-cool/">We No Speak Americano</a></b></td><td>Yolanda Be Cool and DCUP</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/what-makes-you-beautiful-one-direction/">What Makes You Beautiful</a></b></td><td>One Direction</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/wild-wild-west-will-smith/">Wild Wild West</a></b></td><td>Will Smith</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/you-make-me-feel-cobra-starship/">You Make Me Feel...</a></b><small>Cheetos code unlock</small></td><td>Cobra Starship featuring Sabi</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/you-re-the-first-the-last-my-everything-barry-white/">You&#x27;re the First, the Last, My Everything</a></b></td><td>Barry White</td><td class=also></td></tr>
 </tbody></table>
 <nav class="pn" aria-label="Other games"><div><a href="../just-dance-greatest-hits/">← Just Dance: Greatest Hits</a></div><div><a href="../just-dance-2014/">Just Dance 2014 →</a></div></nav>
 </div></main>

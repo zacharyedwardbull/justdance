@@ -49,6 +49,15 @@ footer{font-size:14px;color:var(--soft)}
 footer a{color:inherit}
 .all{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
 @media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 14px}}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.pick span{display:block;color:var(--soft);font-size:14px;font-weight:700}
+.pick a{font:600 18px/1.25 Fredoka,sans-serif;color:var(--ink)}
+main h2{font-size:26px;margin:0 0 14px}
+td a{color:var(--ink)}
+.more{columns:2 260px;padding-left:18px;margin:0 0 32px}
+.more a{color:var(--ink);font-weight:700}
+.hint{color:var(--soft);font-size:15px;margin:0 0 32px}
 </style>
 </head>
 <body>
@@ -61,52 +70,52 @@ footer a{color:inherit}
 </div></header>
 <main class="band"><div class="wrap">
 <table><thead><tr><th>Song</th><th>Artist</th><th>Also in</th></tr></thead><tbody>
-<tr><td><b>365</b></td><td>Zedd and Katy Perry</td><td class=also></td></tr>
-<tr><td><b>7 Rings</b></td><td>Ariana Grande</td><td class=also></td></tr>
-<tr><td><b>Always Look on the Bright Side of Life</b><small>not on Wii</small></td><td>Monty Python</td><td class=also></td></tr>
-<tr><td><b>Baby Shark</b></td><td>Pinkfong</td><td class=also></td></tr>
-<tr><td><b>Bad Boy</b></td><td>Riton and Kah-Lo</td><td class=also></td></tr>
-<tr><td><b>Bad Guy</b></td><td>Billie Eilish</td><td class=also></td></tr>
-<tr><td><b>Bangarang</b></td><td>Skrillex featuring Sirah</td><td class=also></td></tr>
-<tr><td><b>Bassa Sababa</b></td><td>Netta</td><td class=also></td></tr>
-<tr><td><b>Con Altura</b></td><td>Rosalía and J Balvin featuring El Guincho</td><td class=also></td></tr>
-<tr><td><b>Con Calma</b></td><td>Daddy Yankee featuring Snow</td><td class=also></td></tr>
-<tr><td><b>Coolest Ethnic</b><small>China only</small></td><td>Phoenix Legend</td><td class=also></td></tr>
-<tr><td><b>Everybody (Backstreet&#x27;s Back)</b></td><td>Backstreet Boys</td><td class=also></td></tr>
-<tr><td><b>Fancy</b></td><td>Twice</td><td class=also></td></tr>
-<tr><td><b>Fancy Footwork</b></td><td>Chromeo</td><td class=also></td></tr>
-<tr><td><b>Fit but You Know It</b></td><td>The Streets</td><td class=also></td></tr>
-<tr><td><b>Get Busy</b></td><td>Koyotie</td><td class=also></td></tr>
-<tr><td><b>God Is a Woman</b></td><td>Ariana Grande</td><td class=also></td></tr>
-<tr><td><b>High Hopes</b></td><td>Panic! at the Disco</td><td class=also></td></tr>
-<tr><td><b>Hot Pot Cool</b><small>China only</small></td><td>Aya Liu</td><td class=also></td></tr>
-<tr><td><b>I Am the Best</b></td><td>2NE1</td><td class=also></td></tr>
-<tr><td><b>I Don&#x27;t Care</b></td><td>Ed Sheeran and Justin Bieber</td><td class=also></td></tr>
-<tr><td><b>I Like It</b></td><td>Cardi B, Bad Bunny and J Balvin</td><td class=also></td></tr>
-<tr><td><b>Infernal Gallop (Can-Can)</b></td><td>Jacques Offenbach</td><td class=also></td></tr>
-<tr><td><b>Into the Unknown</b><small>not on Wii</small></td><td>Idina Menzel featuring Aurora</td><td class=also></td></tr>
-<tr><td><b>Just an Illusion</b></td><td>Imagination</td><td class=also></td></tr>
-<tr><td><b>Keep in Touch</b></td><td>JD McCrary</td><td class=also></td></tr>
-<tr><td><b>Kill This Love</b></td><td>Blackpink</td><td class=also></td></tr>
-<tr><td><b>Le Bal Masqué</b></td><td>La Compagnie Créole</td><td class=also></td></tr>
-<tr><td><b>Ma Itù</b></td><td>Stella Mwangi</td><td class=also></td></tr>
-<tr><td><b>My New Swag</b></td><td>Vava featuring Ty. and Nina Wang</td><td class=also></td></tr>
-<tr><td><b>Old Town Road (Remix)</b></td><td>Lil Nas X featuring Billy Ray Cyrus</td><td class=also></td></tr>
-<tr><td><b>Policeman</b></td><td>Eva Simons featuring Konshens</td><td class=also></td></tr>
-<tr><td><b>Princess</b><small>China only</small></td><td>Jam Hsiao</td><td class=also></td></tr>
-<tr><td><b>Rain Over Me</b></td><td>Pitbull featuring Marc Anthony</td><td class=also></td></tr>
-<tr><td><b>Rainbow Beats</b><small>China only</small></td><td>Yi Yan, Zhao Fang Jing, Suika Kune and Feizaojun</td><td class=also></td></tr>
-<tr><td><b>Skibidi</b></td><td>Little Big</td><td class=also></td></tr>
-<tr><td><b>Só Depois do Carnaval</b></td><td>Lexa</td><td class=also></td></tr>
-<tr><td><b>Soy Yo</b></td><td>Bomba Estéreo</td><td class=also></td></tr>
-<tr><td><b>Stop Movin&#x27;</b></td><td>Royal Republic</td><td class=also></td></tr>
-<tr><td><b>Sushi</b></td><td>Merk &amp; Kremont</td><td class=also></td></tr>
-<tr><td><b>Taki Taki</b></td><td>DJ Snake featuring Selena Gomez, Ozuna and Cardi B</td><td class=also></td></tr>
-<tr><td><b>Talk</b></td><td>Khalid</td><td class=also></td></tr>
-<tr><td><b>Tel Aviv</b></td><td>Omer Adam featuring Arisa</td><td class=also></td></tr>
-<tr><td><b>The Time (Dirty Bit)</b></td><td>The Black Eyed Peas</td><td class=also></td></tr>
-<tr><td><b>Ugly Beauty</b></td><td>Jolin Tsai</td><td class=also></td></tr>
-<tr><td><b>Vodovorot</b></td><td>XS Project</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/365-zedd/">365</a></b></td><td>Zedd and Katy Perry</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/7-rings-ariana-grande/">7 Rings</a></b></td><td>Ariana Grande</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/always-look-on-the-bright-side-of-life-monty-python/">Always Look on the Bright Side of Life</a></b><small>not on Wii</small></td><td>Monty Python</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/baby-shark-pinkfong/">Baby Shark</a></b></td><td>Pinkfong</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bad-boy-riton/">Bad Boy</a></b></td><td>Riton and Kah-Lo</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bad-guy-billie-eilish/">Bad Guy</a></b></td><td>Billie Eilish</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bangarang-skrillex/">Bangarang</a></b></td><td>Skrillex featuring Sirah</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/bassa-sababa-netta/">Bassa Sababa</a></b></td><td>Netta</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/con-altura-rosalia/">Con Altura</a></b></td><td>Rosalía and J Balvin featuring El Guincho</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/con-calma-daddy-yankee/">Con Calma</a></b></td><td>Daddy Yankee featuring Snow</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/coolest-ethnic-phoenix-legend/">Coolest Ethnic</a></b><small>China only</small></td><td>Phoenix Legend</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/everybody-backstreet-boys/">Everybody (Backstreet&#x27;s Back)</a></b></td><td>Backstreet Boys</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/fancy-twice/">Fancy</a></b></td><td>Twice</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/fancy-footwork-chromeo/">Fancy Footwork</a></b></td><td>Chromeo</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/fit-but-you-know-it-streets/">Fit but You Know It</a></b></td><td>The Streets</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/get-busy-koyotie/">Get Busy</a></b></td><td>Koyotie</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/god-is-a-woman-ariana-grande/">God Is a Woman</a></b></td><td>Ariana Grande</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/high-hopes-panic-at-the-disco/">High Hopes</a></b></td><td>Panic! at the Disco</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/hot-pot-cool-aya-liu/">Hot Pot Cool</a></b><small>China only</small></td><td>Aya Liu</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-am-the-best-2ne1/">I Am the Best</a></b></td><td>2NE1</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-don-t-care-ed-sheeran/">I Don&#x27;t Care</a></b></td><td>Ed Sheeran and Justin Bieber</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/i-like-it-cardi-b/">I Like It</a></b></td><td>Cardi B, Bad Bunny and J Balvin</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/infernal-gallop-jacques-offenbach/">Infernal Gallop (Can-Can)</a></b></td><td>Jacques Offenbach</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/into-the-unknown-idina-menzel/">Into the Unknown</a></b><small>not on Wii</small></td><td>Idina Menzel featuring Aurora</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/just-an-illusion-imagination/">Just an Illusion</a></b></td><td>Imagination</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/keep-in-touch-jd-mccrary/">Keep in Touch</a></b></td><td>JD McCrary</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/kill-this-love-blackpink/">Kill This Love</a></b></td><td>Blackpink</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/le-bal-masque-la-compagnie-creole/">Le Bal Masqué</a></b></td><td>La Compagnie Créole</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/ma-itu-stella-mwangi/">Ma Itù</a></b></td><td>Stella Mwangi</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/my-new-swag-vava/">My New Swag</a></b></td><td>Vava featuring Ty. and Nina Wang</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/old-town-road-lil-nas-x/">Old Town Road (Remix)</a></b></td><td>Lil Nas X featuring Billy Ray Cyrus</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/policeman-eva-simons/">Policeman</a></b></td><td>Eva Simons featuring Konshens</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/princess-jam-hsiao/">Princess</a></b><small>China only</small></td><td>Jam Hsiao</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/rain-over-me-pitbull/">Rain Over Me</a></b></td><td>Pitbull featuring Marc Anthony</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/rainbow-beats-yi-yan/">Rainbow Beats</a></b><small>China only</small></td><td>Yi Yan, Zhao Fang Jing, Suika Kune and Feizaojun</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/skibidi-little-big/">Skibidi</a></b></td><td>Little Big</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/so-depois-do-carnaval-lexa/">Só Depois do Carnaval</a></b></td><td>Lexa</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/soy-yo-bomba-estereo/">Soy Yo</a></b></td><td>Bomba Estéreo</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/stop-movin-royal-republic/">Stop Movin&#x27;</a></b></td><td>Royal Republic</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/sushi-merk/">Sushi</a></b></td><td>Merk &amp; Kremont</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/taki-taki-dj-snake/">Taki Taki</a></b></td><td>DJ Snake featuring Selena Gomez, Ozuna and Cardi B</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/talk-khalid/">Talk</a></b></td><td>Khalid</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/tel-aviv-omer-adam/">Tel Aviv</a></b></td><td>Omer Adam featuring Arisa</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/the-time-black-eyed-peas/">The Time (Dirty Bit)</a></b></td><td>The Black Eyed Peas</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/ugly-beauty-jolin-tsai/">Ugly Beauty</a></b></td><td>Jolin Tsai</td><td class=also></td></tr>
+<tr><td><b><a href="../songs/vodovorot-xs-project/">Vodovorot</a></b></td><td>XS Project</td><td class=also></td></tr>
 </tbody></table>
 <nav class="pn" aria-label="Other games"><div><a href="../just-dance-2019/">← Just Dance 2019</a></div><div><a href="../just-dance-2021/">Just Dance 2021 →</a></div></nav>
 </div></main>
