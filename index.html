@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Just Dance song finder</title>
+<meta name="claude:search" content="A searchable song finder for the Just Dance video game series. Type a song or artist to see which Just Dance game (from the 2009 original to the 2026 Edition) has it on the disc, filter by console such as Wii, Wii U, Switch, PlayStation or Xbox, or browse each game's full tracklist. Bright magenta music-game styling, like a game-store lookup or song index.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff7fb,#14081c);--ink:light-dark(#1d0b2a,#fbeef7);--soft:light-dark(#6b4f7a,#c9a9d6);--band:light-dark(#e5007d,#9c0057);--bandInk:#fff;--acc:#ffe14d;--card:light-dark(#fff,#21102c);--line:light-dark(#f2d3e6,#3a2047)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;margin:0}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--band);color:var(--bandInk);position:relative;overflow:hidden}
+header svg.deco{position:absolute;right:-40px;top:-30px;width:min(420px,55vw);opacity:.22;pointer-events:none}
+h1{font-size:clamp(34px,6vw,54px);font-weight:700;max-width:14em}
+header p{margin:10px 0 22px;font-size:17px;max-width:40em}
+.search{display:flex;gap:10px;flex-wrap:wrap}
+#q{flex:1 1 280px;font:600 18px Nunito,sans-serif;padding:14px 18px;border-radius:14px;border:3px solid transparent;background:#fff;color:#1d0b2a;min-height:54px}
+#q:focus{outline:none;border-color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
+.chips span{font-weight:800;margin-right:4px}
+.chip{font:700 15px Nunito,sans-serif;min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid rgba(255,255,255,.6);background:transparent;color:#fff;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#1d0b2a}
+.chip:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.status{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px;color:var(--soft);font-weight:600}
+.status button{font:700 15px Nunito,sans-serif;min-height:44px;padding:8px 14px;border-radius:12px;border:2px solid var(--band);background:transparent;color:var(--ink);cursor:pointer}
+#list{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.row b{font-size:17px;display:block}
+.row .ar{color:var(--soft);font-size:15px}
+.games{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.g{display:inline-flex;flex-direction:column;align-items:flex-start;padding:5px 11px;border-radius:10px;font:600 14px/1.25 Fredoka,sans-serif;color:#fff;cursor:pointer;border:0}
+.g small{font:600 13px Nunito,sans-serif;opacity:.9}
+@media(max-width:640px){.row{grid-template-columns:minmax(0,1fr)}.games{justify-content:flex-start}}
+.empty{padding:28px;text-align:center;background:var(--card);border-radius:14px;border:1px dashed var(--line)}
+mark{background:var(--acc);color:#1d0b2a;border-radius:3px}
+#browse{background:light-dark(#1d0b2a,#0c0412);color:#fbeef7}
+#browse h2{font-size:clamp(28px,4vw,40px);margin-bottom:6px}
+#browse p{color:#d8bfe4;margin:0 0 20px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:12px}
+.tile{text-align:left;border:0;border-radius:16px;padding:16px;color:#fff;cursor:pointer;font:inherit;min-height:120px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.tile h3{font-size:21px}
+.tile .yr{font:700 13px Nunito,sans-serif;opacity:.9}
+.tile .pl{font-size:13px;opacity:.95}
+.tile .n{font:700 28px Fredoka,sans-serif;line-height:1}
+.tile .n small{font:600 13px Nunito,sans-serif}
+footer{font-size:14px;color:var(--soft)}
+footer a{color:inherit}
+@media(prefers-reduced-motion:no-preference){.tile{transition:transform .15s}.tile:hover{transform:translateY(-3px)}}
+</style>
+</head>
+<body>
+<header class="band">
+  <svg class="deco" viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="112" cy="30" r="16"/><path d="M104 50c-14 4-22 18-26 34l-30-22-10 12 36 32c6 5 14 3 17-3l5-12 6 34-26 48 16 8 28-46 14 46 18-4-14-64 2-30 34 6 4-16-40-14c-10-6-22-11-34-9z"/><path d="M30 150c10-30 40-50 70-55" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M150 40c20 10 30 30 30 50" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></g></svg>
+  <div class="wrap">
+    <h1>Which Just Dance has that song?</h1>
+    <p>Search 18 games of on-disc tracklists, from the 2009 original to the 2026 Edition, and see exactly which disc to put in.</p>
+    <div class="search">
+      <input id="q" type="search" placeholder="Try “Toxic”, “Dua Lipa” or “Rasputin”" autocomplete="off" aria-label="Search songs or artists">
+    </div>
+    <div class="chips" id="plats" role="group" aria-label="Filter by console"><span>My console:</span></div>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap">
+    <div class="status"><div id="count"></div><button id="clear" hidden>Show all games</button></div>
+    <div id="list"></div>
+  </div>
+</main>
+
+<section id="browse" class="band">
+  <div class="wrap">
+    <h2>Browse by game</h2>
+    <p>Pick a game to see its whole tracklist above.</p>
+    <div class="tiles" id="tiles"></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    Tracklists are each game's on-disc songs as listed on <a href="https://en.wikipedia.org/wiki/Just_Dance_(video_game_series)">Wikipedia's Just Dance game pages</a>, checked December 2026. In Europe, Greatest Hits was sold on Wii as Just Dance: Best Of. Songs only on Just Dance Unlimited, Just Dance+ or as paid DLC aren't included. Notes in small text mark songs limited to a region, console or store edition.
+    <p>This is an unofficial fan site. It isn't affiliated with or endorsed by Ubisoft. Just Dance is a trademark of Ubisoft Entertainment, and song titles belong to their artists.</p>
+  </div>
+</footer>
+
+<script>
+{
+const G=[
+{id:'jd1',name:'Just Dance',year:2009,p:['Wii'],t:`A Little Less Conversation | Elvis Presley vs. JXL
+Acceptable in the 80s | Calvin Harris
+Bebe | Divine Brown
+Can't Get You Out of My Head | Kylie Minogue
+Cotton Eye Joe | Rednex
+Crispy Duck | John Brooks [Warm-up only]
+Dare | Gorillaz
+Eye of the Tiger | Survivor
+Fame | Irene Cara
+Funplex (CSS Remix) | The B-52's
+Girls & Boys | Blur
+Girls Just Want to Have Fun | Cyndi Lauper
+Groove Is in the Heart | Deee-Lite
+Heart of Glass | Blondie
+Hot n Cold | Katy Perry
+I Get Around | The Beach Boys
+I Like to Move It | Reel 2 Real featuring The Mad Stuntman
+Jerk It Out | Caesars
+Jin-Go-Lo-Ba | Fatboy Slim
+Kids in America | Kim Wilde
+Le Freak | Chic
+Louie Louie | Iggy Pop
+Lump | The Presidents of the United States of America
+Mashed Potato Time | Dee Dee Sharp
+Pump Up the Jam | Technotronic
+Ring My Bell | Anita Ward
+Step by Step | New Kids on the Block
+Surfin' Bird | The Trashmen
+That's the Way (I Like It) | KC and the Sunshine Band
+U Can't Touch This | MC Hammer
+Wannabe | Spice Girls
+Who Let the Dogs Out | Baha Men
+Womanizer | Britney Spears`},
+{id:'jd2',name:'Just Dance 2',year:2010,p:['Wii'],t:`A-Punk | Vampire Weekend
+Alright | Supergrass
+Baby Girl | Reggaeton
+Big Girl (You Are Beautiful) | Mika
+Body Movin' (Fatboy Slim Remix) | Beastie Boys
+Call Me | Blondie
+Cheesy Cha Cha | Christian Padovan, Stéphane Huguenin & Yves Sanna [Warm-up only]
+Cosmic Girl | Jamiroquai
+Crazy in Love | Beyoncé featuring Jay-Z
+D.A.N.C.E. | Justice
+Dagomba | Sorcerer
+Funkytown | Lipps Inc. [Best Buy edition only]
+Girlfriend | Avril Lavigne
+Hey Ya! | Outkast
+Holiday | Madonna
+Hot Stuff | Donna Summer
+Idealistic | Digitalism
+I Got You (I Feel Good) | James Brown
+Iko Iko | Mardi Gras
+It's Raining Men | The Weather Girls
+I Want You Back | The Jackson 5
+Jai Ho! (You Are My Destiny) | A. R. Rahman and The Pussycat Dolls [Best Buy edition only]
+Jump | Kris Kross
+Jump in the Line | Harry Belafonte
+Jungle Boogie | Kool & the Gang
+Katti Kalandal | Tony Tape, Veilumuth Chitralekha
+Monster Mash | Bobby "Boris" Pickett
+Move Your Feet | Junior Senior
+Mugsy Baloney | Charleston
+Proud Mary | Ike and Tina Turner
+Rasputin | Boney M.
+Rockafeller Skank | Fatboy Slim
+S.O.S. | Rihanna
+Satisfaction (Isak Original Extended) | Benny Benassi presents The Biz
+Should I Stay or Should I Go | The Clash [Best Buy edition only]
+Soul Bossa Nova | Quincy Jones & His Orchestra
+Sway (Quien Será) | Michael Bublé
+Sympathy for the Devil (Fatboy Slim Remix) | The Rolling Stones
+Take Me Out | Franz Ferdinand
+That's Not My Name | The Ting Tings
+The Power | Snap!
+The Shoop Shoop Song (It's in His Kiss) | Cher
+TiK ToK | Ke$ha
+Toxic | Britney Spears
+Viva Las Vegas | Elvis Presley
+Wake Me Up Before You Go-Go | Wham!
+Walk Like an Egyptian | The Bangles
+When I Grow Up | The Pussycat Dolls`},
+{id:'jd3',name:'Just Dance 3',year:2011,p:['Wii','Xbox 360','PS3'],t:`California Gurls | Katy Perry featuring Snoop Dogg
+Take On Me | a-ha
+Pump It | The Black Eyed Peas
+Lollipop | Mika
+Promiscuous | Nelly Furtado featuring Timbaland
+...Baby One More Time | Britney Spears
+Price Tag | Jessie J featuring B.o.B
+I Don't Feel Like Dancin' | Scissor Sisters
+Marcia Baila | Les Rita Mitsouko [PAL only]
+Barbra Streisand | Duck Sauce
+Venus | Bananarama
+No Limit | 2 Unlimited
+Dynamite | Taio Cruz
+Teenage Dream | Katy Perry [Best Buy only]
+Only Girl (In the World) | Rihanna [Target/Zellers only]
+Forget You | Cee Lo Green
+Jump (for My Love) | Girls Aloud
+Gonna Make You Sweat (Everybody Dance Now) | C+C Music Factory featuring Freedom Williams
+What You Waiting For? | Gwen Stefani
+Crazy Little Thing Called Love | Queen
+Think | Aretha Franklin
+Boogie Wonderland | Earth, Wind & Fire featuring The Emotions
+Hey Boy Hey Girl | The Chemical Brothers
+E.T. | Katy Perry [Best Buy only]
+Boom | MC Magico and Alex Wilson
+Da Funk | Daft Punk
+I Feel Love | Donna Summer
+Dance All Nite | Anja
+Spectronizer | Sentai Express
+Party Rock Anthem | LMFAO featuring Lauren Bennett and GoonRock
+Are You Gonna Go My Way | Lenny Kravitz
+Land of 1000 Dances | Wilson Pickett
+She's Got Me Dancing | Tommy Sparks
+Jamaican Dance | Konshens
+Let's Go to the Mall | Robin Sparkles
+Night Boat to Cairo | Madness
+I'm So Excited | The Pointer Sisters
+Video Killed the Radio Star | The Buggles
+Kurio ko uddah le jana | Lata Mangeshkar and S. P. Balasubrahmanyam
+Giddy on Up (Giddy on Out) | Laura Bell Bundy
+I Was Made for Lovin' You | Kiss
+Tightrope (Solo Version) | Janelle Monáe
+Airplanes | B.o.B featuring Hayley Williams [Target/Zellers only]
+Beautiful Liar | Beyoncé and Shakira
+Apache (Jump On It) | The Sugarhill Gang
+Pata Pata | Miriam Makeba
+Satellite | Lena Meyer-Landrut [PAL only]
+Somethin' Stupid | Robbie Williams and Nicole Kidman
+This Is Halloween | Danny Elfman
+Jambo Mambo | Ole Orquesta [PS3 only]
+Baby Don't Stop Now | Anja [PS3 only]
+Twist and Shake It | Ben Wheeler and Tara Chinn [PS3 only]
+Soul Searchin' | Stephen Emil Dudas and Mark G. Hart [PS3 only]
+Baby Zouk | Dr. Creole
+Hungarian Dance No. 5 | Johannes Brahms
+Mamasita | Latino Sunset
+The Master Blaster | Inspector Marceau`},
+{id:'jdgh',name:'Just Dance: Greatest Hits',year:2012,p:['Wii','Xbox 360'],t:`Acceptable in the 80s | Calvin Harris
+Airplanes | B.o.B featuring Hayley Williams
+Alright | Supergrass
+Baby Don't Stop Now | Anja
+Baby Girl | Reggaeton [NTSC Wii only]
+Barbie Girl | Aqua
+Body Movin' (Fatboy Slim Remix) | Beastie Boys
+Crazy in Love | Beyoncé featuring Jay-Z
+Dagomba | Sorcerer
+Dare | Gorillaz
+Eye of the Tiger | Survivor
+Fame | Irene Cara
+Firework | Katy Perry
+Girlfriend | Avril Lavigne
+Hey Ya! | Outkast
+Hot 'n Cold (Chick Version) | Katy Perry
+I Like to Move It | Reel 2 Real featuring The Mad Stuntman
+It's Raining Men | The Weather Girls
+Jai Ho! (You Are My Destiny) | A. R. Rahman and The Pussycat Dolls
+Jin-Go-Lo-Ba | Fatboy Slim
+Jump | Kris Kross
+Jump in the Line | Harry Belafonte
+Katti Kalandal | Tony Tape, Veilumuth Chitralekha [NTSC Wii only]
+Kung Fu Fighting | Carl Douglas
+Pon de Replay | Rihanna
+Proud Mary | Ike and Tina Turner
+Rasputin | Boney M.
+Ring My Bell | Anita Ward
+Satisfaction (Isak Original Extended) | Benny Benassi presents The Biz
+Step by Step | New Kids on the Block
+The Power | Snap!
+TiK ToK | Ke$ha
+Toxic | Britney Spears
+U Can't Touch This | MC Hammer
+Viva Las Vegas | Elvis Presley
+Who Let the Dogs Out | Baha Men`},
+{id:'jd4',name:'Just Dance 4',year:2012,p:['Wii','Wii U','Xbox 360','PS3'],t:`(I've Had) The Time of My Life | Bill Medley and Jennifer Warnes
+Ain't No Other Man | Christina Aguilera [Wii U only]
+Aserejé (The Ketchup Song) | Las Ketchup
+Beauty and a Beat | Justin Bieber featuring Nicki Minaj
+Beware of the Boys (Mundian To Bach Ke) | Panjabi MC
+Brand New Start | Anja [Cheetos code unlock]
+Call Me Maybe | Carly Rae Jepsen
+Can't Take My Eyes Off You | Boys Town Gang
+Cercavo Amore | Emma [PAL only]
+Crazy Little Thing | Anja
+Crucified | Army of Lovers
+Diggin' in the Dirt | Stefanie Heinzmann [PAL only]
+Disturbia | Rihanna
+Domino | Jessie J [Wii U only]
+Everybody Needs Somebody to Love | The Blues Brothers
+Good Feeling | Flo Rida
+Good Girl | Carrie Underwood [NTSC only]
+Hit 'Em Up Style (Oops!) | Blu Cantrell
+Hot for Me | A.K.A
+I Like It | The Blackout All-Stars
+Istanbul (Not Constantinople) | They Might Be Giants
+Jailhouse Rock | Elvis Presley
+Livin' la Vida Loca | Ricky Martin
+Love You Like a Love Song | Selena Gomez & the Scene
+Make the Party (Don't Stop) | Bunny Beatz featuring Liquid [not on NTSC Wii]
+Maneater | Nelly Furtado
+Mas Que Nada | Sérgio Mendes featuring The Black Eyed Peas
+Moves Like Jagger | Maroon 5 featuring Christina Aguilera
+Mr. Saxobeat | Alexandra Stan
+Never Gonna Give You Up | Rick Astley
+Oh No! | Marina and the Diamonds
+On the Floor | Jennifer Lopez featuring Pitbull
+Oops!... I Did It Again | Britney Spears
+Rock Lobster | The B-52's
+Rock n' Roll (Will Take You to the Mountain) | Skrillex
+Run the Show | Kat DeLuna featuring Busta Rhymes
+So What | P!nk
+Some Catchin' Up to Do | Sammy
+Super Bass | Nicki Minaj
+Superstition | Stevie Wonder
+The Final Countdown | Europe
+Time Warp | The Cast of The Rocky Horror Picture Show
+Tribal Dance | 2 Unlimited
+Umbrella | Rihanna featuring Jay-Z [PAL Wii special edition only]
+Want U Back | Cher Lloyd featuring Astro [Wii U only]
+We No Speak Americano | Yolanda Be Cool and DCUP
+What Makes You Beautiful | One Direction
+Wild Wild West | Will Smith
+You Make Me Feel... | Cobra Starship featuring Sabi [Cheetos code unlock]
+You're the First, the Last, My Everything | Barry White`},
+{id:'jd14',name:'Just Dance 2014',year:2013,p:['Wii','Wii U','Xbox 360','PS3','PS4','Xbox One'],t:`#thatPOWER | will.i.am featuring Justin Bieber
+99 Luftballons | Nena
+Alfonso Signorini (Eroe Nazionale) | Fedez [PAL only]
+Applause | Lady Gaga
+Aquarius/Let the Sunshine In | The 5th Dimension
+Blame It on the Boogie | The Jacksons
+Blurred Lines | Robin Thicke featuring Pharrell Williams
+C'mon | Ke$ha
+Candy | Robbie Williams
+Careless Whisper | George Michael
+Could You Be Loved | Bob Marley
+Dançando | Ivete Sangalo [NTSC only]
+Danse (Pop Version) | Tal [PAL only]
+Feel So Right | Imposs featuring Konshens
+Feel This Moment | Pitbull featuring Christina Aguilera
+Fine China | Chris Brown
+Flashdance... What a Feeling | Irene Cara
+Follow the Leader | Wisin & Yandel featuring Jennifer Lopez
+Gentleman | Psy
+Get Lucky | Daft Punk featuring Pharrell Williams
+Ghostbusters | Ray Parker Jr.
+Gimme! Gimme! Gimme! (A Man After Midnight) | ABBA
+I Kissed a Girl | Katy Perry
+I Will Survive | Gloria Gaynor
+In the Summertime | Mungo Jerry
+Isidora | Bog Bog Orkestar
+It's You | Duck Sauce
+Just a Gigolo | Louis Prima
+Just Dance | Lady Gaga featuring Colby O'Donis
+Kiss You | One Direction
+Limbo | Daddy Yankee
+Love Boat | Jack Jones
+María | Ricky Martin
+Miss Understood | Sammie
+Moskau | Dschinghis Khan
+Nitro Bot | Sentai Express
+Pound the Alarm | Nicki Minaj
+Prince Ali | Robin Williams
+Rich Girl | Gwen Stefani featuring Eve
+Safe and Sound | Capital Cities [Garnier promo code unlock]
+She Wolf (Falling to Pieces) | David Guetta featuring Sia
+Starships | Nicki Minaj
+The Other Side | Jason Derulo [NTSC only]
+The Way | Ariana Grande featuring Mac Miller
+Troublemaker | Olly Murs featuring Flo Rida
+Turn Up the Love | Far East Movement featuring Cover Drive
+Waking Up in Vegas | Katy Perry [Popchips promo code unlock]
+Where Have You Been | Rihanna
+Wild | Jessie J featuring Big Sean
+Y.M.C.A. | Village People`},
+{id:'jd15',name:'Just Dance 2015',year:2014,p:['Wii','Wii U','Xbox 360','PS3','PS4','Xbox One'],t:`4x4 | Miley Cyrus
+Addicted to You | Avicii
+Ain't No Mountain High Enough | Marvin Gaye and Tammi Terrell
+Bad Romance | Lady Gaga
+Bailando | Enrique Iglesias featuring Descemer Bueno and Gente de Zona
+Bang Bang | Jessie J, Ariana Grande and Nicki Minaj
+Best Song Ever | One Direction
+Birthday | Katy Perry
+Black Widow | Iggy Azalea featuring Rita Ora
+Built for This | Becky G
+Burn | Ellie Goulding
+Dancing Diva | Jolin Tsai [China only]
+Dark Horse | Katy Perry
+Diamonds | Rihanna
+Don't Worry, Be Happy | Bobby McFerrin
+Epic Sirtaki | Zorba the Greek
+Fatima | Cheb Salama
+Get Low | Dillon Francis and DJ Snake
+Happy | Pharrell Williams
+High Light, High Life | Eason Chan [China only]
+Holding Out for a Hero | Bonnie Tyler
+I Love It | Icona Pop featuring Charli XCX
+It's My Birthday | will.i.am and Cody Wise
+Let It Go | Idina Menzel
+Little Apple | Chopstick Brothers [China only]
+Love Is All | Roger Glover
+Love Me Again | John Newman
+Macarena (Bayside Boys Remix) | Los del Río
+Mahna Mahna | Piero Umiliani
+Maps | Maroon 5
+Me and My Broken Heart | Rixton
+Movement Is Happiness (Find Your Thing) | Avishay Goren and Yossi Cohen [unlockable in PAL regions]
+Never Can Say Goodbye | Gloria Gaynor
+Nitro Bot | Sentai Express [Ubisoft Club reward]
+Only You (and You Alone) | The Platters
+Papaoutai | Stromae [PAL only]
+Problem | Ariana Grande featuring Iggy Azalea and Big Sean
+She Looks So Perfect | 5 Seconds of Summer
+Speedy Gonzales | Pat Boone
+Summer | Calvin Harris
+Tetris | Hirokazu Tanaka
+The Fox (What Does the Fox Say?) | Ylvis
+Till I Find You | Austin Mahone [NTSC only]
+Us Under the Sunshine | Wanting Qu [China only]
+Walk This Way | Run-DMC and Aerosmith
+Xmas Tree | Bollywood Santa
+You Spin Me Round (Like a Record) | Dead or Alive
+You're on My Mind | Imposs featuring J. Perry`},
+{id:'jd16',name:'Just Dance 2016',year:2015,p:['Wii','Wii U','Xbox 360','PS3','PS4','Xbox One'],t:`All About That Bass | Meghan Trainor
+Animals | Martin Garrix
+Balkan Blast Remix | Angry Birds
+Blame | Calvin Harris featuring John Newman
+Born This Way | Lady Gaga
+Boys (Summertime Love) | Sabrina
+Chiwawa | Wanko Ni Mero Mero
+Circus | Britney Spears
+Cool for the Summer | Demi Lovato
+Copacabana | Barry Manilow
+Drop the Mambo | Diva Carmina
+Fancy | Iggy Azalea featuring Charli XCX
+Fun | Pitbull featuring Chris Brown
+Gibberish | MAX
+Hangover (BaBaBa) | Buraka Som Sistema
+Heartbeat Song | Kelly Clarkson
+Hey Mama | David Guetta featuring Nicki Minaj, Bebe Rexha and Afrojack
+Hit the Road Jack | Ray Charles
+I Gotta Feeling | The Black Eyed Peas
+I'm an Albatraoz | AronChupa
+Ievan Polkka | Hatsune Miku
+Irish Meadow Dance | O'Callaghan's Orchestra
+Junto a Ti | Cast of Disney's Violetta
+Kaboom Pow | Nikki Yanofsky
+Kool Kontact | Glorious Black Belts
+Let's Groove | Earth, Wind & Fire
+Lights | Ellie Goulding
+No Control | One Direction
+Rabiosa | Shakira featuring El Cata
+Same Old Love | Selena Gomez
+Stadium Flow | Imposs
+Stuck on a Feeling | Prince Royce
+Teacher | Nick Jonas
+The Choice Is Yours | Darius Dante Van Dijk
+These Boots Are Made for Walkin' | Nancy Sinatra
+This Is How We Do | Katy Perry
+Under the Sea | Samuel E. Wright
+Uptown Funk | Mark Ronson featuring Bruno Mars
+Want to Want Me | Jason Derulo
+When the Rain Begins to Fall | Jermaine Jackson and Pia Zadora
+William Tell Overture | Rossini
+You Never Can Tell | Chuck Berry
+You're the One That I Want | John Travolta and Olivia Newton-John`},
+{id:'jd17',name:'Just Dance 2017',year:2016,p:['Wii','Wii U','Switch','Xbox 360','PS3','PS4','Xbox One','PC'],t:`All About Us | Jordan Fisher
+Bailar | Deorro featuring Elvis Crespo
+Bang | Anitta
+Bonbon | Era Istrefi
+Cake by the Ocean | DNCE
+Can't Feel My Face | The Weeknd
+Carnaval Boom | Latino Sunset
+Cheap Thrills | Sia featuring Sean Paul
+Chiwawa | Wanko Ni Mero Mero [Switch and Wii versions only]
+Cola Song | Inna featuring J Balvin
+Daddy | Psy featuring CL [not in Chinese version]
+Don't Stop Me Now | Queen
+Don't Wanna Know | Maroon 5
+Dragostea Din Tei | O-Zone
+El Tiki | Maluma
+Ghost in the Keys | Halloween Thrills
+Groove | Jack & Jack
+Hips Don't Lie | Shakira featuring Wyclef Jean
+I Love Rock 'n' Roll | Joan Jett & the Blackhearts
+Karaoke Forever (Future Underworld Mix) | Alan Tam [China only]
+Into You | Ariana Grande
+La Bicicleta | Carlos Vives and Shakira
+Leg Song | Lulu [China only]
+Leila | Cheb Salama
+Little Swing | AronChupa featuring Little Sis Nora
+Oishii Oishii | Wanko Ni Mero Mero
+PoPiPo | Hatsune Miku
+Radical | Dyro and Dannic
+Run the Night | Gigi Rowe [China only]
+Scream & Shout | will.i.am featuring Britney Spears
+September | Earth, Wind & Fire
+Single Ladies (Put a Ring on It) | Beyoncé
+Sorry | Justin Bieber
+Te Dominar | Daya Luz [China only]
+Tico-Tico no Fubá | Zequinha de Abreu
+Titanium | David Guetta featuring Sia
+Watch Me (Whip/Nae Nae) | Silento
+What Is Love | Haddaway
+Wherever I Go | OneRepublic
+William Tell Overture | Rossini [Switch version; unlockable elsewhere]
+Worth It | Fifth Harmony featuring Kid Ink`},
+{id:'jd18',name:'Just Dance 2018',year:2017,p:['Wii','Wii U','Switch','Xbox 360','PS3','PS4','Xbox One'],t:`24K Magic | Bruno Mars
+All You Gotta Do (Is Just Dance) | The Just Dance Band
+Another One Bites the Dust | Queen
+Automaton | Jamiroquai
+Bad Liar | Selena Gomez
+Beep Beep I'm a Sheep | LilDeuceDeuce featuring BlackGryph0n and TomSka
+Blow Your Mind (Mwah) | Dua Lipa
+Blue (Da Ba Dee) | Eiffel 65
+Boom Boom | Iggy Azalea featuring Zedd
+Bubble Pop! | Hyuna
+Carmen (Ouverture) | Georges Bizet
+Chantaje | Shakira featuring Maluma
+Daddy Cool | Boney M.
+Despacito | Luis Fonsi featuring Daddy Yankee
+Dharma | Headhunterz and KSHMR
+Diggy | Spencer Ludwig
+Fight Club | Lights
+Footloose | Kenny Loggins
+Got That | Gigi Rowe
+How Far I'll Go | Auli'i Cravalho
+In the Hall of the Pixel King | Dancing Bros.
+Instruction | Jax Jones featuring Demi Lovato and Stefflon Don
+Itsy Bitsy Teenie Weenie Yellow Polkadot Bikini | Brian Hyland
+John Wayne | Lady Gaga
+Keep On Moving | Michelle Delamor
+Kissing Strangers | DNCE featuring Nicki Minaj
+Love Ward | Hatsune Miku
+Make It Jingle | Big Freedia
+Naughty Girl | Beyoncé
+New Face | Psy
+Risky Business | Jorge Blanco
+Rockabye | Clean Bandit featuring Sean Paul and Anne-Marie
+Sayonara | Wanko Ni Mero Mero
+Shape of You | Ed Sheeran
+Side to Side | Ariana Grande featuring Nicki Minaj
+Slumber Party | Britney Spears featuring Tinashe
+Sugar Dance | The Just Dance Band [PS4, Xbox One and Switch only; unlock code]
+Swish Swish | Katy Perry featuring Nicki Minaj
+The Way I Are (Dance with Somebody) | Bebe Rexha featuring Lil Wayne
+Tumbum | Yemi Alade
+Waka Waka (This Time for Africa) | Shakira`},
+{id:'jd19',name:'Just Dance 2019',year:2018,p:['Wii','Wii U','Switch','Xbox 360','PS4','Xbox One'],t:`A Little Party Never Killed Nobody (All We Got) | Fergie featuring Q-Tip and GoonRock
+Adeyyo | Ece Seçkin
+Bang Bang Bang | Big Bang
+Bum Bum Tam Tam | MC Fioti, Future, J Balvin, Stefflon Don and Juan Magán
+Ça Plane Pour Moi | Plastic Bertrand
+Calypso | Luis Fonsi featuring Stefflon Don
+Ddu-Du Ddu-Du | Blackpink
+Familiar | Liam Payne and J Balvin
+Finesse (Remix) | Bruno Mars featuring Cardi B
+Fire | LLP featuring Mike Diamondz
+Fire on the Dancefloor | Michelle Delamor [PS4, Xbox One and Switch only; unlock code]
+Havana | Camila Cabello
+I Feel It Coming | The Weeknd featuring Daft Punk
+I'm Still Standing | Elton John
+Mad Love | Sean Paul and David Guetta featuring Becky G
+Make Me Feel | Janelle Monáe [PS4, Xbox One and Switch only]
+Mama Mia | Mayra Verónica
+Mi Mi Mi | Serebro
+Miłość w Zakopanem | Sławomir
+Narco | Blasterjaxx and Timmy Trumpet
+New Reality | Gigi Rowe
+New Rules | Dua Lipa
+New World | Krewella and Yellow Claw featuring Vava
+No Tears Left to Cry | Ariana Grande
+Not Your Ordinary | Stella Mwangi
+Obsesión | Aventura
+OMG | Arash featuring Snoop Dogg
+One Kiss | Calvin Harris and Dua Lipa
+Pac-Man | Dancing Bros.
+Rave in the Grave | AronChupa featuring Little Sis Nora
+The Rhythm of the Night | Corona
+Sangria Wine | Pharrell Williams and Camila Cabello
+Shaky Shaky | Daddy Yankee
+Sugar | Maroon 5
+Sweet Little Unforgettable Thing | Bea Miller
+Sweet Sensation | Flo Rida
+Toy | Netta
+Un Poco Loco | Anthony Gonzalez and Gael García Bernal
+Water Me | Lizzo
+Where Are You Now? | Lady Leshurr featuring Wiley
+Work Work | Britney Spears`},
+{id:'jd20',name:'Just Dance 2020',year:2019,p:['Wii','Switch','PS4','Xbox One','Stadia'],t:`365 | Zedd and Katy Perry
+7 Rings | Ariana Grande
+Always Look on the Bright Side of Life | Monty Python [not on Wii]
+Baby Shark | Pinkfong
+Bad Boy | Riton and Kah-Lo
+Bad Guy | Billie Eilish
+Bangarang | Skrillex featuring Sirah
+Bassa Sababa | Netta
+Con Altura | Rosalía and J Balvin featuring El Guincho
+Con Calma | Daddy Yankee featuring Snow
+Coolest Ethnic | Phoenix Legend [China only]
+Everybody (Backstreet's Back) | Backstreet Boys
+Fancy | Twice
+Fancy Footwork | Chromeo
+Fit but You Know It | The Streets
+Get Busy | Koyotie
+God Is a Woman | Ariana Grande
+High Hopes | Panic! at the Disco
+Hot Pot Cool | Aya Liu [China only]
+I Am the Best | 2NE1
+I Don't Care | Ed Sheeran and Justin Bieber
+I Like It | Cardi B, Bad Bunny and J Balvin
+Infernal Gallop (Can-Can) | Jacques Offenbach
+Into the Unknown | Idina Menzel featuring Aurora [not on Wii]
+Just an Illusion | Imagination
+Keep in Touch | JD McCrary
+Kill This Love | Blackpink
+Le Bal Masqué | La Compagnie Créole
+Ma Itù | Stella Mwangi
+My New Swag | Vava featuring Ty. and Nina Wang
+Old Town Road (Remix) | Lil Nas X featuring Billy Ray Cyrus
+Policeman | Eva Simons featuring Konshens
+Princess | Jam Hsiao [China only]
+Rain Over Me | Pitbull featuring Marc Anthony
+Rainbow Beats | Yi Yan, Zhao Fang Jing, Suika Kune and Feizaojun [China only]
+Skibidi | Little Big
+Só Depois do Carnaval | Lexa
+Soy Yo | Bomba Estéreo
+Stop Movin' | Royal Republic
+Sushi | Merk & Kremont
+Taki Taki | DJ Snake featuring Selena Gomez, Ozuna and Cardi B
+Talk | Khalid
+Tel Aviv | Omer Adam featuring Arisa
+The Time (Dirty Bit) | The Black Eyed Peas
+Ugly Beauty | Jolin Tsai
+Vodovorot | XS Project`},
+{id:'jd21',name:'Just Dance 2021',year:2020,p:['Switch','PS4','PS5','Xbox One','Xbox Series','Stadia'],t:`Adore You | Harry Styles
+Alexandrie Alexandra | Claude François
+All the Good Girls Go to Hell | Billie Eilish
+Bailando | Paradisio featuring DJ Patrick Samoy
+Blinding Lights | The Weeknd
+Boy, You Can Keep It | Alex Newell
+Buscando | GTA and Jenn Morel
+Dance Monkey | Tones and I
+Dibby Dibby Sound | DJ Fresh vs. Jay Fay featuring Ms. Dynamite
+Don't Start Now | Dua Lipa
+Feel Special | Twice
+Georgia | Tiggs Da Author
+Get Get Down | Paul Johnson
+Heat Seeker | Dreamers
+Ice Cream | Blackpink and Selena Gomez
+In the Navy | Village People
+Jooneh Khodet | Black Cats
+Juice | Lizzo
+Kick It | NCT 127
+Kulikitaka | Toño Rosario
+Lacrimosa | Apashe
+Magenta Riddim | DJ Snake
+Paca Dance | The Just Dance Band
+Que Tire Pa Lante | Daddy Yankee
+Rain on Me | Lady Gaga and Ariana Grande
+Rare | Selena Gomez
+Runaway (U & I) | Galantis
+Samba de Janeiro | Bellini
+Say So | Doja Cat
+Señorita | Shawn Mendes and Camila Cabello
+Temperature | Sean Paul
+The Other Side | SZA and Justin Timberlake
+The Weekend | Michael Gray
+Till the World Ends | Britney Spears
+Uno | Little Big
+Volar | Lele Pons featuring Susan Díaz and Victor Cardenas
+Without Me | Eminem
+Yameen Yasar | DJ Absi
+Yo Le Llego | J Balvin and Bad Bunny
+You've Got a Friend in Me | Randy Newman
+Zenit | Onuka`},
+{id:'jd22',name:'Just Dance 2022',year:2021,p:['Switch','PS4','PS5','Xbox One','Xbox Series','Stadia'],t:`Baianá | Bakermat
+Believer | Imagine Dragons
+Black Mamba | Aespa
+Boombayah | Blackpink
+Boss Witch | Doja Cat
+Build a Bitch | Bella Poarch
+Buttons | The Pussycat Dolls featuring Snoop Dogg
+Chacarron | El Chombo
+Chandelier | Sia
+China | Anuel AA, Daddy Yankee, Karol G, Ozuna and J Balvin
+Don't Go Yet | Camila Cabello
+Flash Pose | Pabllo Vittar featuring Charli XCX
+Freed from Desire | Gala
+Funk | Meghan Trainor
+Girl Like Me | Black Eyed Peas and Shakira
+Good 4 U | Olivia Rodrigo
+Happier Than Ever | Billie Eilish
+Human | Sevdaliza
+I'm Outta Love | Anastacia
+Jerusalema | Master KG featuring Nomcebo Zikode
+Jopping | SuperM
+Judas | Lady Gaga
+Last Friday Night (T.G.I.F.) | Katy Perry
+Level Up | Ciara
+Levitating | Dua Lipa
+Love Story (Taylor's Version) | Taylor Swift
+Mood | 24kGoldn featuring Iann Dior
+Mr. Blue Sky | Electric Light Orchestra
+My Way | Domino Saints
+Nails, Hair, Hips, Heels | Todrick Hall
+Pop/Stars | K/DA featuring Madison Beer, (G)I-dle and Jaira Burns
+Poster Girl | Zara Larsson
+Rock Your Body | Justin Timberlake
+Run the World (Girls) | Beyoncé
+Save Your Tears (Remix) | The Weeknd and Ariana Grande
+Smalltown Boy | Bronski Beat
+Stop Drop Roll | Ayo & Teo
+Sua Cara | Major Lazer featuring Anitta and Pabllo Vittar
+Think About Things | Daði Freyr
+You Can Dance | Chilly Gonzales
+You Make Me Feel (Mighty Real) | Sylvester`},
+{id:'jd23',name:'Just Dance 2023 Edition',year:2022,p:['Switch','PS5','Xbox Series'],t:`Anything I Do | CLiQ featuring Ms Banks and Alika
+As It Was | Harry Styles
+Boy with Luv | BTS featuring Halsey
+Bring Me to Life | Evanescence
+Can't Stop the Feeling! | Justin Timberlake
+Danger! High Voltage | Electric Six
+Disco Inferno | The Trammps
+Drivers License | Olivia Rodrigo
+Dynamite | BTS
+Good Ones | Charli XCX
+Heat Waves | Glass Animals
+I Knew You Were Trouble (Taylor's Version) | Taylor Swift
+If You Wanna Party | The Just Dancers
+Jamais Lâcher | Michou [France only]
+Locked Out of Heaven | Bruno Mars
+Love Me Land | Zara Larsson
+Magic | Kylie Minogue
+Majesty | Apashe featuring Wasiu
+Million Dollar Baby | Ava Max
+More | K/DA featuring Madison Beer, (G)I-dle, Lexie Liu, Jaira Burns and Seraphine
+Numb | Linkin Park
+Physical | Dua Lipa
+Playground | Bea Miller
+Psycho | Red Velvet
+Radioactive | Imagine Dragons
+Rather Be | Clean Bandit featuring Jess Glynne
+Sissy That Walk | RuPaul
+Stay | The Kid Laroi and Justin Bieber
+Sweet but Psycho | Ava Max
+Telephone | Lady Gaga featuring Beyoncé
+Therefore I Am | Billie Eilish
+Top of the World | Shawn Mendes
+Toxic | Britney Spears
+Walking on Sunshine | Katrina and the Waves
+Wannabe | Itzy
+Watch Out for This (Bumaye) | Major Lazer featuring Busy Signal, The Flexican and FS Green
+We Don't Talk About Bruno | Cast of Encanto
+Witch | Apashe featuring Alina Pash
+Woman | Doja Cat
+Wouldn't It Be Nice | The Beach Boys
+Zooby Doo | Tigermonkey`},
+{id:'jd24',name:'Just Dance 2024 Edition',year:2023,p:['Switch','PS5','Xbox Series'],t:`A Night in the Château de Versailles | The Just Dance Orchestra
+A Queda | Gloria Groove
+After Party | Banx & Ranx featuring Zach Zoya
+Butter | BTS
+Calm Down | Rema
+Canned Heat | Jamiroquai
+Can't Tame Her | Zara Larsson
+Chaise Longue | Wet Leg
+Cradles | Sub Urban
+Cure for Me | Aurora
+Despechá | Rosalía
+Don't Cha | The Pussycat Dolls featuring Busta Rhymes
+Flowers | Miley Cyrus
+Gimme More | Britney Spears
+How You Like That | Blackpink
+I Am My Own Muse | Fall Out Boy
+I Wanna Dance with Somebody (Who Loves Me) | Whitney Houston
+I'm Good (Blue) | David Guetta and Bebe Rexha
+I'm Not Here to Make Friends | Sam Smith
+It's the Most Wonderful Time of the Year | Andy Williams
+Kill Bill | SZA
+Makeba | Jain
+My Name Is | D-Billions
+Never Be Like You | Flume featuring Kai
+Rapper's Delight | The Sugarhill Gang
+Sail | Awolnation
+Say My Name | Ateez
+Seven | Jungkook featuring Latto
+Shine a Little Love | Electric Light Orchestra
+Stronger (What Doesn't Kill You) | Kelly Clarkson
+Survivor | Destiny's Child
+Swan Lake | Pyotr Ilyich Tchaikovsky
+Tainted Love | Gloria Jones
+This Wish | Ariana DeBose
+Tití Me Preguntó | Bad Bunny
+Treasure | Bruno Mars
+Vampire | Olivia Rodrigo
+Wasabi | Little Mix
+Whitney | Rêve
+Woof | Sofi Tukker featuring Kah-Lo
+You Should See Me in a Crown | Billie Eilish`},
+{id:'jd25',name:'Just Dance 2025 Edition',year:2024,p:['Switch','PS5','Xbox Series'],t:`Bang Bang! (My Neurodivergent Anthem) | Galantis
+Basket Case | Green Day
+Break Up with Your Girlfriend, I'm Bored | Ariana Grande
+Calabria 2007 | Enur featuring Natasja
+Chattahoochee | Alan Jackson
+Control Response | Hyper
+Dubidubidu (Chipi Chipi Chapa Chapa) | Christell
+Espresso | Sabrina Carpenter
+Exes | Tate McRae
+Halloween's Here | The Just Dance Band
+In the Shadows | The Rasmus
+In Your Eyes (Remix) | The Weeknd featuring Doja Cat
+Lovin on Me | Jack Harlow
+Lunch | Billie Eilish
+Mi Gente lo Siente | Don Elektron and Gotopo
+Move Your Body | The Sunlight Shakers
+My Heart Will Go On | Celine Dion
+One Last Time | Ariana Grande
+Padam Padam | Kylie Minogue
+Paint the Town Red | Doja Cat
+Party in the U.S.A. | Miley Cyrus
+Payphone | Maroon 5 featuring Wiz Khalifa
+Pink Venom | Blackpink
+Play Date | Melanie Martinez
+Poker Face | Lady Gaga
+Sleigh Ride | The Ronettes
+Something I Can Feel | Mandy Harvey
+SpongeBob's Birthday | Groove Century
+Stop This Fire | Nius
+Sunlight | The Just Dance Band
+Sweet Melody | Little Mix
+The Boy Is Mine | Ariana Grande
+The Lion Sleeps Tonight (Wimoweh) | The Tokens
+Training Season | Dua Lipa
+Unstoppable | Sia
+Vogue | Madonna
+We Can't Be Friends (Wait for Your Love) | Ariana Grande
+Whenever, Wherever | Shakira
+Yeah! | Usher featuring Lil Jon
+Yes, And? | Ariana Grande
+You Love Who You Love | Zara Larsson`},
+{id:'jd26',name:'Just Dance 2026 Edition',year:2025,p:['Switch','PS5','Xbox Series'],t:`Abracadabra | Lady Gaga
+All Star | Smash Mouth
+Anxiety | Doechii
+APT. | Rosé and Bruno Mars
+Azizam | Ed Sheeran
+Big Bad Frog | Austin & Colin
+Bluey Medley | Bluey
+Born to Be Alive (Reborn Version) | Patrick Hernandez
+Chichika | MariaDennis featuring Metamami
+Counting Stars | OneRepublic
+Cry Baby | Melanie Martinez
+Don Raja | Su Real and Distort
+Don't Go Breaking My Heart | Elton John and Kiki Dee
+Drip | Babymonster
+Feather | Sabrina Carpenter
+Girls Just Want to Have Fun | Cyndi Lauper
+Good Girls | Zanillya and Humphrey Dennis
+Good Luck, Babe! | Chappell Roan
+Houdini | Dua Lipa
+Hung Up | Madonna
+I Had Some Help | Post Malone featuring Morgan Wallen
+It's OK I'm OK | Tate McRae
+Kitipo | Dixson Waz, La Tukiti and Amenazandel
+La Bamba | Los Lobos
+Louder | Don Elektron and Derek
+Love Again | Dua Lipa
+Messy | Lola Young
+Moonlight | Aileen-O
+Pop Muzik | M and Robin Scott
+Prehistorock | Ricky Stone
+Rockin' Around the Christmas Tree | Brenda Lee
+Say Cheese | Paul Russell
+Show Me What You Got | Boomborg
+Sokusu | Wanko Ni Mero Mero
+Spin Your Love | Kevin J. Simon
+Strangers | Sigrid
+Thrift Shop | Macklemore & Ryan Lewis featuring Wanz
+Viva la Vida | Coldplay
+We Just Begun | Stush and Wost
+Zombieboy | Lady Gaga`}
+];
+const COLORS=['#e5007d','#7a2ff2','#0091d5','#00a37a','#f25c05','#d4145a','#3a52d9','#009c9c','#c2185b','#6d3fd1','#0077b6','#00875a','#e04e00','#b5179e','#4361ee','#0a8f8f','#c1121f','#7b2cbf'];
+G.forEach((g,i)=>g.c=COLORS[i%COLORS.length]);
+const PLATS=[['all','All'],['Wii','Wii'],['Wii U','Wii U'],['Switch','Switch'],['PS3','PS3'],['PS4','PS4'],['PS5','PS5'],['Xbox 360','Xbox 360'],['Xbox One','Xbox One'],['Xbox Series','Xbox Series X|S']];
+const onPlat=(g,p)=>p==='all'||g.p.includes(p);
+const PRX={Wii:/\bWii\b(?! U)/,'Wii U':/Wii U/,Switch:/Switch/,PS3:/PS3/,PS4:/PS4/,PS5:/PS5/,'Xbox 360':/Xbox 360/,'Xbox One':/Xbox One/,'Xbox Series':/Xbox Series/};
+const hideFor=(n,p)=>{if(p==='all'||!n)return false;if(p==='Wii'&&/not on Wii\b|China only/.test(n))return true;if(/ only\b/.test(n)&&/PS\d|Xbox|Switch|Wii/.test(n))return !PRX[p].test(n);return false};
+const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lead=a=>fold(a).split(/ featuring | feat\. | and | vs\. |, | & /)[0].replace(/^the /,'').trim();
+const key=(t,a)=>fold(t).replace(/\(.*?\)/g,'').replace(/[^a-z0-9]/g,'')+'|'+lead(a);
+const songs=new Map();
+for(const g of G){for(const l of g.t.split('\n')){const m=l.match(/^(.*?) \| (.*?)(?: \[(.*)\])?$/);if(!m)continue;const[,t,a,n]=m;const k=key(t,a);if(!songs.has(k))songs.set(k,{t,a,f:fold(t+' '+a),gs:[]});songs.get(k).gs.push({g,n:n||''})}}
+const all=[...songs.values()].sort((x,y)=>fold(x.t).replace(/^[^a-z0-9]+/,'').localeCompare(fold(y.t).replace(/^[^a-z0-9]+/,'')));
+let st={q:'',p:'all',game:null};
+try{const s=JSON.parse(localStorage.getItem('jdf')||'{}');if(s.p&&PLATS.some(x=>x[0]===s.p))st.p=s.p}catch(e){}
+const $=id=>document.getElementById(id);
+const q=$('q'),list=$('list'),count=$('count'),clear=$('clear');
+function hl(s,terms){let h=esc(s);if(!terms.length)return h;const f=fold(s);const marks=[];for(const t of terms){let i=f.indexOf(t);while(i>-1){marks.push([i,i+t.length]);i=f.indexOf(t,i+t.length)}}if(!marks.length)return h;marks.sort((a,b)=>a[0]-b[0]);let out='',p=0;for(const[a,b]of marks){if(a<p)continue;out+=esc(s.slice(p,a))+'<mark>'+esc(s.slice(a,b))+'</mark>';p=b}return out+esc(s.slice(p))}
+function render(){
+  const terms=fold(st.q).split(/\s+/).filter(Boolean);
+  const rows=[];
+  for(const s of all){
+    if(terms.length&&!terms.every(t=>s.f.includes(t)))continue;
+    let gs=s.gs.filter(x=>onPlat(x.g,st.p)&&!hideFor(x.n,st.p));
+    if(st.game){if(!gs.some(x=>x.g.id===st.game))continue}
+    if(!gs.length)continue;
+    gs=[...gs].sort((a,b)=>b.g.year-a.g.year);
+    rows.push(`<div class="row"><div><b>${hl(s.t,terms)}</b><span class="ar">${hl(s.a,terms)}</span></div><div class="games">${gs.map(x=>`<button class="g" style="background:${x.g.c}" data-g="${x.g.id}" title="Show the ${esc(x.g.name)} tracklist">${esc(x.g.name)}${x.n?`<small>${esc(x.n)}</small>`:''}</button>`).join('')}</div></div>`);
+  }
+  const gm=st.game&&G.find(g=>g.id===st.game);
+  const pl=st.p==='all'?'':` on ${PLATS.find(x=>x[0]===st.p)[1]}`;
+  const ns=rows.length===1?'1 song':`${rows.length} songs`;
+  count.textContent=gm?`${ns} in ${gm.name} (${gm.year}, ${gm.p.join(', ')})`:`${ns}${pl}${terms.length?' matching “'+st.q.trim()+'”':''}`;
+  clear.hidden=!gm;
+  list.innerHTML=rows.length?rows.join(''):`<div class="empty"><b>No Just Dance disc has that one${pl}.</b><br>Check the spelling, try the artist's name, or switch console to All. It may be on Just Dance Unlimited or Just Dance+ instead.</div>`;
+}
+function renderPlats(){
+  const box=$('plats');box.querySelectorAll('.chip').forEach(c=>c.remove());
+  box.insertAdjacentHTML('beforeend',PLATS.map(([v,l])=>`<button class="chip" data-p="${v}" aria-pressed="${st.p===v}">${l}</button>`).join(''));
+}
+function renderTiles(){
+  $('tiles').innerHTML=G.filter(g=>onPlat(g,st.p)).slice().reverse().map(g=>{const n=g.t.split('\n').filter(l=>{const m=l.match(/\[(.*)\]$/);return !hideFor(m?m[1]:'',st.p)}).length;return `<button class="tile" style="background:${g.c}" data-g="${g.id}"><div><div class="yr">${g.year}</div><h3>${esc(g.name)}</h3></div><div class="n">${n} <small>songs</small></div><div class="pl">${esc(g.p.join(' · '))}</div></button>`}).join('');
+}
+function pickGame(id){st.game=id;st.q='';q.value='';render();document.querySelector('main').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});location.hash=id?id:'';}
+q.addEventListener('input',()=>{st.q=q.value;st.game=null;render()});
+$('plats').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;st.p=b.dataset.p;try{localStorage.setItem('jdf',JSON.stringify({p:st.p}))}catch(_){}renderPlats();renderTiles();render()});
+list.addEventListener('click',e=>{const b=e.target.closest('.g');if(b)pickGame(b.dataset.g)});
+$('tiles').addEventListener('click',e=>{const b=e.target.closest('.tile');if(b)pickGame(b.dataset.g)});
+clear.addEventListener('click',()=>{st.game=null;history.replaceState(null,'',location.pathname+location.search);render()});
+function fromHash(){const h=location.hash.slice(1);st.game=G.some(g=>g.id===h)?h:null;render()}
+window.addEventListener('hashchange',fromHash);
+renderPlats();renderTiles();fromHash();
+}
+</script>
+</body>
+</html>
