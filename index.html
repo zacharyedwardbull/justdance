@@ -52,7 +52,29 @@ header p{margin:10px 0 22px;font-size:17px;max-width:40em}
 .games{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
 .g{display:inline-flex;flex-direction:column;align-items:flex-start;padding:5px 11px;border-radius:10px;font:600 14px/1.25 Fredoka,sans-serif;color:#fff;cursor:pointer;border:0}
 .g small{font:600 13px Nunito,sans-serif;opacity:.9}
-@media(max-width:640px){.row{grid-template-columns:minmax(0,1fr)}.games{justify-content:flex-start}}
+.row{grid-template-columns:auto minmax(0,1fr) auto}
+.add{width:44px;height:44px;border-radius:12px;border:2px solid var(--band);background:transparent;color:var(--ink);font:700 24px/1 Fredoka,sans-serif;cursor:pointer}
+.add[aria-pressed=true]{background:var(--band);color:#fff}
+@media(max-width:640px){.row{grid-template-columns:auto minmax(0,1fr)}.games{grid-column:1/-1;justify-content:flex-start}}
+#party{background:var(--acc);color:#1d0b2a}
+#party h2{font-size:clamp(28px,4vw,40px)}
+.ph{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.pbtns{display:flex;gap:8px}
+.pbtns button,.disc button{font:800 15px Nunito,sans-serif;min-height:44px;padding:0 16px;border-radius:12px;border:2px solid #1d0b2a;background:transparent;color:#1d0b2a;cursor:pointer}
+#psum{font-size:17px;font-weight:700;margin:10px 0 18px}
+#plan{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px}
+.disc{background:#fff;color:#1d0b2a;border-radius:16px;overflow:hidden}
+.disc h3{color:#fff;font:600 19px/1.2 Fredoka,sans-serif;margin:0;padding:12px 16px}
+.disc h3 small{display:block;font:700 13px Nunito,sans-serif;opacity:.9}
+.disc ol{margin:0;padding:8px 16px 12px 36px}
+.disc li{padding:6px 0;border-bottom:1px solid #f2d3e6;display:flex;gap:8px;justify-content:space-between;align-items:center}
+.disc li:last-child{border:0}
+.disc li small{display:block;color:#6b4f7a;font-size:13px}
+.disc li button{min-height:36px;padding:0 10px;font-size:13px;border-width:1px}
+.disc.none h3{background:#6b4f7a}
+#pbar{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);background:#1d0b2a;color:#fff;text-decoration:none;font:800 16px Nunito,sans-serif;padding:12px 20px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25);white-space:nowrap;z-index:5}
+#pbar:focus-visible{outline:3px solid var(--acc)}
+body:has(#pbar:not([hidden])){padding-bottom:80px}
 .empty{padding:28px;text-align:center;background:var(--card);border-radius:14px;border:1px dashed var(--line)}
 mark{background:var(--acc);color:#1d0b2a;border-radius:3px}
 #browse{background:light-dark(#1d0b2a,#0c0412);color:#fbeef7}
@@ -92,6 +114,16 @@ footer a{color:inherit}
     <div id="list"></div>
   </div>
 </main>
+
+<section id="party" class="band" hidden aria-labelledby="party-h">
+  <div class="wrap">
+    <div class="ph"><h2 id="party-h">Party playlist</h2>
+      <div class="pbtns"><button id="pcopy" type="button">Copy plan</button><button id="pclear" type="button">Clear</button></div></div>
+    <p id="psum"></p>
+    <div id="plan"></div>
+  </div>
+</section>
+<a id="pbar" href="#party" hidden></a>
 
 <section id="browse" class="band">
   <div class="wrap">
@@ -1336,12 +1368,15 @@ const key=(t,a)=>fold(t).replace(/\(.*?\)/g,'').replace(/[^a-z0-9]/g,'')+'|'+lea
 const slug=x=>fold(x).replace(/\$/g,'s').replace(/ł/g,'l').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
 const songSlug=(t,a)=>slug(t.replace(/\(.*?\)/g,''))+'-'+slug(lead(a));
 const songs=new Map();
-for(const g of G){for(const l of g.t.split('\n')){const m=l.match(/^(.*?) \| (.*?)(?: \[(.*)\])?$/);if(!m)continue;const[,t,a,n]=m;const k=key(t,a);if(!songs.has(k))songs.set(k,{t,a,u:songSlug(t,a),f:fold(t+' '+a),gs:[]});songs.get(k).gs.push({g,n:n||'',m:(MODES[g.id]||{})[k]})}}
+for(const g of G){for(const l of g.t.split('\n')){const m=l.match(/^(.*?) \| (.*?)(?: \[(.*)\])?$/);if(!m)continue;const[,t,a,n]=m;const k=key(t,a);if(!songs.has(k))songs.set(k,{k,t,a,u:songSlug(t,a),f:fold(t+' '+a),gs:[]});songs.get(k).gs.push({g,n:n||'',m:(MODES[g.id]||{})[k]})}}
 const all=[...songs.values()].sort((x,y)=>fold(x.t).replace(/^[^a-z0-9]+/,'').localeCompare(fold(y.t).replace(/^[^a-z0-9]+/,'')));
 const PLS=[['any','Any'],['Solo','Solo'],['Duet','Duet (2)'],['Trio','Trio (3)'],['Dance Crew','Crew (4)']];
 const DFS=[['any','Any'],['Easy','Easy'],['Medium','Medium'],['Hard','Hard'],['Extreme','Extreme']];
 const SHORT={'Solo':'Solo','Duet':'Duet','Trio':'Trio','Dance Crew':'Crew (4)'};
 let st={q:'',p:'all',pl:'any',df:'any',game:null};
+let queue=[],cleared=null;
+try{const v=JSON.parse(localStorage.getItem('jdq')||'[]');if(Array.isArray(v))queue=v.filter(k=>typeof k==='string')}catch(e){}
+const saveQ=()=>{try{localStorage.setItem('jdq',JSON.stringify(queue))}catch(_){}};
 try{const s=JSON.parse(localStorage.getItem('jdf')||'{}');if(s.p&&PLATS.some(x=>x[0]===s.p))st.p=s.p;if(s.pl&&PLS.some(x=>x[0]===s.pl))st.pl=s.pl;if(s.df&&DFS.some(x=>x[0]===s.df))st.df=s.df}catch(e){}
 const save=()=>{try{localStorage.setItem('jdf',JSON.stringify({p:st.p,pl:st.pl,df:st.df}))}catch(_){}};
 const filtering=()=>st.pl!=='any'||st.df!=='any';
@@ -1359,13 +1394,15 @@ function render(){
     if(st.game){if(!gs.some(x=>x.g.id===st.game))continue}
     if(!gs.length)continue;
     gs=[...gs].sort((a,b)=>b.g.year-a.g.year);
-    rows.push(`<div class="row"><div><b><a href="songs/${s.u}/">${hl(s.t,terms)}</a></b><span class="ar">${hl(s.a,terms)}</span></div><div class="games">${gs.map(x=>`<button class="g" style="background:${x.g.c}" data-g="${x.g.id}" title="Show the ${esc(x.g.name)} tracklist">${esc(x.g.name)}${x.n||x.r?`<small>${esc([x.n,rlabel(x.r)].filter(Boolean).join(' · '))}</small>`:''}</button>`).join('')}</div></div>`);
+    const inQ=queue.includes(s.k);
+    rows.push(`<div class="row"><button class="add" data-k="${s.k}" aria-pressed="${inQ}" aria-label="${inQ?'Remove':'Add'} ${esc(s.t)} ${inQ?'from':'to'} the party playlist">${inQ?'✓':'+'}</button><div><b><a href="songs/${s.u}/">${hl(s.t,terms)}</a></b><span class="ar">${hl(s.a,terms)}</span></div><div class="games">${gs.map(x=>`<button class="g" style="background:${x.g.c}" data-g="${x.g.id}" title="Show the ${esc(x.g.name)} tracklist">${esc(x.g.name)}${x.n||x.r?`<small>${esc([x.n,rlabel(x.r)].filter(Boolean).join(' · '))}</small>`:''}</button>`).join('')}</div></div>`);
   }
   const gm=st.game&&G.find(g=>g.id===st.game);
   const pl=st.p==='all'?'':` on ${PLATS.find(x=>x[0]===st.p)[1]}`;
   const ns=(rows.length===1?'1 song':`${rows.length} songs`)+(filtering()?` with a ${[st.pl!=='any'?PLS.find(x=>x[0]===st.pl)[1].toLowerCase():'',st.df!=='any'?st.df.toLowerCase():''].filter(Boolean).join(', ')} routine`:'');
   count.textContent=gm?`${ns} in ${gm.name} (${gm.year}, ${gm.p.join(', ')})`:`${ns}${pl}${terms.length?' matching “'+st.q.trim()+'”':''}`;
   clear.hidden=!gm;
+  renderParty();
   list.innerHTML=rows.length?rows.join(''):filtering()?`<div class="empty"><b>No routine matches those filters${pl}.</b><br>Try setting Players or Difficulty back to Any. Player and difficulty details cover the Wii-era games (2009 to 2020); difficulty is missing for 2015 to 2018.</div>`:`<div class="empty"><b>No Just Dance disc has that one${pl}.</b><br>Check the spelling, try the artist's name, or switch console to All. Just Dance Unlimited, which is no longer sold, isn't covered.</div>`;
 }
 function chips(id,list,cur){const box=$(id);box.querySelectorAll('.chip').forEach(c=>c.remove());box.insertAdjacentHTML('beforeend',list.map(([v,l])=>`<button class="chip" data-v="${v}" aria-pressed="${cur===v}">${l}</button>`).join(''))}
@@ -1376,12 +1413,52 @@ function renderTiles(){
 function pickGame(id){st.game=id;st.q=st.game?'':st.q;q.value=st.q;render();document.querySelector('main').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});location.hash=id?id:'';}
 q.addEventListener('input',()=>{st.q=q.value;st.game=null;render()});
 for(const [id,f] of [['plats','p'],['pls','pl'],['dfs','df']])$(id).addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;st[f]=b.dataset.v;save();renderPlats();renderTiles();render()});
-list.addEventListener('click',e=>{const b=e.target.closest('.g');if(b)pickGame(b.dataset.g)});
+list.addEventListener('click',e=>{const a=e.target.closest('.add');if(a){toggleQ(a.dataset.k);return}const b=e.target.closest('.g');if(b)pickGame(b.dataset.g)});
 $('tiles').addEventListener('click',e=>{const b=e.target.closest('.tile');if(!b||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();pickGame(b.dataset.g)});
 clear.addEventListener('click',()=>{st.game=null;history.replaceState(null,'',location.pathname+location.search);render()});
 function fromHash(){const h=location.hash.slice(1);st.game=G.some(g=>g.id===h)?h:null;render()}
 window.addEventListener('hashchange',fromHash);
 try{const u=new URLSearchParams(location.search).get('q');if(u){q.value=u;st.q=u}}catch(_){}
+// ---------- party playlist: fewest discs, fewest swaps ----------
+function toggleQ(k){queue=queue.includes(k)?queue.filter(x=>x!==k):[...queue,k];cleared=null;saveQ();render()}
+const discsFor=s=>[...new Set(s.gs.filter(x=>x.g.id!=='jdplus'&&onPlat(x.g,st.p)&&!hideFor(x.n,st.p)).map(x=>x.g.id))];
+function* combos(arr,n,start=0,pick=[]){if(pick.length===n){yield pick;return}for(let i=start;i<=arr.length-(n-pick.length);i++)yield* combos(arr,n,i+1,[...pick,arr[i]])}
+function plan(){
+  const items=queue.map(k=>songs.get(k)).filter(Boolean).map((s,i)=>({s,i,c:discsFor(s)}));
+  const ok=items.filter(x=>x.c.length),none=items.filter(x=>!x.c.length);
+  const ids=[...new Set(ok.flatMap(x=>x.c))];
+  const covers=set=>ok.every(x=>x.c.some(c=>set.includes(c)));
+  const score=set=>set.reduce((t,g)=>t+ok.filter(x=>x.c.includes(g)).length**2,0);
+  let chosen=null;
+  if(ids.length<=16){for(let n=1;n<=ids.length&&!chosen;n++){let best=null,bs=-1;for(const c of combos(ids,n))if(covers(c)){const sc=score(c);if(sc>bs){best=[...c];bs=sc}}chosen=best}}
+  if(!chosen){chosen=[];let left=[...ok];while(left.length){const g=ids.map(g=>[g,left.filter(x=>x.c.includes(g)).length]).sort((a,b)=>b[1]-a[1])[0][0];chosen.push(g);left=left.filter(x=>!x.c.includes(g))}}
+  const rank=g=>ok.filter(x=>x.c.includes(g)).length;
+  chosen.sort((a,b)=>rank(b)-rank(a));
+  const groups=chosen.map(id=>({g:G.find(g=>g.id===id),items:[]}));
+  for(const x of ok)groups.find(gr=>x.c.includes(gr.g.id)).items.push(x);
+  const used=groups.filter(gr=>gr.items.length).sort((a,b)=>a.items[0].i-b.items[0].i);
+  return {used,none};
+}
+function routineFor(s,gid){const x=s.gs.find(y=>y.g.id===gid);if(!x)return '';const f=fits(x);return rlabel(f?f.r:(x.m?[x.m[0],x.m[1],'']:null))}
+function renderParty(){
+  const sec=$('party'),bar=$('pbar');
+  if(!queue.length&&!cleared){sec.hidden=true;bar.hidden=true;return}
+  sec.hidden=false;
+  const {used,none}=plan();
+  const pl=st.p==='all'?'':` on ${PLATS.find(x=>x[0]===st.p)[1]}`;
+  const n=queue.length,d=used.length;
+  $('psum').textContent=!n?'Playlist cleared.':`${n} ${n===1?'song':'songs'}${pl}: ${d} ${d===1?'disc':'discs'}${d>1?`, ${d-1} ${d===2?'swap':'swaps'}`:', no swaps'}.`+(st.p==='all'?' Pick your console above for a plan that only uses discs it can play.':'')+(none.length?` ${none.length} not on any disc${pl}.`:'');
+  $('pclear').textContent=cleared?'Undo clear':'Clear';
+  $('pcopy').hidden=!n;
+  const li=(x,gid)=>`<li><span>${esc(x.s.t)}<small>${esc([x.s.a,gid?routineFor(x.s,gid):''].filter(Boolean).join(' · '))}</small></span><button type="button" data-rm="${x.s.k}" aria-label="Remove ${esc(x.s.t)}">Remove</button></li>`;
+  $('plan').innerHTML=used.map((gr,i)=>`<div class="disc"><h3 style="background:${gr.g.c}"><small>Disc ${i+1}${i?' (swap)':''}</small>${esc(gr.g.name)}</h3><ol>${gr.items.map(x=>li(x,gr.g.id)).join('')}</ol></div>`).join('')
+    +(none.length?`<div class="disc none"><h3><small>Can't play${esc(pl)}</small>Not on a disc</h3><ol>${none.map(x=>li(x,'')).join('')}</ol></div>`:'');
+  bar.hidden=!n;
+  bar.textContent=`Party playlist · ${n} ${n===1?'song':'songs'} · ${d} ${d===1?'disc':'discs'}`;
+}
+$('plan').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(b)toggleQ(b.dataset.rm)});
+$('pclear').addEventListener('click',()=>{if(cleared){queue=cleared;cleared=null}else{cleared=queue;queue=[]}saveQ();render()});
+$('pcopy').addEventListener('click',async()=>{const {used,none}=plan();const txt=used.map((gr,i)=>`Disc ${i+1}: ${gr.g.name}\n`+gr.items.map((x,j)=>`  ${j+1}. ${x.s.t} (${x.s.a})${routineFor(x.s,gr.g.id)?' - '+routineFor(x.s,gr.g.id):''}`).join('\n')).join('\n\n')+(none.length?`\n\nNot on a disc: ${none.map(x=>x.s.t).join(', ')}`:'');const b=$('pcopy');try{await navigator.clipboard.writeText(txt);b.textContent='Copied'}catch(_){b.textContent='Copy failed'}setTimeout(()=>b.textContent='Copy plan',1800)});
 renderPlats();renderTiles();fromHash();
 }
 </script>
