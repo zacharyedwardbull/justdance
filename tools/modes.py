@@ -143,7 +143,8 @@ def parse(wikitext, gid):
                     if mode not in ("Solo", "Duet", "Trio", "Dance Crew"):
                         mode = ""             # Kinect-only modes and the like
                     diff, effort = (re.split(r"[\s\[(]", get(k).strip("#° "))[0] for k in ("diff", "effort"))
-                    row = {"t": title, "mode": mode, "diff": DIFF.get(diff, diff), "effort": EFFORT.get(effort, effort), "tags": tags}
+                    link = re.search(r"\[\[(?!File:)([^|\]]+)", cells[ci["t"]])
+                    row = {"p": link.group(1).strip() if link else title, "t": title, "mode": mode, "diff": DIFF.get(diff, diff), "effort": EFFORT.get(effort, effort), "tags": tags}
                     if kind == "songs":
                         row["a"] = re.sub(r"\s*\([^)]*\)$", "", get("a"))
                     else:
@@ -152,6 +153,29 @@ def parse(wikitext, gid):
                             continue
                     out[kind].append(row)
     return out
+
+def fill_from_song_pages(data):
+    """The 2015-2018 game tables have no difficulty column; each song's own page does."""
+    for gid, d in data.items():
+        missing = [r for r in d["songs"] if not r["diff"]]
+        filled = 0
+        for r in missing:
+            time.sleep(1)
+            try:
+                _, wt = fetch_one(r["p"])
+            except Exception as ex:
+                print(f"  {gid}: could not read {r['p']}: {ex}")
+                continue
+            for field, table in (("diff", DIFF), ("effort", EFFORT)):
+                m = re.search(r"^\|\s*" + ("difficulty" if field == "diff" else "effort") + r"\s*=\s*(.*)$", wt, re.M | re.I)
+                if m and not r[field]:
+                    v = re.split(r"[\s\[(<]", text(m.group(1)) + " ")[0]
+                    v = table.get(v, v)
+                    if v in (set(table.values()) | {"Low", "Moderate", "High", "Intense", "Chill"}):
+                        r[field] = v
+            filled += bool(r["diff"])
+        if missing:
+            print(f"{gid:5} difficulty from song pages: {filled}/{len(missing)}")
 
 def main():
     data = {}
@@ -162,6 +186,7 @@ def main():
         data[gid] = d
         print(f"{gid:5} {len(d['songs']):3} songs, {len(d['alts']):2} alternates  ({page})")
         time.sleep(1)
+    fill_from_song_pages(data)
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=0) + "\n")
 

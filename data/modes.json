@@ -2,6 +2,7 @@
 "jd1": {
 "songs": [
 {
+"p": "Girls Just Want to Have Fun (Just Dance)",
 "t": "Girls Just Want to Have Fun",
 "mode": "Solo",
 "diff": "Easy",
@@ -10,6 +11,7 @@
 "a": "Cyndi Lauper"
 },
 {
+"p": "Ring My Bell",
 "t": "Ring My Bell",
 "mode": "Solo",
 "diff": "Medium",
@@ -18,6 +20,7 @@
 "a": "Anita Ward"
 },
 {
+"p": "A Little Less Conversation (JXL Radio Edit Remix)",
 "t": "A Little Less Conversation (JXL Radio Edit Remix)",
 "mode": "Solo",
 "diff": "Medium",
@@ -26,6 +29,7 @@
 "a": "Elvis Presley vs. JXL"
 },
 {
+"p": "Cotton Eye Joe",
 "t": "Cotton Eye Joe",
 "mode": "Solo",
 "diff": "Easy",
@@ -34,6 +38,7 @@
 "a": "Rednex"
 },
 {
+"p": "Surfin’ Bird",
 "t": "Surfin' Bird",
 "mode": "Solo",
 "diff": "Easy",
@@ -42,6 +47,7 @@
 "a": "The Trashmen"
 },
 {
+"p": "Heart of Glass",
 "t": "Heart of Glass",
 "mode": "Solo",
 "diff": "Medium",
@@ -50,6 +56,7 @@
 "a": "Blondie"
 },
 {
+"p": "Womanizer",
 "t": "Womanizer",
 "mode": "Solo",
 "diff": "Medium",
@@ -58,6 +65,7 @@
 "a": "Britney Spears"
 },
 {
+"p": "Groove Is in the Heart",
 "t": "Groove Is in the Heart",
 "mode": "Solo",
 "diff": "Hard",
@@ -66,6 +74,7 @@
 "a": "Deee-Lite"
 },
 {
+"p": "Jerk It Out",
 "t": "Jerk It Out",
 "mode": "Solo",
 "diff": "Hard",
@@ -74,6 +83,7 @@
 "a": "Caesars"
 },
 {
+"p": "I Like to Move It",
 "t": "I Like to Move It (Radio Mix)",
 "mode": "Solo",
 "diff": "Medium",
@@ -82,6 +92,7 @@
 "a": "Reel 2 Real feat. The Mad Stuntman"
 },
 {
+"p": "Hot N Cold",
 "t": "Hot N Cold",
 "mode": "Solo",
 "diff": "Easy",
@@ -90,6 +101,7 @@
 "a": "Katy Perry"
 },
 {
+"p": "Mashed Potato Time",
 "t": "Mashed Potato Time",
 "mode": "Solo",
 "diff": "Easy",
@@ -98,6 +110,7 @@
 "a": "Dee Dee Sharp"
 },
 {
+"p": "Girls & Boys",
 "t": "Girls & Boys",
 "mode": "Solo",
 "diff": "Medium",
@@ -106,6 +119,7 @@
 "a": "Blur"
 },
 {
+"p": "Fame",
 "t": "Fame",
 "mode": "Solo",
 "diff": "Easy",
@@ -114,6 +128,7 @@
 "a": "Irene Cara"
 },
 {
+"p": "Lump",
 "t": "Lump",
 "mode": "Solo",
 "diff": "Easy",
@@ -122,6 +137,7 @@
 "a": "The Presidents of the United States of America"
 },
 {
+"p": "Kids in America",
 "t": "Kids in America",
 "mode": "Solo",
 "diff": "Medium",
@@ -130,6 +146,7 @@
 "a": "Kim Wilde"
 },
 {
+"p": "Pump Up the Jam",
 "t": "Pump Up the Jam",
 "mode": "Solo",
 "diff": "Medium",
@@ -138,6 +155,7 @@
 "a": "Technotronic"
 },
 {
+"p": "I Get Around",
 "t": "I Get Around",
 "mode": "Solo",
 "diff": "Medium",
@@ -146,6 +164,7 @@
 "a": "The Beach Boys"
 },
 {
+"p": "Le Freak",
 "t": "Le Freak",
 "mode": "Solo",
 "diff": "Medium",
@@ -154,6 +173,7 @@
 "a": "Chic"
 },
 {
+"p": "That’s the Way (I Like It)",
 "t": "That's the Way (I Like It)",
 "mode": "Solo",
 "diff": "Hard",
@@ -162,6 +182,7 @@
 "a": "KC and the Sunshine Band"
 },
 {
+"p": "Louie Louie",
 "t": "Louie Louie",
 "mode": "Solo",
 "diff": "Easy",
@@ -170,6 +191,7 @@
 "a": "Iggy Pop"
 },
 {
+"p": "Funplex (CSS Remix)",
 "t": "Funplex (CSS Remix)",
 "mode": "Solo",
 "diff": "Medium",
@@ -178,6 +200,7 @@
 "a": "The B-52's"
 },
 {
+"p": "Jin Go Lo Ba",
 "t": "Jin Go Lo Ba",
 "mode": "Solo",
 "diff": "Hard",
@@ -186,6 +209,7 @@
 "a": "Fatboy Slim"
 },
 {
+"p": "Dare",
 "t": "Dare",
 "mode": "Solo",
 "diff": "Medium",
@@ -194,6 +218,7 @@
 "a": "Gorillaz"
 },
 {
+"p": "Bebe",
 "t": "Bebe",
 "mode": "Solo",
 "diff": "Medium",
@@ -202,6 +227,7 @@
 "a": "Divine Brown"
 },
 {
+"p": "Eye of the Tiger",
 "t": "Eye of the Tiger",
 "mode": "Solo",
 "diff": "Easy",
@@ -210,6 +236,7 @@
 "a": "Survivor"
 },
 {
+"p": "Can’t Get You Out of My Head",
 "t": "Can't Get You Out of My Head",
 "mode": "Solo",
 "diff": "Medium",
@@ -218,6 +245,7 @@
 "a": "Kylie Minogue"
 },
 {
+"p": "Acceptable in the 80s",
 "t": "Acceptable in the 80s",
 "mode": "Solo",
 "diff": "Hard",
@@ -226,6 +254,7 @@
 "a": "Calvin Harris"
 },
 {
+"p": "Who Let the Dogs Out?",
 "t": "Who Let the Dogs Out?",
 "mode": "Solo",
 "diff": "Hard",
@@ -234,6 +263,7 @@
 "a": "Baha Men"
 },
 {
+"p": "Wannabe (Just Dance)",
 "t": "Wannabe",
 "mode": "Solo",
 "diff": "Easy",
@@ -242,6 +272,7 @@
 "a": "Spice Girls"
 },
 {
+"p": "Step by Step",
 "t": "Step by Step",
 "mode": "Solo",
 "diff": "Medium",
@@ -250,6 +281,7 @@
 "a": "New Kids on the Block"
 },
 {
+"p": "U Can’t Touch This",
 "t": "U Can't Touch This",
 "mode": "Solo",
 "diff": "Medium",
@@ -258,6 +290,7 @@
 "a": "MC Hammer"
 },
 {
+"p": "Warm Up",
 "t": "Warm Up",
 "mode": "Solo",
 "diff": "",
@@ -273,6 +306,7 @@
 "jd2": {
 "songs": [
 {
+"p": "It’s Raining Men",
 "t": "It's Raining Men",
 "mode": "Solo",
 "diff": "Medium",
@@ -281,6 +315,7 @@
 "a": "The Weather Girls"
 },
 {
+"p": "TiK ToK",
 "t": "TiK ToK",
 "mode": "Solo",
 "diff": "Medium",
@@ -289,6 +324,7 @@
 "a": "Kesha"
 },
 {
+"p": "A-Punk",
 "t": "A-Punk",
 "mode": "Duet",
 "diff": "Easy",
@@ -297,6 +333,7 @@
 "a": "Vampire Weekend"
 },
 {
+"p": "I Got You (I Feel Good)",
 "t": "I Got You (I Feel Good)",
 "mode": "Solo",
 "diff": "Medium",
@@ -305,6 +342,7 @@
 "a": "James Brown"
 },
 {
+"p": "When I Grow Up",
 "t": "When I Grow Up",
 "mode": "Solo",
 "diff": "Medium",
@@ -313,6 +351,7 @@
 "a": "The Pussycat Dolls"
 },
 {
+"p": "Toxic (Just Dance 2)",
 "t": "Toxic",
 "mode": "Solo",
 "diff": "Hard",
@@ -321,6 +360,7 @@
 "a": "Britney Spears"
 },
 {
+"p": "Idealistic",
 "t": "Idealistic",
 "mode": "Solo",
 "diff": "Easy",
@@ -329,6 +369,7 @@
 "a": "Digitalism"
 },
 {
+"p": "Girlfriend",
 "t": "Girlfriend",
 "mode": "Duet",
 "diff": "Medium",
@@ -337,6 +378,7 @@
 "a": "Avril Lavigne"
 },
 {
+"p": "S.O.S.",
 "t": "S.O.S.",
 "mode": "Solo",
 "diff": "Hard",
@@ -345,6 +387,7 @@
 "a": "Rihanna"
 },
 {
+"p": "Dagomba",
 "t": "Dagomba",
 "mode": "Solo",
 "diff": "Medium",
@@ -353,6 +396,7 @@
 "a": "Sorcerer"
 },
 {
+"p": "Move Your Feet",
 "t": "Move Your Feet",
 "mode": "Solo",
 "diff": "Hard",
@@ -361,6 +405,7 @@
 "a": "Junior Senior"
 },
 {
+"p": "Proud Mary",
 "t": "Proud Mary",
 "mode": "Solo",
 "diff": "Medium",
@@ -369,6 +414,7 @@
 "a": "Ike and Tina Turner"
 },
 {
+"p": "Hot Stuff",
 "t": "Hot Stuff",
 "mode": "Duet",
 "diff": "Medium",
@@ -377,6 +423,7 @@
 "a": "Donna Summer"
 },
 {
+"p": "Big Girl (You Are Beautiful)",
 "t": "Big Girl (You Are Beautiful)",
 "mode": "Solo",
 "diff": "Easy",
@@ -385,6 +432,7 @@
 "a": "MIKA"
 },
 {
+"p": "I Want You Back",
 "t": "I Want You Back",
 "mode": "Solo",
 "diff": "Medium",
@@ -393,6 +441,7 @@
 "a": "The Jackson 5"
 },
 {
+"p": "Iko Iko",
 "t": "Iko Iko",
 "mode": "Solo",
 "diff": "Easy",
@@ -401,6 +450,7 @@
 "a": "James \"Sugar Boy\" Crawford and his Cane Cutters"
 },
 {
+"p": "Katti Kalandal",
 "t": "Katti Kalandal",
 "mode": "Duet",
 "diff": "Medium",
@@ -409,6 +459,7 @@
 "a": "Tony Tape & Veilumuth Chitralekha"
 },
 {
+"p": "Holiday",
 "t": "Holiday",
 "mode": "Solo",
 "diff": "Medium",
@@ -417,6 +468,7 @@
 "a": "Madonna"
 },
 {
+"p": "Call Me",
 "t": "Call Me",
 "mode": "Solo",
 "diff": "Medium",
@@ -425,6 +477,7 @@
 "a": "Blondie"
 },
 {
+"p": "Sway (Quién Será)",
 "t": "Sway (Quién Será)",
 "mode": "Duet",
 "diff": "Medium",
@@ -433,6 +486,7 @@
 "a": "Michael Bublé"
 },
 {
+"p": "Satisfaction (Isak Original Extended)",
 "t": "Satisfaction (Isak Original Extended)",
 "mode": "Solo",
 "diff": "Easy",
@@ -441,6 +495,7 @@
 "a": "Benny Benassi presents \"The Biz\""
 },
 {
+"p": "Hey Ya!",
 "t": "Hey Ya!",
 "mode": "Solo",
 "diff": "Hard",
@@ -449,6 +504,7 @@
 "a": "Outkast"
 },
 {
+"p": "Mugsy Baloney",
 "t": "Mugsy Baloney",
 "mode": "Duet",
 "diff": "Hard",
@@ -457,6 +513,7 @@
 "a": "Gert Wilden"
 },
 {
+"p": "Baby Girl",
 "t": "Baby Girl",
 "mode": "Solo",
 "diff": "Hard",
@@ -465,6 +522,7 @@
 "a": "Reggaeton"
 },
 {
+"p": "Jungle Boogie",
 "t": "Jungle Boogie",
 "mode": "Solo",
 "diff": "Medium",
@@ -473,6 +531,7 @@
 "a": "Kool & the Gang"
 },
 {
+"p": "Crazy in Love",
 "t": "Crazy in Love",
 "mode": "Solo",
 "diff": "Hard",
@@ -481,6 +540,7 @@
 "a": "Beyoncé ft. Jay-Z"
 },
 {
+"p": "Soul Bossa Nova",
 "t": "Soul Bossa Nova",
 "mode": "Duet",
 "diff": "Easy",
@@ -489,6 +549,7 @@
 "a": "Quincy Jones and His Orchestra"
 },
 {
+"p": "D.A.N.C.E.",
 "t": "D.A.N.C.E.",
 "mode": "Solo",
 "diff": "Medium",
@@ -497,6 +558,7 @@
 "a": "Justice"
 },
 {
+"p": "Sympathy For The Devil",
 "t": "Sympathy for the Devil (Fatboy Slim Remix)",
 "mode": "Solo",
 "diff": "Easy",
@@ -505,6 +567,7 @@
 "a": "The Rolling Stones"
 },
 {
+"p": "Rasputin",
 "t": "Rasputin",
 "mode": "Solo",
 "diff": "Hard",
@@ -513,6 +576,7 @@
 "a": "Boney M."
 },
 {
+"p": "Jump in the Line",
 "t": "Jump in the Line",
 "mode": "Duet",
 "diff": "Hard",
@@ -521,6 +585,7 @@
 "a": "Harry Belafonte"
 },
 {
+"p": "Wake Me Up Before You Go-Go",
 "t": "Wake Me Up Before You Go-Go",
 "mode": "Solo",
 "diff": "Easy",
@@ -529,6 +594,7 @@
 "a": "Wham!"
 },
 {
+"p": "Walk Like an Egyptian",
 "t": "Walk Like an Egyptian",
 "mode": "Solo",
 "diff": "Medium",
@@ -537,6 +603,7 @@
 "a": "The Bangles"
 },
 {
+"p": "The Power",
 "t": "The Power",
 "mode": "Solo",
 "diff": "Medium",
@@ -545,6 +612,7 @@
 "a": "Snap!"
 },
 {
+"p": "Jump (Kris Kross song)",
 "t": "Jump",
 "mode": "Duet",
 "diff": "Hard",
@@ -553,6 +621,7 @@
 "a": "Kris Kross"
 },
 {
+"p": "Monster Mash",
 "t": "Monster Mash",
 "mode": "Solo",
 "diff": "Easy",
@@ -561,6 +630,7 @@
 "a": "Boris Pickett and The Crypt Kickers"
 },
 {
+"p": "Take Me Out",
 "t": "Take Me Out",
 "mode": "Solo",
 "diff": "Medium",
@@ -569,6 +639,7 @@
 "a": "Franz Ferdinand"
 },
 {
+"p": "That’s Not My Name",
 "t": "That's Not My Name",
 "mode": "Solo",
 "diff": "Medium",
@@ -577,6 +648,7 @@
 "a": "The Ting Tings"
 },
 {
+"p": "The Shoop Shoop Song (It’s in His Kiss)",
 "t": "The Shoop Shoop Song (It's in His Kiss)",
 "mode": "Duet",
 "diff": "Medium",
@@ -585,6 +657,7 @@
 "a": "Cher"
 },
 {
+"p": "Cosmic Girl",
 "t": "Cosmic Girl",
 "mode": "Solo",
 "diff": "Easy",
@@ -593,6 +666,7 @@
 "a": "Jamiroquai"
 },
 {
+"p": "Body Movin’ (Fatboy Slim Remix)",
 "t": "Body Movin' (Fatboy Slim Remix)",
 "mode": "Solo",
 "diff": "Easy",
@@ -601,6 +675,7 @@
 "a": "Beastie Boys"
 },
 {
+"p": "Viva Las Vegas",
 "t": "Viva Las Vegas",
 "mode": "Solo",
 "diff": "Medium",
@@ -609,6 +684,7 @@
 "a": "Elvis Presley"
 },
 {
+"p": "Alright",
 "t": "Alright",
 "mode": "Duet",
 "diff": "Medium",
@@ -617,6 +693,7 @@
 "a": "Supergrass"
 },
 {
+"p": "Rockafeller Skank",
 "t": "Rockafeller Skank",
 "mode": "Solo",
 "diff": "Hard",
@@ -625,6 +702,7 @@
 "a": "Fatboy Slim"
 },
 {
+"p": "Should I Stay or Should I Go",
 "t": "Should I Stay or Should I Go",
 "mode": "Solo",
 "diff": "Easy",
@@ -636,6 +714,7 @@
 "a": "The Clash"
 },
 {
+"p": "Funkytown",
 "t": "Funkytown",
 "mode": "Solo",
 "diff": "Easy",
@@ -646,6 +725,7 @@
 "a": "Lipps Inc."
 },
 {
+"p": "Jai Ho (You Are My Destiny)",
 "t": "Jai Ho (You Are My Destiny)",
 "mode": "Solo",
 "diff": "Medium",
@@ -656,6 +736,7 @@
 "a": "A. R. Rahman and The Pussycat Dolls ft. Nicole Scherzinger"
 },
 {
+"p": "Cheesy Cha Cha",
 "t": "Cheesy Cha Cha",
 "mode": "Solo",
 "diff": "",
@@ -671,6 +752,7 @@
 "jd3": {
 "songs": [
 {
+"p": "California Gurls",
 "t": "California Gurls",
 "mode": "Solo",
 "diff": "Medium",
@@ -679,6 +761,7 @@
 "a": "Katy Perry featuring Snoop Dogg"
 },
 {
+"p": "Take On Me",
 "t": "Take On Me",
 "mode": "Solo",
 "diff": "Easy",
@@ -687,6 +770,7 @@
 "a": "a-ha"
 },
 {
+"p": "Pump It",
 "t": "Pump It",
 "mode": "Solo",
 "diff": "Hard",
@@ -695,6 +779,7 @@
 "a": "The Black Eyed Peas"
 },
 {
+"p": "Lollipop",
 "t": "Lollipop",
 "mode": "Solo",
 "diff": "Medium",
@@ -703,6 +788,7 @@
 "a": "MIKA"
 },
 {
+"p": "Promiscuous",
 "t": "Promiscuous",
 "mode": "Duet",
 "diff": "Medium",
@@ -711,6 +797,7 @@
 "a": "Nelly Furtado featuring Timbaland"
 },
 {
+"p": "Baby One More Time",
 "t": "Baby One More Time",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -719,6 +806,7 @@
 "a": "Britney Spears"
 },
 {
+"p": "Price Tag",
 "t": "Price Tag",
 "mode": "Solo",
 "diff": "Medium",
@@ -727,6 +815,7 @@
 "a": "Jessie J featuring B.o.B."
 },
 {
+"p": "I Don’t Feel Like Dancin’",
 "t": "I Don't Feel Like Dancin'",
 "mode": "Solo",
 "diff": "Hard",
@@ -735,6 +824,7 @@
 "a": "Scissor Sisters"
 },
 {
+"p": "Marcia Baila",
 "t": "Marcia Baila",
 "mode": "Solo",
 "diff": "Medium",
@@ -745,6 +835,7 @@
 "a": "Les Rita Mitsouko"
 },
 {
+"p": "Barbra Streisand",
 "t": "Barbra Streisand",
 "mode": "Solo",
 "diff": "Medium",
@@ -753,6 +844,7 @@
 "a": "Duck Sauce"
 },
 {
+"p": "Venus",
 "t": "Venus",
 "mode": "Solo",
 "diff": "Easy",
@@ -761,6 +853,7 @@
 "a": "Bananarama"
 },
 {
+"p": "No Limit",
 "t": "No Limit",
 "mode": "Duet",
 "diff": "Medium",
@@ -769,6 +862,7 @@
 "a": "2 Unlimited"
 },
 {
+"p": "Dynamite (Taio Cruz song)",
 "t": "Dynamite",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -777,6 +871,7 @@
 "a": "Taio Cruz"
 },
 {
+"p": "Dynamite (Taio Cruz song)",
 "t": "Dynamite",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -785,6 +880,7 @@
 "a": "Taio Cruz"
 },
 {
+"p": "Teenage Dream",
 "t": "Teenage Dream",
 "mode": "Solo",
 "diff": "Medium",
@@ -795,6 +891,7 @@
 "a": "Katy Perry"
 },
 {
+"p": "Only Girl (In The World)",
 "t": "Only Girl (In The World)",
 "mode": "Solo",
 "diff": "Medium",
@@ -805,6 +902,7 @@
 "a": "Rihanna"
 },
 {
+"p": "Forget You",
 "t": "Forget You",
 "mode": "Solo",
 "diff": "Medium",
@@ -813,6 +911,7 @@
 "a": "CeeLo Green"
 },
 {
+"p": "Jump (For My Love)",
 "t": "Jump (For My Love)",
 "mode": "Duet",
 "diff": "Hard",
@@ -821,6 +920,7 @@
 "a": "Girls Aloud"
 },
 {
+"p": "Gonna Make You Sweat (Everybody Dance Now)",
 "t": "Gonna Make You Sweat (Everybody Dance Now)",
 "mode": "Solo",
 "diff": "Medium",
@@ -829,6 +929,7 @@
 "a": "C+C Music Factory feat. Freedom Williams"
 },
 {
+"p": "What You Waiting For?",
 "t": "What You Waiting For?",
 "mode": "Solo",
 "diff": "Medium",
@@ -837,6 +938,7 @@
 "a": "Gwen Stefani"
 },
 {
+"p": "Crazy Little Thing Called Love",
 "t": "Crazy Little Thing Called Love",
 "mode": "Duet",
 "diff": "Hard",
@@ -845,6 +947,7 @@
 "a": "Queen"
 },
 {
+"p": "Think",
 "t": "Think",
 "mode": "Solo",
 "diff": "Medium",
@@ -853,6 +956,7 @@
 "a": "Aretha Franklin"
 },
 {
+"p": "Boogie Wonderland",
 "t": "Boogie Wonderland",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -861,6 +965,7 @@
 "a": "Earth, Wind & Fire feat. The Emotions"
 },
 {
+"p": "Hey Boy Hey Girl",
 "t": "Hey Boy Hey Girl",
 "mode": "Solo",
 "diff": "Hard",
@@ -869,6 +974,7 @@
 "a": "The Chemical Brothers"
 },
 {
+"p": "E.T.",
 "t": "E.T.",
 "mode": "Solo",
 "diff": "Easy",
@@ -879,6 +985,7 @@
 "a": "Katy Perry"
 },
 {
+"p": "Boom",
 "t": "Boom",
 "mode": "Solo",
 "diff": "Medium",
@@ -887,6 +994,7 @@
 "a": "MC Magico and Alex Wilson"
 },
 {
+"p": "Da Funk",
 "t": "Da Funk",
 "mode": "Duet",
 "diff": "Medium",
@@ -895,6 +1003,7 @@
 "a": "Daft Punk"
 },
 {
+"p": "I Feel Love",
 "t": "I Feel Love",
 "mode": "Solo",
 "diff": "Medium",
@@ -903,6 +1012,7 @@
 "a": "Donna Summer"
 },
 {
+"p": "Dance All Nite",
 "t": "Dance All Nite",
 "mode": "Solo",
 "diff": "Hard",
@@ -911,6 +1021,7 @@
 "a": "Anja"
 },
 {
+"p": "Spectronizer",
 "t": "Spectronizer",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -919,6 +1030,7 @@
 "a": "Sentai Express"
 },
 {
+"p": "Party Rock Anthem",
 "t": "Party Rock Anthem",
 "mode": "Solo",
 "diff": "Hard",
@@ -927,6 +1039,7 @@
 "a": "LMFAO featuring Lauren Bennett and GoonRock"
 },
 {
+"p": "Are You Gonna Go My Way",
 "t": "Are You Gonna Go My Way",
 "mode": "Solo",
 "diff": "Easy",
@@ -935,6 +1048,7 @@
 "a": "Lenny Kravitz"
 },
 {
+"p": "Land Of 1000 Dances",
 "t": "Land Of 1000 Dances",
 "mode": "Solo",
 "diff": "Easy",
@@ -943,6 +1057,7 @@
 "a": "Wilson Pickett"
 },
 {
+"p": "She’s Got Me Dancing",
 "t": "She's Got Me Dancing",
 "mode": "Solo",
 "diff": "Hard",
@@ -951,6 +1066,7 @@
 "a": "Tommy Sparks"
 },
 {
+"p": "Jamaican Dance",
 "t": "Jamaican Dance",
 "mode": "",
 "diff": "Easy",
@@ -961,6 +1077,7 @@
 "a": "Konshens"
 },
 {
+"p": "Let's Go To The Mall",
 "t": "Let's Go To The Mall",
 "mode": "Solo",
 "diff": "Hard",
@@ -969,6 +1086,7 @@
 "a": "Cobie Smulders"
 },
 {
+"p": "Night Boat To Cairo",
 "t": "Night Boat To Cairo",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -977,6 +1095,7 @@
 "a": "Madness"
 },
 {
+"p": "I'm So Excited",
 "t": "I'm So Excited",
 "mode": "Solo",
 "diff": "Easy",
@@ -985,6 +1104,7 @@
 "a": "The Pointer Sisters"
 },
 {
+"p": "Video Killed the Radio Star",
 "t": "Video Killed the Radio Star",
 "mode": "Solo",
 "diff": "Medium",
@@ -993,6 +1113,7 @@
 "a": "The Buggles"
 },
 {
+"p": "Kurio ko uddah le jana",
 "t": "Kurio ko uddah le jana",
 "mode": "Duet",
 "diff": "Hard",
@@ -1001,6 +1122,7 @@
 "a": "Lata Mangeshkar and S. P. Balasubrahmanyam"
 },
 {
+"p": "Giddy on Up (Giddy on Out)",
 "t": "Giddy on Up (Giddy on Out)",
 "mode": "Solo",
 "diff": "Medium",
@@ -1009,6 +1131,7 @@
 "a": "Laura Bell Bundy"
 },
 {
+"p": "I Was Made For Lovin' You",
 "t": "I Was Made For Lovin' You",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -1017,6 +1140,7 @@
 "a": "Kiss"
 },
 {
+"p": "Tightrope",
 "t": "Tightrope (Solo Version)",
 "mode": "Solo",
 "diff": "Hard",
@@ -1025,6 +1149,7 @@
 "a": "Janelle Monae"
 },
 {
+"p": "Airplanes",
 "t": "Airplanes",
 "mode": "Solo",
 "diff": "Easy",
@@ -1035,6 +1160,7 @@
 "a": "B.o.B. ft. Hayley Williams of Paramore"
 },
 {
+"p": "Beautiful Liar",
 "t": "Beautiful Liar",
 "mode": "Duet",
 "diff": "Hard",
@@ -1043,6 +1169,7 @@
 "a": "Beyoncé and Shakira"
 },
 {
+"p": "Apache (Jump On It)",
 "t": "Apache (Jump On It)",
 "mode": "Solo",
 "diff": "Hard",
@@ -1051,6 +1178,7 @@
 "a": "The Sugarhill Gang"
 },
 {
+"p": "Pata Pata",
 "t": "Pata Pata",
 "mode": "Duet",
 "diff": "Easy",
@@ -1059,6 +1187,7 @@
 "a": "Miriam Makeba"
 },
 {
+"p": "Satellite",
 "t": "Satellite",
 "mode": "Solo",
 "diff": "Easy",
@@ -1069,6 +1198,7 @@
 "a": "Lena Meyer-Landrut"
 },
 {
+"p": "Somethin’ Stupid",
 "t": "Somethin' Stupid",
 "mode": "Duet",
 "diff": "Easy",
@@ -1077,6 +1207,7 @@
 "a": "Robbie Williams and Nicole Kidman"
 },
 {
+"p": "This is Halloween",
 "t": "This is Halloween",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -1085,6 +1216,7 @@
 "a": "Danny Elfman"
 },
 {
+"p": "Jambo Mambo",
 "t": "Jambo Mambo",
 "mode": "Duet",
 "diff": "Medium",
@@ -1095,6 +1227,7 @@
 "a": "Ole Orquesta"
 },
 {
+"p": "Baby Don’t Stop Now",
 "t": "Baby Don't Stop Now",
 "mode": "Solo",
 "diff": "Medium",
@@ -1105,6 +1238,7 @@
 "a": "Anja"
 },
 {
+"p": "Twist and Shake It",
 "t": "Twist and Shake It",
 "mode": "Duet",
 "diff": "Easy",
@@ -1115,6 +1249,7 @@
 "a": "Ben Wheeler and Tara Chinn"
 },
 {
+"p": "Soul Searchin’",
 "t": "Soul Searchin'",
 "mode": "Solo",
 "diff": "Easy",
@@ -1125,6 +1260,7 @@
 "a": "Groove Century"
 },
 {
+"p": "Baby Zouk",
 "t": "Baby Zouk",
 "mode": "Duet",
 "diff": "Medium",
@@ -1133,6 +1269,7 @@
 "a": "Dr. Creole"
 },
 {
+"p": "Barbra Streisand/Extreme Version",
 "t": "Barbra Streisand (Extreme Version)",
 "mode": "Solo",
 "diff": "Hard",
@@ -1143,6 +1280,7 @@
 "a": "Duck Sauce"
 },
 {
+"p": "Giddy on Up (Giddy on Out)/Hold My Hand",
 "t": "Giddy on Up (Giddy on Out) (Hold My Hand)",
 "mode": "",
 "diff": "Easy",
@@ -1153,6 +1291,7 @@
 "a": "Laura Bell Bundy"
 },
 {
+"p": "Hungarian Dance No. 5",
 "t": "Hungarian Dance No. 5",
 "mode": "Duet",
 "diff": "Medium",
@@ -1161,6 +1300,7 @@
 "a": "Johannes Brahms"
 },
 {
+"p": "I Was Made For Lovin’ You/Sweat Version",
 "t": "I Was Made For Lovin' You (Sweat Version)",
 "mode": "Solo",
 "diff": "Medium",
@@ -1171,6 +1311,7 @@
 "a": "Kiss"
 },
 {
+"p": "Mamasita",
 "t": "Mamasita",
 "mode": "Duet",
 "diff": "Hard",
@@ -1179,6 +1320,7 @@
 "a": "Latino Sunset"
 },
 {
+"p": "The Master Blaster",
 "t": "The Master Blaster",
 "mode": "Duet",
 "diff": "Hard",
@@ -1194,6 +1336,7 @@
 "jdgh": {
 "songs": [
 {
+"p": "Firework",
 "t": "Firework",
 "mode": "Solo",
 "diff": "Easy",
@@ -1202,6 +1345,7 @@
 "a": "Katy Perry"
 },
 {
+"p": "Hot N Cold",
 "t": "Hot N Cold",
 "mode": "Solo",
 "diff": "Easy",
@@ -1210,6 +1354,7 @@
 "a": "Katy Perry"
 },
 {
+"p": "Girlfriend",
 "t": "Girlfriend",
 "mode": "Duet",
 "diff": "Medium",
@@ -1218,6 +1363,7 @@
 "a": "Avril Lavigne"
 },
 {
+"p": "TiK ToK",
 "t": "TiK ToK",
 "mode": "Solo",
 "diff": "Medium",
@@ -1226,6 +1372,7 @@
 "a": "Kesha"
 },
 {
+"p": "Only Girl (In The World)",
 "t": "Only Girl (In The World)",
 "mode": "Solo",
 "diff": "Medium",
@@ -1234,6 +1381,7 @@
 "a": "Rihanna"
 },
 {
+"p": "Pon de Replay",
 "t": "Pon de Replay",
 "mode": "Solo",
 "diff": "Medium",
@@ -1242,6 +1390,7 @@
 "a": "Rihanna"
 },
 {
+"p": "Baby Don’t Stop Now",
 "t": "Baby Don't Stop Now",
 "mode": "Solo",
 "diff": "Medium",
@@ -1250,6 +1399,7 @@
 "a": "Anja"
 },
 {
+"p": "Toxic (Just Dance 2)",
 "t": "Toxic",
 "mode": "Solo",
 "diff": "Hard",
@@ -1258,6 +1408,7 @@
 "a": "Britney Spears"
 },
 {
+"p": "Jai Ho! (You Are My Destiny)",
 "t": "Jai Ho! (You Are My Destiny)",
 "mode": "Solo",
 "diff": "Medium",
@@ -1266,6 +1417,7 @@
 "a": "A. R. Rahman and The Pussycat Dolls feat. Nicole Scherzinger"
 },
 {
+"p": "Katti Kalandal",
 "t": "Katti Kalandal",
 "mode": "Duet",
 "diff": "Medium",
@@ -1276,6 +1428,7 @@
 "a": "Bollywood"
 },
 {
+"p": "Jin Go Lo Ba",
 "t": "Jin Go Lo Ba",
 "mode": "Solo",
 "diff": "Medium",
@@ -1284,6 +1437,7 @@
 "a": "Fatboy Slim"
 },
 {
+"p": "Satisfaction (Isak Original Extended)",
 "t": "Satisfaction (Isak Original Extended)",
 "mode": "Solo",
 "diff": "Easy",
@@ -1292,6 +1446,7 @@
 "a": "Benny Benassi presents \"The Biz\""
 },
 {
+"p": "Acceptable in the 80s",
 "t": "Acceptable in the 80s",
 "mode": "Solo",
 "diff": "Medium",
@@ -1300,6 +1455,7 @@
 "a": "Calvin Harris"
 },
 {
+"p": "Ring My Bell",
 "t": "Ring My Bell",
 "mode": "Solo",
 "diff": "Medium",
@@ -1308,6 +1464,7 @@
 "a": "Anita Ward"
 },
 {
+"p": "It’s Raining Men",
 "t": "It's Raining Men",
 "mode": "Solo",
 "diff": "Medium",
@@ -1316,6 +1473,7 @@
 "a": "The Weather Girls"
 },
 {
+"p": "Proud Mary",
 "t": "Proud Mary",
 "mode": "Solo",
 "diff": "Medium",
@@ -1324,6 +1482,7 @@
 "a": "Ike & Tina Turner"
 },
 {
+"p": "Crazy in Love",
 "t": "Crazy in Love",
 "mode": "Solo",
 "diff": "Hard",
@@ -1332,6 +1491,7 @@
 "a": "Beyoncé feat. Jay-Z"
 },
 {
+"p": "Airplanes",
 "t": "Airplanes",
 "mode": "Solo",
 "diff": "Easy",
@@ -1340,6 +1500,7 @@
 "a": "B.o.B feat. Hayley Williams"
 },
 {
+"p": "Hey Ya",
 "t": "Hey Ya!",
 "mode": "Solo",
 "diff": "Hard",
@@ -1348,6 +1509,7 @@
 "a": "Outkast"
 },
 {
+"p": "Baby Girl",
 "t": "Baby Girl",
 "mode": "Solo",
 "diff": "Hard",
@@ -1358,6 +1520,7 @@
 "a": "Reggaeton"
 },
 {
+"p": "U Can’t Touch This",
 "t": "U Can't Touch This",
 "mode": "Solo",
 "diff": "Medium",
@@ -1366,6 +1529,7 @@
 "a": "MC Hammer"
 },
 {
+"p": "Jump (Kris Kross song)",
 "t": "Jump",
 "mode": "Duet",
 "diff": "Hard",
@@ -1374,6 +1538,7 @@
 "a": "Kris Kross"
 },
 {
+"p": "The Power",
 "t": "The Power",
 "mode": "Solo",
 "diff": "Medium",
@@ -1382,6 +1547,7 @@
 "a": "Snap!"
 },
 {
+"p": "Body Movin’ (Fatboy Slim Remix)",
 "t": "Body Movin' (Fatboy Slim Remix)",
 "mode": "Solo",
 "diff": "Easy",
@@ -1390,6 +1556,7 @@
 "a": "Beastie Boys"
 },
 {
+"p": "I Like to Move It",
 "t": "I Like to Move It (Radio Mix)",
 "mode": "Solo",
 "diff": "Medium",
@@ -1398,6 +1565,7 @@
 "a": "Reel 2 Real feat. The Mad Stuntman"
 },
 {
+"p": "Dagomba",
 "t": "Dagomba",
 "mode": "Solo",
 "diff": "Medium",
@@ -1406,6 +1574,7 @@
 "a": "Sorcerer"
 },
 {
+"p": "Jump in the Line",
 "t": "Jump in the Line",
 "mode": "Duet",
 "diff": "Hard",
@@ -1414,6 +1583,7 @@
 "a": "Harry Belafonte"
 },
 {
+"p": "Dare",
 "t": "DARE",
 "mode": "Solo",
 "diff": "Medium",
@@ -1422,6 +1592,7 @@
 "a": "Gorillaz"
 },
 {
+"p": "Step by Step",
 "t": "Step by Step",
 "mode": "Solo",
 "diff": "Medium",
@@ -1430,6 +1601,7 @@
 "a": "New Kids on the Block"
 },
 {
+"p": "Alright",
 "t": "Alright",
 "mode": "Duet",
 "diff": "Medium",
@@ -1438,6 +1610,7 @@
 "a": "Supergrass"
 },
 {
+"p": "Fame",
 "t": "Fame",
 "mode": "Solo",
 "diff": "Easy",
@@ -1446,6 +1619,7 @@
 "a": "Irene Cara"
 },
 {
+"p": "Who Let the Dogs Out?",
 "t": "Who Let the Dogs Out?",
 "mode": "Solo",
 "diff": "Medium",
@@ -1454,6 +1628,7 @@
 "a": "Baha Men"
 },
 {
+"p": "Kung Fu Fighting (Dave Ruffy/Mark Wallis Remix)",
 "t": "Kung Fu Fighting (Dave Ruffy / Mark Wallis Remix)",
 "mode": "Duet",
 "diff": "Medium",
@@ -1462,6 +1637,7 @@
 "a": "Carl Douglas"
 },
 {
+"p": "Viva Las Vegas",
 "t": "Viva Las Vegas",
 "mode": "Solo",
 "diff": "Medium",
@@ -1470,6 +1646,7 @@
 "a": "Elvis Presley"
 },
 {
+"p": "Eye of the Tiger",
 "t": "Eye of the Tiger",
 "mode": "Solo",
 "diff": "Easy",
@@ -1478,6 +1655,7 @@
 "a": "Survivor"
 },
 {
+"p": "Barbie Girl",
 "t": "Barbie Girl",
 "mode": "Duet",
 "diff": "Easy",
@@ -1486,6 +1664,7 @@
 "a": "Aqua"
 },
 {
+"p": "Rasputin",
 "t": "Rasputin",
 "mode": "Solo",
 "diff": "Hard",
@@ -1501,6 +1680,7 @@
 "jd4": {
 "songs": [
 {
+"p": "Call Me Maybe",
 "t": "Call Me Maybe",
 "mode": "Solo",
 "diff": "Easy",
@@ -1509,6 +1689,7 @@
 "a": "Carly Rae Jepsen"
 },
 {
+"p": "Good Feeling",
 "t": "Good Feeling",
 "mode": "Solo",
 "diff": "Medium",
@@ -1517,6 +1698,7 @@
 "a": "Flo Rida"
 },
 {
+"p": "Rock Lobster",
 "t": "Rock Lobster",
 "mode": "Duet",
 "diff": "Medium",
@@ -1525,6 +1707,7 @@
 "a": "The B-52's"
 },
 {
+"p": "Disturbia",
 "t": "Disturbia",
 "mode": "Solo",
 "diff": "Hard",
@@ -1533,6 +1716,7 @@
 "a": "Rihanna"
 },
 {
+"p": "What Makes You Beautiful",
 "t": "What Makes You Beautiful",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -1541,6 +1725,7 @@
 "a": "One Direction"
 },
 {
+"p": "Hot For Me",
 "t": "Hot For Me",
 "mode": "Solo",
 "diff": "Medium",
@@ -1549,6 +1734,7 @@
 "a": "A.K.A"
 },
 {
+"p": "Aserejé (The Ketchup Song)",
 "t": "Aserejé (The Ketchup Song)",
 "mode": "Duet",
 "diff": "Easy",
@@ -1557,6 +1743,7 @@
 "a": "Las Ketchup"
 },
 {
+"p": "Hit ’Em Up Style (Oops!)",
 "t": "Hit 'Em Up Style (Oops!)",
 "mode": "Solo",
 "diff": "Easy",
@@ -1565,6 +1752,7 @@
 "a": "Blu Cantrell"
 },
 {
+"p": "We No Speak Americano",
 "t": "We No Speak Americano",
 "mode": "Solo",
 "diff": "Medium",
@@ -1573,6 +1761,7 @@
 "a": "Yolanda Be Cool and DCUP"
 },
 {
+"p": "Oops!... I Did It Again",
 "t": "Oops!... I Did It Again",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -1581,6 +1770,7 @@
 "a": "Britney Spears"
 },
 {
+"p": "Beauty And A Beat",
 "t": "Beauty And A Beat",
 "mode": "Solo",
 "diff": "Hard",
@@ -1589,6 +1779,7 @@
 "a": "Justin Bieber ft. Nicki Minaj"
 },
 {
+"p": "Everybody Needs Somebody To Love",
 "t": "Everybody Needs Somebody To Love",
 "mode": "Duet",
 "diff": "Medium",
@@ -1597,6 +1788,7 @@
 "a": "The Blues Brothers"
 },
 {
+"p": "Crazy Little Thing",
 "t": "Crazy Little Thing",
 "mode": "Solo",
 "diff": "Hard",
@@ -1605,6 +1797,7 @@
 "a": "Anja"
 },
 {
+"p": "Super Bass",
 "t": "Super Bass",
 "mode": "Solo",
 "diff": "Hard",
@@ -1613,6 +1806,7 @@
 "a": "Nicki Minaj"
 },
 {
+"p": "Tribal Dance",
 "t": "Tribal Dance",
 "mode": "Duet",
 "diff": "Hard",
@@ -1621,6 +1815,7 @@
 "a": "2 Unlimited"
 },
 {
+"p": "On the Floor",
 "t": "On the Floor",
 "mode": "Solo",
 "diff": "Easy",
@@ -1629,6 +1824,7 @@
 "a": "Jennifer Lopez ft. Pitbull"
 },
 {
+"p": "Beware of the Boys (Mundian To Bach Ke)",
 "t": "Beware of the Boys (Mundian To Bach Ke)",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -1637,6 +1833,7 @@
 "a": "Panjabi MC"
 },
 {
+"p": "Never Gonna Give You Up",
 "t": "Never Gonna Give You Up",
 "mode": "Solo",
 "diff": "Easy",
@@ -1645,6 +1842,7 @@
 "a": "Rick Astley"
 },
 {
+"p": "Maneater",
 "t": "Maneater",
 "mode": "Solo",
 "diff": "Medium",
@@ -1653,6 +1851,7 @@
 "a": "Nelly Furtado"
 },
 {
+"p": "Run The Show",
 "t": "Run The Show",
 "mode": "Duet",
 "diff": "Hard",
@@ -1661,6 +1860,7 @@
 "a": "Kat DeLuna ft. Busta Rhymes"
 },
 {
+"p": "Livin’ la Vida Loca",
 "t": "Livin' La Vida Loca",
 "mode": "Solo",
 "diff": "Hard",
@@ -1669,6 +1869,7 @@
 "a": "Ricky Martin"
 },
 {
+"p": "You’re the First, the Last, My Everything",
 "t": "You're the First, the Last, My Everything",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -1677,6 +1878,7 @@
 "a": "Barry White"
 },
 {
+"p": "Oh No!",
 "t": "Oh No!",
 "mode": "Solo",
 "diff": "Hard",
@@ -1685,6 +1887,7 @@
 "a": "Marina and the Diamonds"
 },
 {
+"p": "I Like It (The Blackout Allstars song)",
 "t": "I Like It",
 "mode": "Duet",
 "diff": "Hard",
@@ -1693,6 +1896,7 @@
 "a": "The Blackout Allstars"
 },
 {
+"p": "Love You Like A Love Song",
 "t": "Love You Like A Love Song",
 "mode": "Solo",
 "diff": "Easy",
@@ -1701,6 +1905,7 @@
 "a": "Selena Gomez and the Scene"
 },
 {
+"p": "Crucified",
 "t": "Crucified",
 "mode": "Dance Crew",
 "diff": "Hard",
@@ -1709,6 +1914,7 @@
 "a": "Army of Lovers"
 },
 {
+"p": "Mas Que Nada",
 "t": "Mas Que Nada",
 "mode": "Solo",
 "diff": "Easy",
@@ -1717,6 +1923,7 @@
 "a": "Sergio Mendes ft. The Black Eyed Peas"
 },
 {
+"p": "Some Catchin’ Up To Do",
 "t": "Some Catchin' Up To Do",
 "mode": "Solo",
 "diff": "Easy",
@@ -1725,6 +1932,7 @@
 "a": "Sammy"
 },
 {
+"p": "The Final Countdown",
 "t": "The Final Countdown",
 "mode": "Duet",
 "diff": "Hard",
@@ -1733,6 +1941,7 @@
 "a": "Europe"
 },
 {
+"p": "Mr. Saxobeat",
 "t": "Mr. Saxobeat",
 "mode": "Solo",
 "diff": "Easy",
@@ -1741,6 +1950,7 @@
 "a": "Alexandra Stan"
 },
 {
+"p": "Jailhouse Rock",
 "t": "Jailhouse Rock",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -1749,6 +1959,7 @@
 "a": "Elvis Presley"
 },
 {
+"p": "Moves Like Jagger",
 "t": "Moves Like Jagger",
 "mode": "Solo",
 "diff": "Medium",
@@ -1757,6 +1968,7 @@
 "a": "Maroon 5 ft. Christina Aguilera"
 },
 {
+"p": "Can’t Take My Eyes Off You",
 "t": "Can't Take My Eyes Off You",
 "mode": "Duet",
 "diff": "Easy",
@@ -1765,6 +1977,7 @@
 "a": "Frankie Valli"
 },
 {
+"p": "Make The Party (Don’t Stop)",
 "t": "Make The Party (Don't Stop)",
 "mode": "Solo",
 "diff": "Medium",
@@ -1775,6 +1988,7 @@
 "a": "Bunny Beatz ft. Liquid"
 },
 {
+"p": "Wild Wild West",
 "t": "Wild Wild West",
 "mode": "Dance Crew",
 "diff": "Hard",
@@ -1783,6 +1997,7 @@
 "a": "Will Smith"
 },
 {
+"p": "So What",
 "t": "So What",
 "mode": "Solo",
 "diff": "Easy",
@@ -1791,6 +2006,7 @@
 "a": "P!nk"
 },
 {
+"p": "Istanbul (Not Constantinople)",
 "t": "Istanbul (Not Constantinople)",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -1799,6 +2015,7 @@
 "a": "They Might Be Giants"
 },
 {
+"p": "Superstition",
 "t": "Superstition",
 "mode": "Solo",
 "diff": "Easy",
@@ -1807,6 +2024,7 @@
 "a": "Stevie Wonder"
 },
 {
+"p": "(I’ve Had) The Time Of My Life",
 "t": "(I've Had) The Time Of My Life",
 "mode": "Duet",
 "diff": "Hard",
@@ -1815,6 +2033,7 @@
 "a": "Bill Medley and Jennifer Warnes"
 },
 {
+"p": "Rock n’ Roll (Will Take You to the Mountain)",
 "t": "Rock n' Roll (Will Take You to the Mountain)",
 "mode": "Solo",
 "diff": "Medium",
@@ -1823,6 +2042,7 @@
 "a": "Skrillex"
 },
 {
+"p": "Time Warp",
 "t": "Time Warp",
 "mode": "Dance Crew",
 "diff": "Hard",
@@ -1831,6 +2051,7 @@
 "a": "The Rocky Horror Picture Show Cast"
 },
 {
+"p": "You Make Me Feel...",
 "t": "You Make Me Feel...",
 "mode": "Solo",
 "diff": "Medium",
@@ -1841,6 +2062,7 @@
 "a": "Cobra Starship ft. Sabi"
 },
 {
+"p": "Brand New Start",
 "t": "Brand New Start",
 "mode": "Solo",
 "diff": "Medium",
@@ -1851,6 +2073,7 @@
 "a": "Anja"
 },
 {
+"p": "Good Girl",
 "t": "Good Girl",
 "mode": "Solo",
 "diff": "Easy",
@@ -1861,6 +2084,7 @@
 "a": "Carrie Underwood"
 },
 {
+"p": "Umbrella",
 "t": "Umbrella",
 "mode": "Solo",
 "diff": "Easy",
@@ -1871,6 +2095,7 @@
 "a": "Rihanna ft. Jay-Z"
 },
 {
+"p": "Cercavo Amore",
 "t": "Cercavo Amore",
 "mode": "Solo",
 "diff": "Hard",
@@ -1881,6 +2106,7 @@
 "a": "Emma"
 },
 {
+"p": "Diggin’ in the Dirt",
 "t": "Diggin' in the Dirt",
 "mode": "Solo",
 "diff": "Medium",
@@ -1891,6 +2117,7 @@
 "a": "Stefanie Heinzmann"
 },
 {
+"p": "Ain’t No Other Man",
 "t": "Ain't No Other Man",
 "mode": "Solo",
 "diff": "Medium",
@@ -1901,6 +2128,7 @@
 "a": "Christina Aguilera"
 },
 {
+"p": "Domino",
 "t": "Domino",
 "mode": "Solo",
 "diff": "Easy",
@@ -1911,6 +2139,7 @@
 "a": "Jessie J"
 },
 {
+"p": "Want U Back",
 "t": "Want U Back",
 "mode": "Solo",
 "diff": "Easy",
@@ -1923,6 +2152,7 @@
 ],
 "alts": [
 {
+"p": "Call Me Maybe/Alternate Version",
 "t": "Call Me Maybe",
 "mode": "Solo",
 "diff": "Hard",
@@ -1933,6 +2163,7 @@
 "routine": "Alternate"
 },
 {
+"p": "Can’t Take My Eyes Off You/Wrestler Version",
 "t": "Can't Take My Eyes Off You",
 "mode": "Solo",
 "diff": "Hard",
@@ -1941,6 +2172,7 @@
 "routine": "Alternate"
 },
 {
+"p": "Good Feeling/Extreme Version",
 "t": "Good Feeling",
 "mode": "Solo",
 "diff": "Extreme",
@@ -1949,6 +2181,7 @@
 "routine": "Extreme"
 },
 {
+"p": "Jailhouse Rock/Line Dance Version",
 "t": "Jailhouse Rock",
 "mode": "Solo",
 "diff": "Hard",
@@ -1959,6 +2192,7 @@
 "routine": "Line Dance"
 },
 {
+"p": "Run The Show/Extreme Version",
 "t": "Run The Show",
 "mode": "Solo",
 "diff": "Extreme",
@@ -1967,6 +2201,7 @@
 "routine": "Extreme"
 },
 {
+"p": "Tribal Dance/Katana Version",
 "t": "Tribal Dance",
 "mode": "Solo",
 "diff": "Easy",
@@ -1975,6 +2210,7 @@
 "routine": "With a Katana"
 },
 {
+"p": "Umbrella/With an Umbrella",
 "t": "Umbrella",
 "mode": "Solo",
 "diff": "Medium",
@@ -1985,6 +2221,7 @@
 "routine": "With an Umbrella"
 },
 {
+"p": "What Makes You Beautiful/Extreme Version",
 "t": "What Makes You Beautiful",
 "mode": "Solo",
 "diff": "Extreme",
@@ -1993,6 +2230,7 @@
 "routine": "Extreme"
 },
 {
+"p": "Wild Wild West/Extreme Version",
 "t": "Wild Wild West",
 "mode": "Solo",
 "diff": "Extreme",
@@ -2007,6 +2245,7 @@
 "jd14": {
 "songs": [
 {
+"p": "Kiss You",
 "t": "Kiss You",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -2015,6 +2254,7 @@
 "a": "One Direction"
 },
 {
+"p": "Just Dance (song)",
 "t": "Just Dance",
 "mode": "Solo",
 "diff": "Hard",
@@ -2023,6 +2263,7 @@
 "a": "Lady Gaga Ft. Colby O' Donis"
 },
 {
+"p": "Careless Whisper",
 "t": "Careless Whisper",
 "mode": "Duet",
 "diff": "Hard",
@@ -2031,6 +2272,7 @@
 "a": "George Michael"
 },
 {
+"p": "C’mon",
 "t": "C'mon",
 "mode": "Duet",
 "diff": "Medium",
@@ -2039,6 +2281,7 @@
 "a": "Ke$ha"
 },
 {
+"p": "She Wolf (Falling to Pieces)",
 "t": "She Wolf (Falling to Pieces)",
 "mode": "Solo",
 "diff": "Medium",
@@ -2047,6 +2290,7 @@
 "a": "David Guetta Ft. Sia"
 },
 {
+"p": "Flashdance... What A Feeling",
 "t": "Flashdance... What A Feeling",
 "mode": "Solo",
 "diff": "Hard",
@@ -2055,6 +2299,7 @@
 "a": "Irene Cara"
 },
 {
+"p": "Prince Ali",
 "t": "Prince Ali",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -2063,6 +2308,7 @@
 "a": "Robin Williams"
 },
 {
+"p": "Get Lucky",
 "t": "Get Lucky",
 "mode": "Duet",
 "diff": "Medium",
@@ -2071,6 +2317,7 @@
 "a": "Daft Punk Ft. Pharrell Williams"
 },
 {
+"p": "Wild",
 "t": "Wild",
 "mode": "Solo",
 "diff": "Hard",
@@ -2079,6 +2326,7 @@
 "a": "Jessie J ft. Big Sean"
 },
 {
+"p": "Gentleman",
 "t": "Gentleman",
 "mode": "Solo",
 "diff": "Medium",
@@ -2087,6 +2335,7 @@
 "a": "PSY"
 },
 {
+"p": "Blurred Lines",
 "t": "Blurred Lines",
 "mode": "Duet",
 "diff": "Easy",
@@ -2095,6 +2344,7 @@
 "a": "Robin Thicke ft. Pharrell Williams"
 },
 {
+"p": "Ghostbusters",
 "t": "Ghostbusters",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -2103,6 +2353,7 @@
 "a": "Ray Parker Jr."
 },
 {
+"p": "I Will Survive",
 "t": "I Will Survive",
 "mode": "Solo",
 "diff": "Easy",
@@ -2111,6 +2362,7 @@
 "a": "Gloria Gaynor"
 },
 {
+"p": "thatPower",
 "t": "#thatPOWER",
 "mode": "Dance Crew",
 "diff": "Hard",
@@ -2119,6 +2371,7 @@
 "a": "will.i.am Ft. Justin Bieber"
 },
 {
+"p": "Limbo",
 "t": "Limbo",
 "mode": "Duet",
 "diff": "Hard",
@@ -2127,6 +2380,7 @@
 "a": "Daddy Yankee"
 },
 {
+"p": "The Way",
 "t": "The Way",
 "mode": "Duet",
 "diff": "Easy",
@@ -2135,6 +2389,7 @@
 "a": "Ariana Grande Ft. Mac Miller"
 },
 {
+"p": "Pound The Alarm",
 "t": "Pound The Alarm",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -2143,6 +2398,7 @@
 "a": "Nicki Minaj"
 },
 {
+"p": "Love Boat",
 "t": "Love Boat",
 "mode": "Solo",
 "diff": "Medium",
@@ -2151,6 +2407,7 @@
 "a": "Jack Jones"
 },
 {
+"p": "Troublemaker",
 "t": "Troublemaker",
 "mode": "Solo",
 "diff": "Easy",
@@ -2159,6 +2416,7 @@
 "a": "Olly Murs Ft. Flo Rida"
 },
 {
+"p": "Applause",
 "t": "Applause",
 "mode": "Solo",
 "diff": "Medium",
@@ -2167,6 +2425,7 @@
 "a": "Lady Gaga"
 },
 {
+"p": "Blame It on the Boogie",
 "t": "Blame It on the Boogie",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -2175,6 +2434,7 @@
 "a": "Mick Jackson"
 },
 {
+"p": "Feel So Right",
 "t": "Feel So Right",
 "mode": "Solo",
 "diff": "Hard",
@@ -2183,6 +2443,7 @@
 "a": "Imposs ft. Konshens"
 },
 {
+"p": "In the Summertime",
 "t": "In the Summertime",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -2191,6 +2452,7 @@
 "a": "Mungo Jerry"
 },
 {
+"p": "Fine China",
 "t": "Fine China",
 "mode": "Solo",
 "diff": "Medium",
@@ -2199,6 +2461,7 @@
 "a": "Chris Brown"
 },
 {
+"p": "Just A Gigolo",
 "t": "Just A Gigolo",
 "mode": "Duet",
 "diff": "Medium",
@@ -2207,6 +2470,7 @@
 "a": "Louis Prima"
 },
 {
+"p": "Where Have You Been",
 "t": "Where Have You Been",
 "mode": "Solo",
 "diff": "Hard",
@@ -2215,6 +2479,7 @@
 "a": "Rihanna"
 },
 {
+"p": "María",
 "t": "María",
 "mode": "Solo",
 "diff": "Hard",
@@ -2223,6 +2488,7 @@
 "a": "Ricky Martin"
 },
 {
+"p": "Gimme! Gimme! Gimme! (A Man After Midnight)",
 "t": "Gimme! Gimme! Gimme! (A Man After Midnight)",
 "mode": "Solo",
 "diff": "Easy",
@@ -2231,6 +2497,7 @@
 "a": "ABBA"
 },
 {
+"p": "Moskau",
 "t": "Moskau",
 "mode": "Duet",
 "diff": "Hard",
@@ -2239,6 +2506,7 @@
 "a": "Dschinghis Khan"
 },
 {
+"p": "Feel This Moment",
 "t": "Feel This Moment",
 "mode": "Solo",
 "diff": "Easy",
@@ -2247,6 +2515,7 @@
 "a": "Pitbull Ft. Christina Aguilera"
 },
 {
+"p": "Follow the Leader",
 "t": "Follow the Leader",
 "mode": "Solo",
 "diff": "Hard",
@@ -2255,6 +2524,7 @@
 "a": "Wisin & Yandel Ft. Jennifer Lopez"
 },
 {
+"p": "Y.M.C.A.",
 "t": "Y.M.C.A.",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -2263,6 +2533,7 @@
 "a": "Village People"
 },
 {
+"p": "Turn Up the Love",
 "t": "Turn Up the Love",
 "mode": "Duet",
 "diff": "Hard",
@@ -2271,6 +2542,7 @@
 "a": "Far East Movement Ft. Cover Drive"
 },
 {
+"p": "Could You Be Loved",
 "t": "Could You Be Loved",
 "mode": "Duet",
 "diff": "Easy",
@@ -2279,6 +2551,7 @@
 "a": "Bob Marley"
 },
 {
+"p": "Starships",
 "t": "Starships",
 "mode": "Solo",
 "diff": "Hard",
@@ -2287,6 +2560,7 @@
 "a": "Nicki Minaj"
 },
 {
+"p": "99 Luftballons",
 "t": "99 Luftballons",
 "mode": "Duet",
 "diff": "Easy",
@@ -2295,6 +2569,7 @@
 "a": "NENA"
 },
 {
+"p": "Candy",
 "t": "Candy",
 "mode": "Duet",
 "diff": "Medium",
@@ -2303,6 +2578,7 @@
 "a": "Robbie Williams"
 },
 {
+"p": "I Kissed a Girl",
 "t": "I Kissed a Girl",
 "mode": "Solo",
 "diff": "Medium",
@@ -2311,6 +2587,7 @@
 "a": "Katy Perry"
 },
 {
+"p": "Isidora",
 "t": "Isidora",
 "mode": "Solo",
 "diff": "Medium",
@@ -2319,6 +2596,7 @@
 "a": "Bog Bog Orkestar"
 },
 {
+"p": "Rich Girl",
 "t": "Rich Girl",
 "mode": "Solo",
 "diff": "Easy",
@@ -2327,6 +2605,7 @@
 "a": "Gwen Stefani Ft. Eve"
 },
 {
+"p": "It’s You",
 "t": "It's You",
 "mode": "Solo",
 "diff": "Medium",
@@ -2335,6 +2614,7 @@
 "a": "Duck Sauce"
 },
 {
+"p": "Aquarius/Let the Sunshine In",
 "t": "Aquarius/Let the Sunshine In",
 "mode": "Duet",
 "diff": "Easy",
@@ -2343,6 +2623,7 @@
 "a": "The 5th Dimension"
 },
 {
+"p": "Miss Understood",
 "t": "Miss Understood",
 "mode": "Solo",
 "diff": "Medium",
@@ -2351,6 +2632,7 @@
 "a": "Sammie"
 },
 {
+"p": "Nitro Bot",
 "t": "Nitro Bot",
 "mode": "Duet",
 "diff": "Medium",
@@ -2359,6 +2641,7 @@
 "a": "Sentai Express"
 },
 {
+"p": "The Other Side (Jason Derulo song)",
 "t": "The Other Side",
 "mode": "Solo",
 "diff": "Hard",
@@ -2369,6 +2652,7 @@
 "a": "Jason Derulo"
 },
 {
+"p": "Dançando",
 "t": "Dançando",
 "mode": "Solo",
 "diff": "Medium",
@@ -2379,6 +2663,7 @@
 "a": "Ivete Sangalo"
 },
 {
+"p": "Danse (Pop Version)",
 "t": "Danse (Pop Version)",
 "mode": "Solo",
 "diff": "Easy",
@@ -2389,6 +2674,7 @@
 "a": "Tal"
 },
 {
+"p": "Alfonso Signorini (Eroe Nazionale)",
 "t": "Alfonso Signorini (Eroe Nazionale)",
 "mode": "Solo",
 "diff": "Hard",
@@ -2399,6 +2685,7 @@
 "a": "Fedez"
 },
 {
+"p": "Safe And Sound",
 "t": "Safe And Sound",
 "mode": "Solo",
 "diff": "Easy",
@@ -2409,6 +2696,7 @@
 "a": "Capital Cities"
 },
 {
+"p": "Waking Up in Vegas",
 "t": "Waking Up in Vegas",
 "mode": "Solo",
 "diff": "Medium",
@@ -2421,6 +2709,7 @@
 ],
 "alts": [
 {
+"p": "Blame It on the Boogie/Extreme Version",
 "t": "Blame It on the Boogie",
 "mode": "Solo",
 "diff": "Extreme",
@@ -2431,6 +2720,7 @@
 "routine": "Extreme"
 },
 {
+"p": "Careless Whisper/On-Stage Mode",
 "t": "Careless Whisper",
 "mode": "Trio",
 "diff": "Medium",
@@ -2439,6 +2729,7 @@
 "routine": "On-Stage Mode"
 },
 {
+"p": "Fine China/Extreme Version",
 "t": "Fine China",
 "mode": "Solo",
 "diff": "Extreme",
@@ -2447,6 +2738,7 @@
 "routine": "Extreme"
 },
 {
+"p": "Follow the Leader/Sweat Version",
 "t": "Follow the Leader",
 "mode": "Solo",
 "diff": "Medium",
@@ -2457,6 +2749,7 @@
 "routine": "Sweat"
 },
 {
+"p": "Gentleman/Sweat Version",
 "t": "Gentleman",
 "mode": "Solo",
 "diff": "Easy",
@@ -2465,6 +2758,7 @@
 "routine": "Sweat"
 },
 {
+"p": "Ghostbusters/Sweat Version",
 "t": "Ghostbusters",
 "mode": "Solo",
 "diff": "Medium",
@@ -2473,6 +2767,7 @@
 "routine": "Sweat"
 },
 {
+"p": "Gimme! Gimme! Gimme! (A Man After Midnight)/On-Stage Mode",
 "t": "Gimme! Gimme! Gimme! (A Man After Midnight)",
 "mode": "Trio",
 "diff": "Medium",
@@ -2481,6 +2776,7 @@
 "routine": "On-Stage Mode"
 },
 {
+"p": "I Kissed a Girl/On-Stage Mode",
 "t": "I Kissed a Girl",
 "mode": "Trio",
 "diff": "Easy",
@@ -2489,6 +2785,7 @@
 "routine": "On-Stage Mode"
 },
 {
+"p": "I Kissed a Girl/Sweat Version",
 "t": "I Kissed a Girl",
 "mode": "Solo",
 "diff": "Easy",
@@ -2497,6 +2794,7 @@
 "routine": "Sweat"
 },
 {
+"p": "It’s You/Sweat Version",
 "t": "It's You",
 "mode": "Solo",
 "diff": "Easy",
@@ -2505,6 +2803,7 @@
 "routine": "Sweat"
 },
 {
+"p": "I Will Survive/On-Stage Mode",
 "t": "I Will Survive",
 "mode": "Trio",
 "diff": "Easy",
@@ -2513,6 +2812,7 @@
 "routine": "On-Stage Mode"
 },
 {
+"p": "Just Dance (song)/On-Stage Mode",
 "t": "Just Dance",
 "mode": "Trio",
 "diff": "Hard",
@@ -2521,6 +2821,7 @@
 "routine": "On-Stage Mode"
 },
 {
+"p": "Kiss You/Sweat Version",
 "t": "Kiss You",
 "mode": "Solo",
 "diff": "Medium",
@@ -2529,6 +2830,7 @@
 "routine": "Sweat"
 },
 {
+"p": "Limbo/Sweat Version",
 "t": "Limbo",
 "mode": "Solo",
 "diff": "Easy",
@@ -2537,6 +2839,7 @@
 "routine": "Sweat"
 },
 {
+"p": "María/Sweat Version",
 "t": "María",
 "mode": "Solo",
 "diff": "Medium",
@@ -2545,6 +2848,7 @@
 "routine": "Sweat"
 },
 {
+"p": "Rich Girl/With a Chair",
 "t": "Rich Girl",
 "mode": "Solo",
 "diff": "Hard",
@@ -2553,6 +2857,7 @@
 "routine": "Chair"
 },
 {
+"p": "Starships/Charleston Version",
 "t": "Starships",
 "mode": "Duet",
 "diff": "Hard",
@@ -2561,6 +2866,7 @@
 "routine": "Charleston"
 },
 {
+"p": "ThatPower/Extreme Version",
 "t": "#thatPOWER",
 "mode": "Solo",
 "diff": "Extreme",
@@ -2569,6 +2875,7 @@
 "routine": "Extreme"
 },
 {
+"p": "Troublemaker/Sweat Version",
 "t": "Troublemaker",
 "mode": "Solo",
 "diff": "Easy",
@@ -2577,6 +2884,7 @@
 "routine": "Sweat"
 },
 {
+"p": "Turn Up the Love/Sumo Version",
 "t": "Turn Up the Love",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -2585,6 +2893,7 @@
 "routine": "Sumo"
 },
 {
+"p": "Where Have You Been/Extreme Version",
 "t": "Where Have You Been",
 "mode": "Solo",
 "diff": "Extreme",
@@ -2593,6 +2902,7 @@
 "routine": "Extreme"
 },
 {
+"p": "Where Have You Been/On-Stage Mode",
 "t": "Where Have You Been",
 "mode": "Trio",
 "diff": "Hard",
@@ -2607,166 +2917,187 @@
 "jd15": {
 "songs": [
 {
+"p": "Problem",
 "t": "Problem",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Ariana Grande ft. Iggy Azalea & Big Sean"
 },
 {
+"p": "Happy",
 "t": "Happy",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Pharrell Williams"
 },
 {
+"p": "The Fox (What Does The Fox Say?)",
 "t": "The Fox (What Does The Fox Say?)",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Ylvis"
 },
 {
+"p": "Love Me Again",
 "t": "Love Me Again",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "John Newman"
 },
 {
+"p": "Dark Horse",
 "t": "Dark Horse",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Katy Perry"
 },
 {
+"p": "Love Is All",
 "t": "Love Is All",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Roger Glover & the Butterfly Ball"
 },
 {
+"p": "Me And My Broken Heart",
 "t": "Me And My Broken Heart",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Rixton"
 },
 {
+"p": "I Love It",
 "t": "I Love It",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Icona Pop ft. Charli XCX"
 },
 {
+"p": "Tetris",
 "t": "Tetris",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Low",
 "tags": [],
 "a": "Hirokazu Tanaka"
 },
 {
+"p": "Walk This Way",
 "t": "Walk This Way",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Intense",
 "tags": [],
 "a": "Run DMC & Aerosmith"
 },
 {
+"p": "Let It Go",
 "t": "Let It Go",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Idina Menzel"
 },
 {
+"p": "Built For This",
 "t": "Built For This",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Becky G"
 },
 {
+"p": "Bailando (Enrique Iglesias song)",
 "t": "Bailando",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Chill",
 "tags": [],
 "a": "Enrique Iglesias ft. Descemer Bueno and Gente de Zona"
 },
 {
+"p": "Summer",
 "t": "Summer",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Calvin Harris"
 },
 {
+"p": "Don’t Worry Be Happy",
 "t": "Don't Worry Be Happy",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Bobby McFerrin"
 },
 {
+"p": "Macarena",
 "t": "Macarena",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Los Del Rio"
 },
 {
+"p": "Black Widow",
 "t": "Black Widow",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Iggy Azalea ft. Rita Ora"
 },
 {
+"p": "Ain’t No Mountain High Enough",
 "t": "Ain't No Mountain High Enough",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Chill",
 "tags": [],
 "a": "Marvin Gaye & Tammi Terrell"
 },
 {
+"p": "Get Low",
 "t": "Get Low",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Dillon Francis ft. DJ Snake"
 },
 {
+"p": "Bang Bang",
 "t": "Bang Bang",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Moderate",
 "tags": [],
 "a": "Jessie J ft. Ariana Grande & Nicki Minaj"
 },
 {
+"p": "Fatima",
 "t": "Fatima",
 "mode": "Solo",
 "diff": "",
@@ -2775,30 +3106,34 @@
 "a": "Sylvain Lux & llan Abou"
 },
 {
+"p": "Holding Out for a Hero",
 "t": "Holding Out for a Hero",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Intense",
 "tags": [],
 "a": "Bonnie Tyler"
 },
 {
+"p": "Birthday",
 "t": "Birthday",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Katy Perry"
 },
 {
+"p": "Only You (And You Alone)",
 "t": "Only You (And You Alone)",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "The Platters"
 },
 {
+"p": "Diamonds",
 "t": "Diamonds",
 "mode": "Solo",
 "diff": "",
@@ -2807,6 +3142,7 @@
 "a": "Rihanna"
 },
 {
+"p": "She Looks So Perfect",
 "t": "She Looks So Perfect",
 "mode": "Dance Crew",
 "diff": "",
@@ -2815,62 +3151,70 @@
 "a": "5 Seconds Of Summer"
 },
 {
+"p": "XMas Tree",
 "t": "XMas Tree",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Intense",
 "tags": [],
 "a": "Bollywood Santa"
 },
 {
+"p": "Best Song Ever",
 "t": "Best Song Ever",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Intense",
 "tags": [],
 "a": "One Direction"
 },
 {
+"p": "Bad Romance",
 "t": "Bad Romance",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Lady Gaga"
 },
 {
+"p": "Never Can Say Goodbye",
 "t": "Never Can Say Goodbye",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [],
 "a": "Gloria Gaynor"
 },
 {
+"p": "You Spin Me Round (Like a Record)",
 "t": "You Spin Me Round (Like a Record)",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Dead or Alive"
 },
 {
+"p": "4x4",
 "t": "4x4",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Moderate",
 "tags": [],
 "a": "Miley Cyrus"
 },
 {
+"p": "Epic Sirtaki",
 "t": "Epic Sirtaki",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Moderate",
 "tags": [],
 "a": "The Bouzouki's"
 },
 {
+"p": "It’s My Birthday",
 "t": "It's My Birthday",
 "mode": "Trio",
 "diff": "",
@@ -2879,14 +3223,16 @@
 "a": "will.i.am ft. Cody Wise"
 },
 {
+"p": "Burn",
 "t": "Burn",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Ellie Goulding"
 },
 {
+"p": "Mahna Mahna",
 "t": "Mahna Mahna",
 "mode": "Trio",
 "diff": "",
@@ -2895,6 +3241,7 @@
 "a": "Piero Umiliani"
 },
 {
+"p": "Speedy Gonzalez",
 "t": "Speedy Gonzalez",
 "mode": "Duet",
 "diff": "",
@@ -2903,22 +3250,25 @@
 "a": "David Dante"
 },
 {
+"p": "Maps",
 "t": "Maps",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Maroon 5"
 },
 {
+"p": "You’re On My Mind",
 "t": "You're On My Mind",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Imposs ft. J. Perry"
 },
 {
+"p": "Addicted To You",
 "t": "Addicted To You",
 "mode": "Solo",
 "diff": "",
@@ -2927,40 +3277,44 @@
 "a": "Avicii"
 },
 {
+"p": "Till I Find You",
 "t": "Till I Find You",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Moderate",
 "tags": [
 "N"
 ],
 "a": "Austin Mahone"
 },
 {
+"p": "Papaoutai",
 "t": "Papaoutai",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [
 "P"
 ],
 "a": "Stromae"
 },
 {
+"p": "Movement is Happiness (Find Your Thing)",
 "t": "Movement is Happiness (Find Your Thing)",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [
 "60min"
 ],
 "a": "Avishay Goren & Yossi Cohen"
 },
 {
+"p": "Nitro Bot",
 "t": "Nitro Bot",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [
 "U"
 ],
@@ -2969,6 +3323,7 @@
 ],
 "alts": [
 {
+"p": "The Fox (What Does The Fox Say?)/Campfire Dance",
 "t": "The Fox (What Does The Fox Say?)",
 "mode": "Duet",
 "diff": "",
@@ -2977,6 +3332,7 @@
 "routine": "Campfire Version"
 },
 {
+"p": "Happy/Sing-Along",
 "t": "Happy",
 "mode": "Trio",
 "diff": "",
@@ -2985,6 +3341,7 @@
 "routine": "Sing Along"
 },
 {
+"p": "Diamonds/Seated Dance",
 "t": "Diamonds",
 "mode": "Duet",
 "diff": "",
@@ -2993,6 +3350,7 @@
 "routine": "Seated Dance"
 },
 {
+"p": "I Love It/Guards Dance",
 "t": "I Love It",
 "mode": "Duet",
 "diff": "",
@@ -3001,6 +3359,7 @@
 "routine": "Guards Dance"
 },
 {
+"p": "Bad Romance/Official Choreo",
 "t": "Bad Romance",
 "mode": "Solo",
 "diff": "",
@@ -3009,6 +3368,7 @@
 "routine": "Official Choreo"
 },
 {
+"p": "Summer/Fitness Dance",
 "t": "Summer",
 "mode": "Solo",
 "diff": "",
@@ -3017,6 +3377,7 @@
 "routine": "Fitness Dance"
 },
 {
+"p": "Walk This Way/Extreme Version",
 "t": "Walk This Way",
 "mode": "Solo",
 "diff": "",
@@ -3025,6 +3386,7 @@
 "routine": "Old School"
 },
 {
+"p": "It’s My Birthday/Bollywood Dance",
 "t": "It's My Birthday",
 "mode": "Solo",
 "diff": "",
@@ -3033,6 +3395,7 @@
 "routine": "Bollywood Dance"
 },
 {
+"p": "Papaoutai/African Dance",
 "t": "Papaoutai",
 "mode": "Solo",
 "diff": "",
@@ -3049,166 +3412,187 @@
 "jd16": {
 "songs": [
 {
+"p": "All About That Bass",
 "t": "All About That Bass",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Meghan Trainor"
 },
 {
+"p": "No Control",
 "t": "No Control",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "One Direction"
 },
 {
+"p": "I Gotta Feeling",
 "t": "I Gotta Feeling",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Intense",
 "tags": [],
 "a": "The Black Eyed Peas"
 },
 {
+"p": "Fancy (Iggy Azalea song)",
 "t": "Fancy",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Iggy Azalea ft. Charli XCX"
 },
 {
+"p": "These Boots Are Made For Walking",
 "t": "These Boots Are Made For Walking",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Nancy Sinatra"
 },
 {
+"p": "Animals",
 "t": "Animals",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Moderate",
 "tags": [],
 "a": "Martin Garrix"
 },
 {
+"p": "Uptown Funk",
 "t": "Uptown Funk",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Mark Ronson ft. Bruno Mars"
 },
 {
+"p": "Balkan Blast Remix",
 "t": "Balkan Blast Remix",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Angry Birds"
 },
 {
+"p": "Heartbeat Song",
 "t": "Heartbeat Song",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Kelly Clarkson"
 },
 {
+"p": "Hey Mama",
 "t": "Hey Mama",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "David Guetta ft. Nicki Minaj, Bebe Rexha & Afrojack"
 },
 {
+"p": "Ievan Polkka",
 "t": "Ievan Polkka",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Chill",
 "tags": [],
 "a": "Hatsune Miku"
 },
 {
+"p": "The Choice Is Yours",
 "t": "The Choice Is Yours",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Darius Dante Van Dijk"
 },
 {
+"p": "Fun",
 "t": "Fun",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Pitbull ft. Chris Brown"
 },
 {
+"p": "William Tell Overture",
 "t": "William Tell Overture",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Intense",
 "tags": [],
 "a": "Rossini"
 },
 {
+"p": "Lights",
 "t": "Lights",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Ellie Goulding"
 },
 {
+"p": "Chiwawa",
 "t": "Chiwawa",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Wanko Ni Mero Mero"
 },
 {
+"p": "You Never Can Tell",
 "t": "You Never Can Tell",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Chuck Berry"
 },
 {
+"p": "Born This Way",
 "t": "Born This Way",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Intense",
 "tags": [],
 "a": "Lady Gaga"
 },
 {
+"p": "Kaboom Pow",
 "t": "Kaboom Pow",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Nikki Yanofsky"
 },
 {
+"p": "When The Rain Begins To Fall",
 "t": "When The Rain Begins To Fall",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Jermaine Jackson and Pia Zadora"
 },
 {
+"p": "Same Old Love",
 "t": "Same Old Love",
 "mode": "Trio",
 "diff": "",
@@ -3217,186 +3601,209 @@
 "a": "Selena Gomez"
 },
 {
+"p": "Cool For The Summer",
 "t": "Cool For The Summer",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [],
 "a": "Demi Lovato"
 },
 {
+"p": "Want To Want Me",
 "t": "Want To Want Me",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Jason Derulo"
 },
 {
+"p": "Under the Sea",
 "t": "Under the Sea",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Samuel E. Wright"
 },
 {
+"p": "This Is How We Do",
 "t": "This Is How We Do",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Katy Perry"
 },
 {
+"p": "Hit The Road Jack",
 "t": "Hit The Road Jack",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Ray Charles"
 },
 {
+"p": "Junto a Ti",
 "t": "Junto a Ti",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Martina Stoessel & Lodovica Comello"
 },
 {
+"p": "Blame",
 "t": "Blame",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Calvin Harris ft. John Newman"
 },
 {
+"p": "Irish Meadow Dance",
 "t": "Irish Meadow Dance",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "O'Callaghan's Orchestra"
 },
 {
+"p": "Rabiosa",
 "t": "Rabiosa",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Shakira ft. El Cata"
 },
 {
+"p": "Circus",
 "t": "Circus",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Britney Spears"
 },
 {
+"p": "You’re The One That I Want",
 "t": "You're The One That I Want",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "John Travolta & Olivia Newton-John"
 },
 {
+"p": "Hangover (BaBaBa)",
 "t": "Hangover (BaBaBa)",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Buraka Som Sistema"
 },
 {
+"p": "I’m An Albatraoz",
 "t": "I'm An Albatraoz",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Intense",
 "tags": [],
 "a": "AronChupa"
 },
 {
+"p": "Kool Kontact",
 "t": "Kool Kontact",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Glorious Black Belts"
 },
 {
+"p": "Teacher",
 "t": "Teacher",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Nick Jonas"
 },
 {
+"p": "Stuck On A Feeling",
 "t": "Stuck On A Feeling",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Low",
 "tags": [],
 "a": "Prince Royce"
 },
 {
+"p": "Boys (Summertime Love)",
 "t": "Boys (Summertime Love)",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [],
 "a": "Sabrina Salerno"
 },
 {
+"p": "Drop the Mambo",
 "t": "Drop the Mambo",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Intense",
 "tags": [],
 "a": "Diva Carmina"
 },
 {
+"p": "Gibberish",
 "t": "Gibberish",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Low",
 "tags": [],
 "a": "MAX"
 },
 {
+"p": "Copacabana",
 "t": "Copacabana",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Barry Manilow"
 },
 {
+"p": "Let’s Groove",
 "t": "Let's Groove",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Earth, Wind & Fire"
 },
 {
+"p": "Stadium Flow",
 "t": "Stadium Flow",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [],
 "a": "Imposs"
 },
 {
+"p": "Smile (Улыбайся)",
 "t": "Smile (Улыбайся)",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [
 "RU"
 ],
@@ -3405,6 +3812,7 @@
 ],
 "alts": [
 {
+"p": "Uptown Funk/Tuxedo Version",
 "t": "Uptown Funk",
 "mode": "Trio",
 "diff": "",
@@ -3413,6 +3821,7 @@
 "routine": "Tuxedo Version"
 },
 {
+"p": "Teacher/Car Version",
 "t": "Teacher",
 "mode": "Duet",
 "diff": "",
@@ -3421,6 +3830,7 @@
 "routine": "Car Version"
 },
 {
+"p": "Rabiosa/Latin Fitness Version",
 "t": "Rabiosa",
 "mode": "Solo",
 "diff": "",
@@ -3429,6 +3839,7 @@
 "routine": "Latin Fitness Version"
 },
 {
+"p": "Hey Mama/Geisha Version",
 "t": "Hey Mama",
 "mode": "Trio",
 "diff": "",
@@ -3437,6 +3848,7 @@
 "routine": "Geisha Version"
 },
 {
+"p": "I Gotta Feeling/Classroom Version",
 "t": "I Gotta Feeling",
 "mode": "Duet",
 "diff": "",
@@ -3445,6 +3857,7 @@
 "routine": "Classroom Version"
 },
 {
+"p": "This Is How We Do/Aerobics Version",
 "t": "This Is How We Do",
 "mode": "Solo",
 "diff": "",
@@ -3453,6 +3866,7 @@
 "routine": "Aerobics Version"
 },
 {
+"p": "Fancy (Iggy Azalea song)/Indian Version",
 "t": "Fancy",
 "mode": "Solo",
 "diff": "",
@@ -3461,6 +3875,7 @@
 "routine": "Indian Version"
 },
 {
+"p": "All About That Bass/Flower & Bee Version",
 "t": "All About That Bass",
 "mode": "Duet",
 "diff": "",
@@ -3469,6 +3884,7 @@
 "routine": "Flower & Bee Version"
 },
 {
+"p": "Hit The Road Jack/Line Dance Version",
 "t": "Hit The Road Jack",
 "mode": "Trio",
 "diff": "",
@@ -3477,6 +3893,7 @@
 "routine": "Line Dance Version"
 },
 {
+"p": "Want To Want Me/Couple Version",
 "t": "Want To Want Me",
 "mode": "Duet",
 "diff": "",
@@ -3485,6 +3902,7 @@
 "routine": "Couple Version"
 },
 {
+"p": "Born This Way/Nerd Version",
 "t": "Born This Way",
 "mode": "Solo",
 "diff": "",
@@ -3495,6 +3913,7 @@
 "routine": "Nerd Version"
 },
 {
+"p": "Circus/Extreme Version",
 "t": "Circus",
 "mode": "Solo",
 "diff": "",
@@ -3503,6 +3922,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "Animals/Extreme Version",
 "t": "Animals",
 "mode": "Solo",
 "diff": "",
@@ -3517,356 +3937,399 @@
 "jd17": {
 "songs": [
 {
+"p": "Cake By The Ocean",
 "t": "Cake By The Ocean",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [],
 "a": "DNCE"
 },
 {
+"p": "Cheap Thrills",
 "t": "Cheap Thrills",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Sia ft. Sean Paul"
 },
 {
+"p": "Daddy",
 "t": "DADDY",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Intense",
 "tags": [],
 "a": "PSY ft. CL of 2NE1"
 },
 {
+"p": "Sorry",
 "t": "Sorry",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [
 "WD"
 ],
 "a": "Justin Bieber"
 },
 {
+"p": "Hips Don’t Lie",
 "t": "Hips Don't Lie",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Shakira ft. Wyclef Jean"
 },
 {
+"p": "September",
 "t": "September",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Earth, Wind & Fire"
 },
 {
+"p": "Single Ladies (Put a Ring on It)",
 "t": "Single Ladies (Put a Ring on It)",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [],
 "a": "Beyoncé"
 },
 {
+"p": "Don’t Stop Me Now",
 "t": "Don't Stop Me Now",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Intense",
 "tags": [],
 "a": "Queen"
 },
 {
+"p": "Lean On",
 "t": "Lean On",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Moderate",
 "tags": [],
 "a": "Major Lazer & DJ Snake ft. MØ"
 },
 {
+"p": "Can’t Feel My Face",
 "t": "Can't Feel My Face",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "The Weeknd"
 },
 {
+"p": "PoPiPo",
 "t": "PoPiPo",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [],
 "a": "Hatsune Miku"
 },
 {
+"p": "Into You",
 "t": "Into You",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Ariana Grande"
 },
 {
+"p": "Don’t Wanna Know",
 "t": "Don't Wanna Know",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Maroon 5"
 },
 {
+"p": "Bang",
 "t": "Bang",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Anitta"
 },
 {
+"p": "Ghost In The Keys",
 "t": "Ghost In The Keys",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Halloween Thrills"
 },
 {
+"p": "RADICAL",
 "t": "RADICAL",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Dyro & Dannic"
 },
 {
+"p": "La Bicicleta",
 "t": "La Bicicleta",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Carlos Vives & Shakira"
 },
 {
+"p": "Like I Would",
 "t": "Like I Would",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [
 "S-JDU"
 ],
 "a": "Zayn"
 },
 {
+"p": "Wherever I Go",
 "t": "Wherever I Go",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "OneRepublic"
 },
 {
+"p": "Watch Me (Whip/Nae Nae)",
 "t": "Watch Me (Whip/Nae Nae)",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Silentó"
 },
 {
+"p": "I Love Rock ‘N’ Roll",
 "t": "I Love Rock 'N' Roll",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Joan Jett & The Blackhearts"
 },
 {
+"p": "Bonbon",
 "t": "Bonbon",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Low",
 "tags": [],
 "a": "Era Istrefi"
 },
 {
+"p": "Groove",
 "t": "Groove",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Jack & Jack"
 },
 {
+"p": "Oishii Oishii",
 "t": "Oishii Oishii",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Wanko Ni Mero Mero"
 },
 {
+"p": "Worth It",
 "t": "Worth It",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Low",
 "tags": [],
 "a": "Fifth Harmony ft. Kid Ink"
 },
 {
+"p": "Last Christmas",
 "t": "Last Christmas",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [
 "S-JDU"
 ],
 "a": "Wham!"
 },
 {
+"p": "Carnaval Boom",
 "t": "Carnaval Boom",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Intense",
 "tags": [],
 "a": "Latino Sunset"
 },
 {
+"p": "All About Us",
 "t": "All About Us",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Jordan Fisher"
 },
 {
+"p": "Leila",
 "t": "Leila",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Cheb Salama"
 },
 {
+"p": "Cola Song",
 "t": "Cola Song",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "INNA ft. J Balvin"
 },
 {
+"p": "Little Swing",
 "t": "Little Swing",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "AronChupa ft. Little Sis Nora"
 },
 {
+"p": "Run the Night",
 "t": "Run The Night",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Moderate",
 "tags": [],
 "a": "Gigi Rowe"
 },
 {
+"p": "Dragostea Din Tei",
 "t": "Dragostea Din Tei",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [],
 "a": "O-Zone"
 },
 {
+"p": "Scream & Shout",
 "t": "Scream & Shout",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Moderate",
 "tags": [],
 "a": "will.i.am ft. Britney Spears"
 },
 {
+"p": "Tico-Tico No Fubá",
 "t": "Tico-Tico No Fubá",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Zequinha de Abreu"
 },
 {
+"p": "Bailar",
 "t": "Bailar",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [],
 "a": "Deorro ft. Elvis Crespo"
 },
 {
+"p": "Titanium",
 "t": "Titanium",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "David Guetta ft. Sia"
 },
 {
+"p": "Te Dominar",
 "t": "Te Dominar",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Daya Luz"
 },
 {
+"p": "What Is Love",
 "t": "What Is Love",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Haddaway"
 },
 {
+"p": "El Tiki",
 "t": "El Tiki",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Maluma"
 },
 {
+"p": "Chiwawa",
 "t": "Chiwawa",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [
 "S"
 ],
 "a": "Wanko Ni Mero Mero"
 },
 {
+"p": "William Tell Overture",
 "t": "William Tell Overture",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Intense",
 "tags": [
 "S"
 ],
 "a": "Rossini"
 },
 {
+"p": "Imya 505",
 "t": "Imya 505",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [
 "RU"
 ],
@@ -3875,6 +4338,7 @@
 ],
 "alts": [
 {
+"p": "Cola Song/Candy Version",
 "t": "Cola Song",
 "mode": "Dance Crew",
 "diff": "",
@@ -3883,6 +4347,7 @@
 "routine": "Candy Version"
 },
 {
+"p": "Don’t Stop Me Now/Panda Version",
 "t": "Don't Stop Me Now",
 "mode": "Solo",
 "diff": "",
@@ -3891,6 +4356,7 @@
 "routine": "Panda Version"
 },
 {
+"p": "Watch Me (Whip/Nae Nae)/Family Battle Version",
 "t": "Watch Me (Whip/Nae Nae)",
 "mode": "Dance Crew",
 "diff": "",
@@ -3899,6 +4365,7 @@
 "routine": "Family Battle Version"
 },
 {
+"p": "Cake By The Ocean/Earphones Version",
 "t": "Cake By The Ocean",
 "mode": "Duet",
 "diff": "",
@@ -3907,6 +4374,7 @@
 "routine": "Earphones Version"
 },
 {
+"p": "Radical/Helmet Version",
 "t": "RADICAL",
 "mode": "Duet",
 "diff": "",
@@ -3915,6 +4383,7 @@
 "routine": "Helmet Version"
 },
 {
+"p": "Daddy/Father/Son Version",
 "t": "DADDY",
 "mode": "Duet",
 "diff": "",
@@ -3923,6 +4392,7 @@
 "routine": "Father/Son Version"
 },
 {
+"p": "What Is Love/Car Version",
 "t": "What Is Love",
 "mode": "Duet",
 "diff": "",
@@ -3931,6 +4401,7 @@
 "routine": "Car Version"
 },
 {
+"p": "Lean On/Scarf Version",
 "t": "Lean On",
 "mode": "Solo",
 "diff": "",
@@ -3939,6 +4410,7 @@
 "routine": "Scarf Version"
 },
 {
+"p": "Hips Don’t Lie/Sumo Version",
 "t": "Hips Don't Lie",
 "mode": "Duet",
 "diff": "",
@@ -3947,6 +4419,7 @@
 "routine": "Sumo Version"
 },
 {
+"p": "Cheap Thrills/Bollywood Version",
 "t": "Cheap Thrills",
 "mode": "Duet",
 "diff": "",
@@ -3955,6 +4428,7 @@
 "routine": "Bollywood Version"
 },
 {
+"p": "El Tiki/Trio Version",
 "t": "El Tiki",
 "mode": "Trio",
 "diff": "",
@@ -3963,6 +4437,7 @@
 "routine": "Trio Version"
 },
 {
+"p": "September/Disco Fitness Version",
 "t": "September",
 "mode": "Solo",
 "diff": "",
@@ -3971,6 +4446,7 @@
 "routine": "Disco Fitness Version"
 },
 {
+"p": "Sorry/Extreme Version",
 "t": "Sorry",
 "mode": "Solo",
 "diff": "",
@@ -3979,6 +4455,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "Worth It/Extreme Crew Version",
 "t": "Worth It",
 "mode": "Dance Crew",
 "diff": "",
@@ -3987,6 +4464,7 @@
 "routine": "Extreme Crew Version"
 },
 {
+"p": "Scream & Shout/Extreme Version",
 "t": "Scream & Shout",
 "mode": "Solo",
 "diff": "",
@@ -4001,454 +4479,509 @@
 "jd18": {
 "songs": [
 {
+"p": "24K Magic",
 "t": "24K Magic",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [
 "D"
 ],
 "a": "Bruno Mars"
 },
 {
+"p": "Bubble Pop!",
 "t": "Bubble Pop!",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "HyunA"
 },
 {
+"p": "Make It Jingle",
 "t": "Make It Jingle",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Intense",
 "tags": [],
 "a": "Big Freedia"
 },
 {
+"p": "Despacito",
 "t": "Despacito",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Luis Fonsi & Daddy Yankee"
 },
 {
+"p": "Instruction",
 "t": "Instruction",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [],
 "a": "Jax Jones ft. Demi Lovato and Stefflon Don"
 },
 {
+"p": "How Far I’ll Go",
 "t": "How Far I'll Go",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [
 "K"
 ],
 "a": "Auli'i Cravalho"
 },
 {
+"p": "Side to Side",
 "t": "Side to Side",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [],
 "a": "Ariana Grande ft. Nicki Minaj"
 },
 {
+"p": "Love Ward",
 "t": "Love Ward",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Intense",
 "tags": [],
 "a": "Hatsune Miku"
 },
 {
+"p": "Shape of You",
 "t": "Shape of You",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Ed Sheeran"
 },
 {
+"p": "Chantaje",
 "t": "Chantaje",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Shakira ft. Maluma"
 },
 {
+"p": "Waka Waka (This Time for Africa)",
 "t": "Waka Waka (This Time for Africa)",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [],
 "a": "Shakira"
 },
 {
+"p": "Daddy Cool",
 "t": "Daddy Cool",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [
 "K"
 ],
 "a": "Boney M."
 },
 {
+"p": "Rockabye",
 "t": "Rockabye",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Clean Bandit ft. Sean Paul & Anne-Marie"
 },
 {
+"p": "Dharma",
 "t": "Dharma",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Intense",
 "tags": [],
 "a": "Headhunterz & KSHMR"
 },
 {
+"p": "Itsy Bitsy Teenie Weenie Yellow Polka Dot Bikini",
 "t": "Itsy Bitsy Teenie Weenie Yellow Polka Dot Bikini",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Brian Hyland"
 },
 {
+"p": "Automaton",
 "t": "Automaton",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Jamiroquai"
 },
 {
+"p": "Tumbum",
 "t": "Tumbum",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [],
 "a": "Yemi Alade"
 },
 {
+"p": "In the Hall of the Pixel King",
 "t": "In the Hall of the Pixel King",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Intense",
 "tags": [],
 "a": "Dancing Bros."
 },
 {
+"p": "Swish Swish",
 "t": "Swish Swish",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Katy Perry ft. Nicki Minaj"
 },
 {
+"p": "All You Gotta Do (Is Just Dance)",
 "t": "All You Gotta Do (Is Just Dance)",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [
 "CD"
 ],
 "a": "The Just Dance Band"
 },
 {
+"p": "Kissing Strangers",
 "t": "Kissing Strangers",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Intense",
 "tags": [],
 "a": "DNCE ft. Nicki Minaj"
 },
 {
+"p": "John Wayne",
 "t": "John Wayne",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Intense",
 "tags": [],
 "a": "Lady Gaga"
 },
 {
+"p": "Risky Business",
 "t": "Risky Business",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Jorge Blanco"
 },
 {
+"p": "Another One Bites the Dust",
 "t": "Another One Bites the Dust",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [],
 "a": "Queen"
 },
 {
+"p": "Naughty Girl",
 "t": "Naughty Girl",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Low",
 "tags": [],
 "a": "Beyoncé"
 },
 {
+"p": "Beep Beep I’m A Sheep",
 "t": "Beep Beep I'm A Sheep",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [
 "K"
 ],
 "a": "LilDeuceDeuce ft. BlackGryph0n & TomSka"
 },
 {
+"p": "Fight Club",
 "t": "Fight Club",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Lights"
 },
 {
+"p": "Blow Your Mind (Mwah)",
 "t": "Blow Your Mind (Mwah)",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Dua Lipa"
 },
 {
+"p": "Carmen (Ouverture)",
 "t": "Carmen (Ouverture)",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [],
 "a": "Georges Bizet"
 },
 {
+"p": "Keep on Moving",
 "t": "Keep on Moving",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Michelle Delamor"
 },
 {
+"p": "New Face",
 "t": "New Face",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Intense",
 "tags": [],
 "a": "Psy"
 },
 {
+"p": "Footloose",
 "t": "Footloose",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Intense",
 "tags": [],
 "a": "Kenny Loggins"
 },
 {
+"p": "The Way I Are (Dance With Somebody)",
 "t": "The Way I Are (Dance With Somebody)",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Bebe Rexha ft. Lil Wayne"
 },
 {
+"p": "Boom Boom",
 "t": "Boom Boom",
 "mode": "Trio",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Moderate",
 "tags": [],
 "a": "Iggy Azalea ft. Zedd"
 },
 {
+"p": "Sayonara",
 "t": "Sayonara",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Hard",
+"effort": "Intense",
 "tags": [],
 "a": "Wanko Ni Mero Mero"
 },
 {
+"p": "Diggy",
 "t": "Diggy",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [],
 "a": "Spencer Ludwig"
 },
 {
+"p": "Slumber Party",
 "t": "Slumber Party",
 "mode": "Dance Crew",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Britney Spears ft. Tinashe"
 },
 {
+"p": "Bad Liar",
 "t": "Bad Liar",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Selena Gomez"
 },
 {
+"p": "Got That",
 "t": "Got That",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Gigi Rowe"
 },
 {
+"p": "Blue (Da Ba Dee)",
 "t": "Blue (Da Ba Dee)",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Moderate",
 "tags": [
 "K"
 ],
 "a": "Eiffel 65"
 },
 {
+"p": "Funky Robot",
 "t": "Funky Robot",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Dancing Bros."
 },
 {
+"p": "Amazing Girl",
 "t": "Amazing Girl",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "The Girly Team"
 },
 {
+"p": "Fearless Pirate",
 "t": "Fearless Pirate",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Marine Band"
 },
 {
+"p": "Magic Halloween",
 "t": "Magic Halloween",
 "mode": "Duet",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Halloween Thrills"
 },
 {
+"p": "Pixie Land",
 "t": "Pixie Land",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "The Sunlight Shakers"
 },
 {
+"p": "Happy Farm",
 "t": "Happy Farm",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Groove Century"
 },
 {
+"p": "Waka Waka (This Time for Africa)/Kids Mode",
 "t": "Waka Waka (This Time for Africa)/Kids Mode",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Shakira"
 },
 {
+"p": "Footloose/Kids Mode",
 "t": "Footloose/Kids Mode",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Easy",
+"effort": "Low",
 "tags": [],
 "a": "Kenny Loggins"
 },
 {
+"p": "Sun",
 "t": "Sun (Солнышко)",
 "mode": "Solo",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Moderate",
 "tags": [
 "RU"
 ],
 "a": "Demo"
 },
 {
+"p": "Double Rumble/Better Call The Handyman",
 "t": "Better Call The Handyman",
 "mode": "",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Just Vibes"
 },
 {
+"p": "Double Rumble/El Sabor Del Ritmo",
 "t": "El Sabor Del Ritmo",
 "mode": "",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Just Vibes"
 },
 {
+"p": "Double Rumble/Food Paradise",
 "t": "Food Paradise",
 "mode": "",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Just Vibes"
 },
 {
+"p": "Double Rumble/Sports ’Til I Drop",
 "t": "Sports 'Til I Drop",
 "mode": "",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Just Vibes"
 },
 {
+"p": "Double Rumble/Tales Of The Cauldron",
 "t": "Tales Of The Cauldron",
 "mode": "",
-"diff": "",
-"effort": "",
+"diff": "Medium",
+"effort": "Low",
 "tags": [],
 "a": "Just Vibes"
 }
 ],
 "alts": [
 {
+"p": "Waka Waka (This Time for Africa)/Football Version",
 "t": "Waka Waka (This Time for Africa)",
 "mode": "Dance Crew",
 "diff": "",
@@ -4457,6 +4990,7 @@
 "routine": "Football Version"
 },
 {
+"p": "Dharma/Fight Version",
 "t": "Dharma",
 "mode": "Duet",
 "diff": "",
@@ -4465,6 +4999,7 @@
 "routine": "Fight Version"
 },
 {
+"p": "Automaton/Tomato Version",
 "t": "Automaton",
 "mode": "Solo",
 "diff": "",
@@ -4473,6 +5008,7 @@
 "routine": "Tomato Version"
 },
 {
+"p": "Chantaje/Subway Version",
 "t": "Chantaje",
 "mode": "Trio",
 "diff": "",
@@ -4481,6 +5017,7 @@
 "routine": "Subway Version"
 },
 {
+"p": "Bubble Pop!/Bubble Gum Version",
 "t": "Bubble Pop!",
 "mode": "Dance Crew",
 "diff": "",
@@ -4489,6 +5026,7 @@
 "routine": "Bubble Gum Version"
 },
 {
+"p": "Side to Side/Cycling Version",
 "t": "Side to Side",
 "mode": "Solo",
 "diff": "",
@@ -4497,6 +5035,7 @@
 "routine": "Cycling Version"
 },
 {
+"p": "Kissing Strangers/Charleston Version",
 "t": "Kissing Strangers",
 "mode": "Duet",
 "diff": "",
@@ -4505,6 +5044,7 @@
 "routine": "Charleston Version"
 },
 {
+"p": "Another One Bites the Dust/Stunt Version",
 "t": "Another One Bites the Dust",
 "mode": "Solo",
 "diff": "",
@@ -4513,6 +5053,7 @@
 "routine": "Stunt Version"
 },
 {
+"p": "24K Magic/Extreme Version",
 "t": "24K Magic",
 "mode": "Solo",
 "diff": "",
@@ -4521,6 +5062,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "Tumbum/Extreme Version",
 "t": "Tumbum",
 "mode": "Solo",
 "diff": "",
@@ -4529,6 +5071,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "Despacito/Extreme Version",
 "t": "Despacito",
 "mode": "Solo",
 "diff": "",
@@ -4537,6 +5080,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "John Wayne/Extreme Version",
 "t": "John Wayne",
 "mode": "Solo",
 "diff": "",
@@ -4551,6 +5095,7 @@
 "jd19": {
 "songs": [
 {
+"p": "Shaky Shaky",
 "t": "Shaky Shaky",
 "mode": "Solo",
 "diff": "Easy",
@@ -4559,6 +5104,7 @@
 "a": "Daddy Yankee"
 },
 {
+"p": "Mi Mi Mi",
 "t": "Mi Mi Mi",
 "mode": "Duet",
 "diff": "Easy",
@@ -4569,6 +5115,7 @@
 "a": "SEREBRO"
 },
 {
+"p": "Where Are You Now?",
 "t": "Where Are You Now?",
 "mode": "Trio",
 "diff": "Medium",
@@ -4577,6 +5124,7 @@
 "a": "Lady Leshurr ft. Wiley"
 },
 {
+"p": "Bang Bang Bang",
 "t": "Bang Bang Bang",
 "mode": "Trio",
 "diff": "Hard",
@@ -4585,6 +5133,7 @@
 "a": "BIGBANG"
 },
 {
+"p": "Shinobi Cat",
 "t": "Shinobi Cat",
 "mode": "Solo",
 "diff": "Easy",
@@ -4593,6 +5142,7 @@
 "a": "Glorious Black Belts"
 },
 {
+"p": "Friendly Phantom",
 "t": "Friendly Phantom",
 "mode": "Duet",
 "diff": "Easy",
@@ -4601,6 +5151,7 @@
 "a": "Halloween Thrills"
 },
 {
+"p": "Work Work",
 "t": "Work Work",
 "mode": "Trio",
 "diff": "Medium",
@@ -4609,6 +5160,7 @@
 "a": "Britney Spears"
 },
 {
+"p": "Rhythm of the Night",
 "t": "Rhythm of the Night",
 "mode": "Solo",
 "diff": "Easy",
@@ -4617,6 +5169,7 @@
 "a": "Corona"
 },
 {
+"p": "Boogiesaurus",
 "t": "Boogiesaurus",
 "mode": "Solo",
 "diff": "Easy",
@@ -4625,6 +5178,7 @@
 "a": "A. Caveman and the Backseats"
 },
 {
+"p": "Monsters of Jazz",
 "t": "Monsters of Jazz",
 "mode": "Solo",
 "diff": "Easy",
@@ -4633,6 +5187,7 @@
 "a": "Groove Century"
 },
 {
+"p": "Mama Mia",
 "t": "Mama Mia",
 "mode": "Duet",
 "diff": "Easy",
@@ -4641,6 +5196,7 @@
 "a": "Mayra Verónica"
 },
 {
+"p": "Fire",
 "t": "Fire",
 "mode": "Duet",
 "diff": "Medium",
@@ -4649,6 +5205,7 @@
 "a": "LLP ft. Mike Diamondz"
 },
 {
+"p": "I’m Still Standing",
 "t": "I'm Still Standing",
 "mode": "Solo",
 "diff": "Easy",
@@ -4657,6 +5214,7 @@
 "a": "Elton John"
 },
 {
+"p": "Jingle Bells",
 "t": "Jingle Bells",
 "mode": "Duet",
 "diff": "Easy",
@@ -4665,6 +5223,7 @@
 "a": "Santa Clones"
 },
 {
+"p": "Ça Plane Pour Moi",
 "t": "Ça Plane Pour Moi",
 "mode": "Solo",
 "diff": "Medium",
@@ -4673,6 +5232,7 @@
 "a": "Plastic Bertrand"
 },
 {
+"p": "Irish Meadow Dance",
 "t": "Irish Meadow Dance",
 "mode": "Duet",
 "diff": "Medium",
@@ -4681,6 +5241,7 @@
 "a": "O'Callagan's Orchestra"
 },
 {
+"p": "Narco",
 "t": "Narco",
 "mode": "Solo",
 "diff": "Medium",
@@ -4689,6 +5250,7 @@
 "a": "Blasterjaxx & Timmy Trumpet"
 },
 {
+"p": "I Feel It Coming",
 "t": "I Feel It Coming",
 "mode": "Solo",
 "diff": "Easy",
@@ -4697,6 +5259,7 @@
 "a": "The Weeknd ft. Daft Punk"
 },
 {
+"p": "Bum Bum Tam Tam",
 "t": "Bum Bum Tam Tam",
 "mode": "Duet",
 "diff": "Medium",
@@ -4705,6 +5268,7 @@
 "a": "MC Fioti, Future, J Balvin, Stefflon Don, Juan Magan"
 },
 {
+"p": "Tales of the Desert",
 "t": "Tales of the Desert",
 "mode": "Solo",
 "diff": "Easy",
@@ -4713,6 +5277,7 @@
 "a": "Persian Nights"
 },
 {
+"p": "Cosmic Party",
 "t": "Cosmic Party",
 "mode": "Solo",
 "diff": "Medium",
@@ -4721,6 +5286,7 @@
 "a": "Equinox Stars"
 },
 {
+"p": "Adeyyo",
 "t": "Adeyyo",
 "mode": "Solo",
 "diff": "Easy",
@@ -4729,6 +5295,7 @@
 "a": "Ece Seçkin"
 },
 {
+"p": "Finesse (Remix)",
 "t": "Finesse (Remix)",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -4737,6 +5304,7 @@
 "a": "Bruno Mars ft. Cardi B"
 },
 {
+"p": "New Rules",
 "t": "New Rules",
 "mode": "Solo",
 "diff": "Easy",
@@ -4745,6 +5313,7 @@
 "a": "Dua Lipa"
 },
 {
+"p": "Havana",
 "t": "Havana",
 "mode": "Solo",
 "diff": "Easy",
@@ -4753,6 +5322,7 @@
 "a": "Camila Cabello"
 },
 {
+"p": "New Reality",
 "t": "New Reality",
 "mode": "Solo",
 "diff": "Hard",
@@ -4761,6 +5331,7 @@
 "a": "Gigi Rowe"
 },
 {
+"p": "New World",
 "t": "New World",
 "mode": "Solo",
 "diff": "Hard",
@@ -4769,6 +5340,7 @@
 "a": "Krewella, Yellow Claw ft. Vava"
 },
 {
+"p": "Mad Love",
 "t": "Mad Love",
 "mode": "Duet",
 "diff": "Medium",
@@ -4777,6 +5349,7 @@
 "a": "Sean Paul, David Guetta ft. Becky G"
 },
 {
+"p": "A Little Party Never Killed Nobody (All We Got)",
 "t": "A Little Party Never Killed Nobody (All We Got)",
 "mode": "Solo",
 "diff": "Easy",
@@ -4785,6 +5358,7 @@
 "a": "Fergie ft. Q-Tip, GoonRock"
 },
 {
+"p": "OMG",
 "t": "OMG",
 "mode": "Trio",
 "diff": "Hard",
@@ -4793,6 +5367,7 @@
 "a": "Arash ft. Snoop Dogg"
 },
 {
+"p": "Pac-Man",
 "t": "Pac-Man",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -4801,6 +5376,7 @@
 "a": "Toshio Kai"
 },
 {
+"p": "Water Me",
 "t": "Water Me",
 "mode": "Solo",
 "diff": "Easy",
@@ -4811,6 +5387,7 @@
 "a": "Lizzo"
 },
 {
+"p": "Not Your Ordinary",
 "t": "Not Your Ordinary",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -4819,6 +5396,7 @@
 "a": "Stella Mwangi"
 },
 {
+"p": "Sugar",
 "t": "Sugar",
 "mode": "Duet",
 "diff": "Easy",
@@ -4829,6 +5407,7 @@
 "a": "Maroon 5"
 },
 {
+"p": "Milosc W Zakopanem",
 "t": "Milosc W Zakopanem",
 "mode": "Solo",
 "diff": "Medium",
@@ -4837,6 +5416,7 @@
 "a": "Slawomir"
 },
 {
+"p": "Nice For What",
 "t": "Nice For What",
 "mode": "Solo",
 "diff": "Easy",
@@ -4847,6 +5427,7 @@
 "a": "Drake"
 },
 {
+"p": "Sweet Sensation",
 "t": "Sweet Sensation",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -4855,6 +5436,7 @@
 "a": "Flo Rida"
 },
 {
+"p": "Sweet Little Unforgettable Thing",
 "t": "Sweet Little Unforgettable Thing",
 "mode": "Solo",
 "diff": "Easy",
@@ -4863,6 +5445,7 @@
 "a": "Bea Miller"
 },
 {
+"p": "Un Poco Loco",
 "t": "Un Poco Loco",
 "mode": "Solo",
 "diff": "Easy",
@@ -4873,6 +5456,7 @@
 "a": "Gael García Bernal & Anthony Gonzalez"
 },
 {
+"p": "TOY",
 "t": "TOY",
 "mode": "Solo",
 "diff": "Medium",
@@ -4881,6 +5465,7 @@
 "a": "Netta"
 },
 {
+"p": "No Tears Left To Cry",
 "t": "No Tears Left To Cry",
 "mode": "Solo",
 "diff": "Easy",
@@ -4889,6 +5474,7 @@
 "a": "Ariana Grande"
 },
 {
+"p": "Familiar",
 "t": "Familiar",
 "mode": "Solo",
 "diff": "Easy",
@@ -4897,6 +5483,7 @@
 "a": "Liam Payne & J Balvin"
 },
 {
+"p": "One Kiss",
 "t": "One Kiss",
 "mode": "Solo",
 "diff": "Medium",
@@ -4905,6 +5492,7 @@
 "a": "Calvin Harris & Dua Lipa"
 },
 {
+"p": "Rave in the Grave",
 "t": "Rave in the Grave",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -4913,6 +5501,7 @@
 "a": "AronChupa ft. Little Sis Nora"
 },
 {
+"p": "Sangria Wine",
 "t": "Sangria Wine",
 "mode": "Solo",
 "diff": "Easy",
@@ -4921,6 +5510,7 @@
 "a": "Pharrell Williams x Camila Cabello"
 },
 {
+"p": "Calypso",
 "t": "Calypso",
 "mode": "Solo",
 "diff": "Easy",
@@ -4929,6 +5519,7 @@
 "a": "Luis Fonsi ft. Stefflon Don"
 },
 {
+"p": "Ddu-Du Ddu-Du",
 "t": "DDU-DU DDU-DU",
 "mode": "Dance Crew",
 "diff": "Hard",
@@ -4937,6 +5528,7 @@
 "a": "BLACKPINK"
 },
 {
+"p": "Obsesión",
 "t": "Obsesión",
 "mode": "Duet",
 "diff": "Medium",
@@ -4945,6 +5537,7 @@
 "a": "Aventura"
 },
 {
+"p": "Make Me Feel",
 "t": "Make Me Feel",
 "mode": "Solo",
 "diff": "Easy",
@@ -4955,6 +5548,7 @@
 "a": "Janelle Monáe"
 },
 {
+"p": "Hala Bel Khamis",
 "t": "Hala Bel Khamis",
 "mode": "Solo",
 "diff": "Easy",
@@ -4965,6 +5559,7 @@
 "a": "Maan Barghouth"
 },
 {
+"p": "On Ne Porte Pas De Sous-Vêtements",
 "t": "On Ne Porte Pas De Sous-Vêtements",
 "mode": "Duet",
 "diff": "Easy",
@@ -4975,6 +5570,7 @@
 "a": "McFly & Carlito"
 },
 {
+"p": "There Is Nothing Better In The World (Ничего на свете лучше нету)",
 "t": "There Is Nothing Better In The World (Ничего на свете лучше нету)",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -4985,6 +5581,7 @@
 "a": "Bremenskiye Muzykanty"
 },
 {
+"p": "Fire On The Dancefloor",
 "t": "Fire On The Dancefloor",
 "mode": "Solo",
 "diff": "Medium",
@@ -4995,6 +5592,7 @@
 ],
 "alts": [
 {
+"p": "Work Work/Extreme Version",
 "t": "Work Work",
 "mode": "Solo",
 "diff": "Extreme",
@@ -5003,6 +5601,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "Bum Bum Tam Tam/Mad Scientist Version",
 "t": "Bum Bum Tam Tam",
 "mode": "Duet",
 "diff": "Easy",
@@ -5011,6 +5610,7 @@
 "routine": "Mad Scientist Version"
 },
 {
+"p": "Mi Mi Mi/Sassy Version",
 "t": "Mi Mi Mi",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -5019,6 +5619,7 @@
 "routine": "Sassy Version"
 },
 {
+"p": "Finesse (Remix)/Extreme Version",
 "t": "Finesse (Remix)",
 "mode": "Solo",
 "diff": "Extreme",
@@ -5027,6 +5628,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "A Little Party Never Killed Nobody (All We Got)/Twenties Version",
 "t": "A Little Party Never Killed Nobody (All We Got)",
 "mode": "Trio",
 "diff": "Hard",
@@ -5035,6 +5637,7 @@
 "routine": "Twenties Version/Mobster Version"
 },
 {
+"p": "Water Me/Tennis Version",
 "t": "Water Me",
 "mode": "Duet",
 "diff": "Medium",
@@ -5043,6 +5646,7 @@
 "routine": "Tennis Version"
 },
 {
+"p": "OMG/Extreme Version",
 "t": "OMG",
 "mode": "Solo",
 "diff": "Extreme",
@@ -5051,6 +5655,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "Where Are You Now?/Hide-and-Seek Version",
 "t": "Where Are You Now?",
 "mode": "Duet",
 "diff": "Medium",
@@ -5059,6 +5664,7 @@
 "routine": "Hide-and-seek Version"
 },
 {
+"p": "Bang Bang Bang/Extreme Version",
 "t": "Bang Bang Bang",
 "mode": "Solo",
 "diff": "Extreme",
@@ -5067,6 +5673,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "New Rules/Extreme Version",
 "t": "New Rules",
 "mode": "Solo",
 "diff": "Extreme",
@@ -5075,6 +5682,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "Havana/Tango Version",
 "t": "Havana",
 "mode": "Duet",
 "diff": "Hard",
@@ -5083,6 +5691,7 @@
 "routine": "Tango Version"
 },
 {
+"p": "Mad Love/Extreme Version",
 "t": "Mad Love",
 "mode": "Solo",
 "diff": "Extreme",
@@ -5097,6 +5706,7 @@
 "jd20": {
 "songs": [
 {
+"p": "7 Rings",
 "t": "7 rings",
 "mode": "Trio",
 "diff": "Medium",
@@ -5105,6 +5715,7 @@
 "a": "Ariana Grande"
 },
 {
+"p": "Old Town Road (Remix)",
 "t": "Old Town Road (Remix)",
 "mode": "Solo",
 "diff": "Easy",
@@ -5115,6 +5726,7 @@
 "a": "Lil Nas X ft. Billy Ray Cyrus"
 },
 {
+"p": "Skibidi",
 "t": "Skibidi",
 "mode": "Duet",
 "diff": "Easy",
@@ -5123,6 +5735,7 @@
 "a": "Little Big"
 },
 {
+"p": "Ma Itù",
 "t": "MA ITŪ",
 "mode": "Solo",
 "diff": "Hard",
@@ -5131,6 +5744,7 @@
 "a": "Stella Mwangi"
 },
 {
+"p": "Con Calma",
 "t": "Con Calma",
 "mode": "Duet",
 "diff": "Medium",
@@ -5139,6 +5753,7 @@
 "a": "Daddy Yankee ft. Snow"
 },
 {
+"p": "Sushi",
 "t": "Sushi",
 "mode": "Solo",
 "diff": "Easy",
@@ -5147,6 +5762,7 @@
 "a": "Merk & Kremont"
 },
 {
+"p": "Kill This Love",
 "t": "Kill This Love",
 "mode": "Dance Crew",
 "diff": "Hard",
@@ -5155,6 +5771,7 @@
 "a": "BLACKPINK"
 },
 {
+"p": "Baby Shark",
 "t": "Baby Shark",
 "mode": "Duet",
 "diff": "Easy",
@@ -5165,6 +5782,7 @@
 "a": "Pinkfong"
 },
 {
+"p": "Taki Taki",
 "t": "Taki Taki",
 "mode": "Solo",
 "diff": "Medium",
@@ -5173,6 +5791,7 @@
 "a": "DJ Snake ft. Selena Gomez, Ozuna, Cardi B"
 },
 {
+"p": "Rain Over Me",
 "t": "Rain Over Me",
 "mode": "Solo",
 "diff": "Easy",
@@ -5181,6 +5800,7 @@
 "a": "Pitbull ft. Marc Anthony"
 },
 {
+"p": "Tel Aviv",
 "t": "Tel Aviv",
 "mode": "Trio",
 "diff": "Medium",
@@ -5191,6 +5811,7 @@
 "a": "Omer Adam ft. Arisa"
 },
 {
+"p": "Ugly Beauty",
 "t": "Ugly Beauty (​怪美的​)",
 "mode": "Trio",
 "diff": "Easy",
@@ -5199,6 +5820,7 @@
 "a": "Jolin Tsai"
 },
 {
+"p": "Bad Guy",
 "t": "bad guy",
 "mode": "Solo",
 "diff": "Easy",
@@ -5207,6 +5829,7 @@
 "a": "Billie Eilish"
 },
 {
+"p": "High Hopes",
 "t": "High Hopes",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -5215,6 +5838,7 @@
 "a": "Panic! At the Disco"
 },
 {
+"p": "Just An Illusion",
 "t": "Just An Illusion",
 "mode": "Duet",
 "diff": "Medium",
@@ -5223,6 +5847,7 @@
 "a": "Imagination"
 },
 {
+"p": "God Is a Woman",
 "t": "God Is A Woman",
 "mode": "Solo",
 "diff": "Easy",
@@ -5231,6 +5856,7 @@
 "a": "Ariana Grande"
 },
 {
+"p": "I Like It (Cardi B, Bad Bunny and J Balvin song)",
 "t": "I Like It",
 "mode": "Trio",
 "diff": "Medium",
@@ -5239,6 +5865,7 @@
 "a": "Cardi B, Bad Bunny & J Balvin"
 },
 {
+"p": "Vodovorot",
 "t": "Vodovorot",
 "mode": "Solo",
 "diff": "Hard",
@@ -5247,6 +5874,7 @@
 "a": "XS Project"
 },
 {
+"p": "I Am the Best",
 "t": "I Am the Best",
 "mode": "Trio",
 "diff": "Hard",
@@ -5255,6 +5883,7 @@
 "a": "2NE1"
 },
 {
+"p": "Fit But You Know It",
 "t": "Fit But You Know It",
 "mode": "Solo",
 "diff": "Easy",
@@ -5263,6 +5892,7 @@
 "a": "The Streets"
 },
 {
+"p": "Policeman",
 "t": "Policeman",
 "mode": "Trio",
 "diff": "Medium",
@@ -5271,6 +5901,7 @@
 "a": "Eva Simons ft. Konshens"
 },
 {
+"p": "Everybody (Backstreet’s Back)",
 "t": "Everybody (Backstreet's Back)",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -5279,6 +5910,7 @@
 "a": "Backstreet Boys"
 },
 {
+"p": "Bangarang",
 "t": "Bangarang",
 "mode": "Solo",
 "diff": "Medium",
@@ -5287,6 +5919,7 @@
 "a": "Skrillex ft. Sirah"
 },
 {
+"p": "Fancy (Twice song)",
 "t": "FANCY",
 "mode": "Trio",
 "diff": "Medium",
@@ -5295,6 +5928,7 @@
 "a": "TWICE"
 },
 {
+"p": "Soy Yo",
 "t": "Soy Yo",
 "mode": "Solo",
 "diff": "Medium",
@@ -5303,6 +5937,7 @@
 "a": "Bomba Estéreo"
 },
 {
+"p": "Le Bal Masqué",
 "t": "Le Bal Masqué",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -5311,6 +5946,7 @@
 "a": "La Compagnie Créole"
 },
 {
+"p": "The Time (Dirty Bit)",
 "t": "The Time (Dirty Bit)",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -5319,6 +5955,7 @@
 "a": "The Black Eyed Peas"
 },
 {
+"p": "My New Swag",
 "t": "My New Swag (我的新衣)",
 "mode": "Solo",
 "diff": "Hard",
@@ -5327,6 +5964,7 @@
 "a": "VAVA ft. Ty & Nina Wang"
 },
 {
+"p": "Infernal Galop (Can-Can)",
 "t": "Infernal Galop (Can-Can)",
 "mode": "Duet",
 "diff": "Medium",
@@ -5335,6 +5973,7 @@
 "a": "Jacques Offenbach"
 },
 {
+"p": "Con Altura",
 "t": "Con Altura",
 "mode": "Solo",
 "diff": "Medium",
@@ -5343,6 +5982,7 @@
 "a": "ROSALÍA & J Balvin ft. El Guincho"
 },
 {
+"p": "Stop Movin’",
 "t": "Stop Movin'",
 "mode": "Trio",
 "diff": "Medium",
@@ -5351,6 +5991,7 @@
 "a": "Royal Republic"
 },
 {
+"p": "Só Depois do Carnaval",
 "t": "Só Depois do Carnaval",
 "mode": "Solo",
 "diff": "Medium",
@@ -5359,6 +6000,7 @@
 "a": "Lexa"
 },
 {
+"p": "Talk",
 "t": "Talk",
 "mode": "Solo",
 "diff": "Easy",
@@ -5369,6 +6011,7 @@
 "a": "Khalid"
 },
 {
+"p": "Bad Boy",
 "t": "Bad Boy",
 "mode": "Duet",
 "diff": "Easy",
@@ -5377,6 +6020,7 @@
 "a": "Riton & Kah-Lo"
 },
 {
+"p": "Keep in Touch",
 "t": "Keep in Touch",
 "mode": "Solo",
 "diff": "Medium",
@@ -5385,6 +6029,7 @@
 "a": "JD McCrary"
 },
 {
+"p": "365",
 "t": "365",
 "mode": "Solo",
 "diff": "Easy",
@@ -5393,6 +6038,7 @@
 "a": "Zedd & Katy Perry"
 },
 {
+"p": "Get Busy",
 "t": "Get Busy",
 "mode": "Duet",
 "diff": "Medium",
@@ -5403,6 +6049,7 @@
 "a": "KOYOTIE"
 },
 {
+"p": "Bassa Sababa",
 "t": "Bassa Sababa",
 "mode": "Solo",
 "diff": "Easy",
@@ -5411,6 +6058,7 @@
 "a": "Netta"
 },
 {
+"p": "Fancy Footwork",
 "t": "Fancy Footwork",
 "mode": "Solo",
 "diff": "Hard",
@@ -5419,6 +6067,7 @@
 "a": "Chromeo"
 },
 {
+"p": "I Don’t Care",
 "t": "I Don't Care",
 "mode": "Solo",
 "diff": "Easy",
@@ -5427,6 +6076,7 @@
 "a": "Ed Sheeran & Justin Bieber"
 },
 {
+"p": "Freeze Please",
 "t": "Freeze Please",
 "mode": "Duet",
 "diff": "Easy",
@@ -5435,6 +6085,7 @@
 "a": "The Just Dance School"
 },
 {
+"p": "Happy Birthday",
 "t": "Happy Birthday",
 "mode": "Solo",
 "diff": "Easy",
@@ -5443,6 +6094,7 @@
 "a": "Top Culture"
 },
 {
+"p": "Jungle Dances",
 "t": "Jungle Dances",
 "mode": "Solo",
 "diff": "Easy",
@@ -5451,6 +6103,7 @@
 "a": "The Sunlight Shakers"
 },
 {
+"p": "Kitchen Kittens",
 "t": "Kitchen Kittens",
 "mode": "Solo",
 "diff": "Easy",
@@ -5459,6 +6112,7 @@
 "a": "Cooking Meow Meow"
 },
 {
+"p": "Magical Morning",
 "t": "Magical Morning",
 "mode": "Solo",
 "diff": "Easy",
@@ -5467,6 +6121,7 @@
 "a": "The Just Dance Orchestra"
 },
 {
+"p": "Mini Yo School",
 "t": "Mini Yo School",
 "mode": "Duet",
 "diff": "Easy",
@@ -5475,6 +6130,7 @@
 "a": "Dancing Bros."
 },
 {
+"p": "My Friend The Dragon",
 "t": "My Friend The Dragon",
 "mode": "Duet",
 "diff": "Easy",
@@ -5483,6 +6139,7 @@
 "a": "The Just Dance Orchestra"
 },
 {
+"p": "The Frog Concert",
 "t": "The Frog Concert",
 "mode": "Solo",
 "diff": "Easy",
@@ -5491,6 +6148,7 @@
 "a": "Groove Century"
 },
 {
+"p": "Always Look On The Bright Side Of Life",
 "t": "Always Look On The Bright Side Of Life",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -5501,6 +6159,7 @@
 "a": "Monty Python"
 },
 {
+"p": "Into the Unknown",
 "t": "Into the Unknown",
 "mode": "Solo",
 "diff": "Easy",
@@ -5512,6 +6171,7 @@
 "a": "Idina Menzel & AURORA"
 },
 {
+"p": "Let’s Groove",
 "t": "Let's Groove",
 "mode": "Trio",
 "diff": "Medium",
@@ -5523,6 +6183,7 @@
 "a": "Earth, Wind & Fire"
 },
 {
+"p": "Djadja",
 "t": "Djadja",
 "mode": "Solo",
 "diff": "Easy",
@@ -5533,6 +6194,7 @@
 "a": "Aya Nakamura"
 },
 {
+"p": "Spinning (Кружит)",
 "t": "Spinning (Кружит)",
 "mode": "Duet",
 "diff": "Medium",
@@ -5543,6 +6205,7 @@
 "a": "Monatik"
 },
 {
+"p": "10.000 luchtballonnen",
 "t": "10.000 Luchtballonen",
 "mode": "Trio",
 "diff": "Easy",
@@ -5553,6 +6216,7 @@
 "a": "K3"
 },
 {
+"p": "EZ Do Dance",
 "t": "EZ DO DANCE",
 "mode": "Duet",
 "diff": "Hard",
@@ -5563,6 +6227,7 @@
 "a": "TRF"
 },
 {
+"p": "Hot N Cold",
 "t": "Hot N Cold",
 "mode": "Solo",
 "diff": "Easy",
@@ -5571,6 +6236,7 @@
 "a": "Katy Perry"
 },
 {
+"p": "Rasputin",
 "t": "Rasputin",
 "mode": "Solo",
 "diff": "Medium",
@@ -5579,6 +6245,7 @@
 "a": "Boney M."
 },
 {
+"p": "California Gurls",
 "t": "California Gurls",
 "mode": "Solo",
 "diff": "Easy",
@@ -5587,6 +6254,7 @@
 "a": "Katy Perry ft. Snoop Dogg"
 },
 {
+"p": "You’re the First, the Last, My Everything",
 "t": "You're the First, the Last, My Everything",
 "mode": "Dance Crew",
 "diff": "Easy",
@@ -5595,6 +6263,7 @@
 "a": "Barry White"
 },
 {
+"p": "Starships",
 "t": "Starships",
 "mode": "Solo",
 "diff": "Medium",
@@ -5603,6 +6272,7 @@
 "a": "Nicki Minaj"
 },
 {
+"p": "Built For This",
 "t": "Built For This",
 "mode": "Solo",
 "diff": "Medium",
@@ -5611,6 +6281,7 @@
 "a": "Becky G"
 },
 {
+"p": "Chiwawa",
 "t": "Chiwawa",
 "mode": "Solo",
 "diff": "Medium",
@@ -5619,6 +6290,7 @@
 "a": "Wanko Ni Mero Mero"
 },
 {
+"p": "Lean On",
 "t": "Lean On",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -5627,6 +6299,7 @@
 "a": "Major Lazer ft. MØ & DJ Snake"
 },
 {
+"p": "Swish Swish",
 "t": "Swish Swish",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -5635,6 +6308,7 @@
 "a": "Katy Perry ft. Nicki Minaj"
 },
 {
+"p": "Bang Bang Bang",
 "t": "Bang Bang Bang",
 "mode": "Trio",
 "diff": "Hard",
@@ -5643,6 +6317,7 @@
 "a": "BIGBANG"
 },
 {
+"p": "High Hopes",
 "t": "High Hopes",
 "mode": "Dance Crew",
 "diff": "Medium",
@@ -5653,6 +6328,7 @@
 ],
 "alts": [
 {
+"p": "7 Rings/Extreme Version",
 "t": "7 rings",
 "mode": "Solo",
 "diff": "Extreme",
@@ -5661,6 +6337,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "Old Town Road (Remix)/Line Dance Version",
 "t": "Old Town Road (Remix)",
 "mode": "Trio",
 "diff": "Easy",
@@ -5669,6 +6346,7 @@
 "routine": "Line Dance Version"
 },
 {
+"p": "Sushi/Extreme Version",
 "t": "Sushi",
 "mode": "Solo",
 "diff": "Extreme",
@@ -5677,6 +6355,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "Kill This Love/Extreme Version",
 "t": "Kill This Love",
 "mode": "Solo",
 "diff": "Extreme",
@@ -5685,6 +6364,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "Taki Taki/Caveman Version",
 "t": "Taki Taki",
 "mode": "Duet",
 "diff": "Medium",
@@ -5693,6 +6373,7 @@
 "routine": "Caveman Version"
 },
 {
+"p": "Rain Over Me/Extreme Version",
 "t": "Rain Over Me",
 "mode": "Solo",
 "diff": "Extreme",
@@ -5701,6 +6382,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "God Is a Woman/Goddess Version",
 "t": "God Is a Woman",
 "mode": "Solo",
 "diff": "Medium",
@@ -5709,6 +6391,7 @@
 "routine": "Goddess Version"
 },
 {
+"p": "I Am the Best/Extreme Version",
 "t": "I Am the Best",
 "mode": "Solo",
 "diff": "Extreme",
@@ -5717,6 +6400,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "Bangarang/Extreme Version",
 "t": "Bangarang",
 "mode": "Solo",
 "diff": "Extreme",
@@ -5725,6 +6409,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "Soy Yo/Snake Version",
 "t": "Soy Yo",
 "mode": "Duet",
 "diff": "Medium",
@@ -5733,6 +6418,7 @@
 "routine": "Snake Version"
 },
 {
+"p": "The Time (Dirty Bit)/Extreme Version",
 "t": "The Time (Dirty Bit)",
 "mode": "Solo",
 "diff": "Extreme",
@@ -5741,6 +6427,7 @@
 "routine": "Extreme Version"
 },
 {
+"p": "Talk/Extreme Version",
 "t": "Talk",
 "mode": "Solo",
 "diff": "Extreme",
