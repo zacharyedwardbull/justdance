@@ -53,13 +53,14 @@ header p{margin:10px 0 22px;font-size:17px;max-width:40em}
 .g{display:inline-flex;flex-direction:column;align-items:flex-start;padding:5px 11px;border-radius:10px;font:600 14px/1.25 Fredoka,sans-serif;color:#fff;cursor:pointer;border:0}
 .g small{font:600 13px Nunito,sans-serif;opacity:.9}
 body.party .row{grid-template-columns:auto minmax(0,1fr) auto}
-.add{display:none}body.party .add{display:block}
+.add{display:none}body.party .add{display:grid}
 .pm{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:14px}
 #pmode{font:800 16px Nunito,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #fff;background:transparent;color:#fff;cursor:pointer}
 #pmode[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#1d0b2a}
 #phint{margin:0;font-weight:600;max-width:52ch}
 .pempty{background:#fff;border-radius:16px;padding:18px;font-weight:600;grid-column:1/-1}
-.add{width:44px;height:44px;border-radius:12px;border:2px solid var(--band);background:transparent;color:var(--ink);font:700 24px/1 Fredoka,sans-serif;cursor:pointer}
+.add{width:44px;height:44px;padding:0;border-radius:12px;border:2px solid var(--band);background:transparent;color:var(--ink);cursor:pointer;place-items:center}
+.add svg{width:20px;height:20px;display:block}
 .add[aria-pressed=true]{background:var(--band);color:#fff}
 @media(max-width:640px){body.party .row{grid-template-columns:auto minmax(0,1fr)}.games{grid-column:1/-1;justify-content:flex-start}}
 #party{background:var(--acc);color:#1d0b2a}
@@ -1383,6 +1384,8 @@ const DFS=[['any','Any'],['Easy','Easy'],['Medium','Medium'],['Hard','Hard'],['E
 const SHORT={'Solo':'Solo','Duet':'Duet','Trio':'Trio','Dance Crew':'Crew (4)'};
 let st={q:'',p:'all',pl:'any',df:'any',game:null};
 let queue=[],cleared=null,party=false;
+const svg=d=>`<svg viewBox="0 0 20 20" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const ICON_PLUS=svg('M10 3v14M3 10h14'),ICON_TICK=svg('M3.5 10.5l4.5 4.5 8.5-9');
 try{const v=JSON.parse(localStorage.getItem('jdq')||'[]');if(Array.isArray(v))queue=v.filter(k=>typeof k==='string')}catch(e){}
 const saveQ=()=>{try{localStorage.setItem('jdq',JSON.stringify(queue))}catch(_){}};
 try{const s=JSON.parse(localStorage.getItem('jdf')||'{}');if(s.p&&PLATS.some(x=>x[0]===s.p))st.p=s.p;if(s.pl&&PLS.some(x=>x[0]===s.pl))st.pl=s.pl;if(s.df&&DFS.some(x=>x[0]===s.df))st.df=s.df}catch(e){}
@@ -1403,7 +1406,7 @@ function render(){
     if(!gs.length)continue;
     gs=[...gs].sort((a,b)=>b.g.year-a.g.year);
     const inQ=queue.includes(s.k);
-    rows.push(`<div class="row"><button class="add" data-k="${s.k}" aria-pressed="${inQ}" aria-label="${inQ?'Remove':'Add'} ${esc(s.t)} ${inQ?'from':'to'} the party playlist">${inQ?'✓':'+'}</button><div><b><a href="songs/${s.u}/">${hl(s.t,terms)}</a></b><span class="ar">${hl(s.a,terms)}</span></div><div class="games">${gs.map(x=>`<button class="g" style="background:${x.g.c}" data-g="${x.g.id}" title="Show the ${esc(x.g.name)} tracklist">${esc(x.g.name)}${x.n||x.r?`<small>${esc([x.n,rlabel(x.r)].filter(Boolean).join(' · '))}</small>`:''}</button>`).join('')}</div></div>`);
+    rows.push(`<div class="row"><button class="add" data-k="${s.k}" aria-pressed="${inQ}" aria-label="${inQ?'Remove':'Add'} ${esc(s.t)} ${inQ?'from':'to'} the party playlist">${inQ?ICON_TICK:ICON_PLUS}</button><div><b><a href="songs/${s.u}/">${hl(s.t,terms)}</a></b><span class="ar">${hl(s.a,terms)}</span></div><div class="games">${gs.map(x=>`<button class="g" style="background:${x.g.c}" data-g="${x.g.id}" title="Show the ${esc(x.g.name)} tracklist">${esc(x.g.name)}${x.n||x.r?`<small>${esc([x.n,rlabel(x.r)].filter(Boolean).join(' · '))}</small>`:''}</button>`).join('')}</div></div>`);
   }
   const gm=st.game&&G.find(g=>g.id===st.game);
   const pl=st.p==='all'?'':` on ${PLATS.find(x=>x[0]===st.p)[1]}`;
