@@ -64,7 +64,9 @@ body.party .row{cursor:pointer}
 body.party .g{cursor:inherit}
 @media(max-width:640px){
   .fsel{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
-  .fsel select{min-width:0;width:100%;min-height:44px;font:700 16px Nunito,sans-serif;color:#1d0b2a;background:#fff;border:0;border-radius:12px;padding:0 12px}
+  .fsel select{-webkit-appearance:none;appearance:none;min-width:0;width:100%;min-height:48px;font:700 16px Nunito,sans-serif;color:#1d0b2a;border:3px solid transparent;border-radius:14px;padding:0 34px 0 15px;text-overflow:ellipsis;cursor:pointer;
+    background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%231d0b2a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center/12px 8px}
+  .fsel select:focus{outline:none;border-color:var(--acc)}
   #splat{grid-column:1/-1}
   #plats,#pls,#dfs{display:none!important}
   body.party:not(.unlocked) #splat{display:none}
@@ -1452,8 +1454,8 @@ function render(){
   list.innerHTML=rows.length?rows.join(''):party?`<div class="empty"><b>${terms.length?`“${esc(st.q.trim())}” isn't on any ${st.p==='all'?'':esc(PLATS.find(x=>x[0]===st.p)[1])+' '}disc`:'No songs match'}${filtering()?' with those filters':''}.</b><br>Try another song or artist${filtering()?', or set Players and Difficulty back to Any':''}.</div>`:filtering()?`<div class="empty"><b>No routine matches those filters${pl}.</b><br>Try setting Players or Difficulty back to Any. Player and difficulty details cover the Wii-era games (2009 to 2020), and a few songs have no difficulty rating.</div>`:`<div class="empty"><b>No Just Dance disc has that one${pl}.</b><br>Check the spelling, try the artist's name, or switch console to All. Just Dance Unlimited, which is no longer sold, isn't covered.</div>`;
 }
 function chips(id,list,cur){const box=$(id);box.querySelectorAll('.chip').forEach(c=>c.remove());box.insertAdjacentHTML('beforeend',list.map(([v,l])=>`<button class="chip" data-v="${v}" aria-pressed="${cur===v}">${l}</button>`).join(''))}
-function opts(id,list,cur,lab){const el=$(id);el.innerHTML=list.map(([v,l])=>`<option value="${v}"${cur===v?' selected':''}>${lab}: ${v==='all'?'All consoles':l}</option>`).join('')}
-function renderPlats(){chips('plats',PLATS,st.p);chips('pls',PLS,st.pl);chips('dfs',DFS,st.df);opts('splat',PLATS,st.p,'Console');opts('spl',PLS,st.pl,'Players');opts('sdf',DFS,st.df,'Difficulty')}
+function opts(id,list,cur,name){const el=$(id);el.innerHTML=list.map(([v,l])=>`<option value="${v}"${cur===v?' selected':''}>${v==='all'?'All consoles':v==='any'?'Any '+name:id==='splat'?'Console: '+l:l}</option>`).join('')}
+function renderPlats(){chips('plats',PLATS,st.p);chips('pls',PLS,st.pl);chips('dfs',DFS,st.df);opts('splat',PLATS,st.p,'');opts('spl',PLS,st.pl,'players');opts('sdf',DFS,st.df,'difficulty')}
 function renderTiles(){
   $('tiles').innerHTML=G.filter(g=>onPlat(g,st.p)).slice().reverse().map(g=>{const n=g.t.split('\n').filter(l=>{const m=l.match(/\[(.*)\]$/);return !hideFor(m?m[1]:'',st.p)}).length;return `<a class="tile" href="${g.s}/" style="background:${g.c}" data-g="${g.id}"><div><div class="yr">${g.year}</div><h3>${esc(g.name)}</h3></div><div class="n">${n} <small>songs</small></div><div class="pl">${esc(g.p.join(' · '))}</div></a>`}).join('');
 }
