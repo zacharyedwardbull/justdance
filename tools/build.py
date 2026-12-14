@@ -111,7 +111,7 @@ def jdp_note(up):
             f'which is no longer sold, and paid DLC aren\'t included.')
 
 FOOTER = """<footer class="band"><div class="wrap">
-Tracklists are each game's on-disc songs as listed on <a href="https://en.wikipedia.org/wiki/Just_Dance_(video_game_series)">Wikipedia's Just Dance game pages</a>, checked December 2026. {jdp}
+Tracklists are each game's on-disc songs as listed on <a href="https://en.wikipedia.org/wiki/Just_Dance_(video_game_series)">Wikipedia's Just Dance game pages</a>, or on the Just Dance Wiki for Best Of and Decades of Hits, checked December 2026. {jdp}
 <p>This is an unofficial fan site. It isn't affiliated with or endorsed by Ubisoft. Just Dance is a trademark of Ubisoft Entertainment, and song titles belong to their artists.</p>
 <nav class="all" aria-label="Song lists by game">{links}</nav>
 <nav class="all" aria-label="Song lists by players, difficulty and artist">{lists}</nav>
@@ -235,7 +235,7 @@ assert len(_aslugs) == len(set(_aslugs)), "artist slugs clash"
 # ---------- player modes and difficulty (data/modes.json, from tools/modes.py) ----------
 MODES_FILE = ROOT / "data" / "modes.json"
 wiki_modes = json.loads(MODES_FILE.read_text()) if MODES_FILE.exists() else {}
-PARTS = {"Solo": "Solo", "Duet": "Duet (2 parts)", "Trio": "Trio (3 parts)", "Dance Crew": "Dance Crew (4 parts)"}
+PARTS = {"Solo": "Solo", "Duet": "Duet (2 parts)", "Trio": "Trio (3 parts)", "Dance Crew": "Dance Crew (4 parts)", "Quintet": "Quintet (5 parts)"}
 routine_info = {}   # (game id, song key) -> {"mode", "diff", "alts": [{"routine", "mode", "diff"}]}
 mode_report = []
 for g in games:
@@ -344,7 +344,9 @@ for idx, g in enumerate(by_year):
     pl = join_list(plats(g))
     desc = (f"Every song on {g['name']} ({g['year']}): all {n} tracks with artists, how many players each "
             f"routine is for, difficulty, and which other Just Dance games have them. Released on {pl}.")
-    extra = " In Europe the Wii version was sold as Just Dance: Best Of." if g["id"] == "jdgh" else ""
+    extra = {"jdgh": " Europe's Wii got Just Dance: Best Of instead, a different disc with fewer songs.",
+             "jdbo": " It's the European Wii version of Just Dance: Greatest Hits, with fewer songs and a few that Greatest Hits doesn't have.",
+             "jddoh": " Its songs span the 1970s to the 2020s, and Wannabe has the series' first five-player routine."}.get(g["id"], "")
     rows = []
     for s in songs:
         others = [o for o, _ in records[key(s["t"], s["a"])]["in"] if o is not g]
@@ -370,7 +372,7 @@ for idx, g in enumerate(by_year):
 <header class="band"><div class="wrap">
 <a class="crumb" href="../">← Search all Just Dance songs</a>
 <h1>{e(g['name'])} song list</h1>
-<p>{e(g['name'])} came out in {g['year']} on {e(pl)}. It has {n} songs on the disc, listed below with the other Just Dance games, and Just Dance+, that also include each one.{e(extra)}</p>
+<p>{e(g['name'])} came out in {g['year']} on {e(pl)}. It has {n} songs on the disc, listed below with the other Just Dance games, Just Dance+ and Just Dance Now, that also include each one.{e(extra)}</p>
 <div class="chips">{''.join(f'<span>{e(p)}</span>' for p in plats(g))}</div>
 {search_form("../")}
 </div></header>
@@ -638,9 +640,9 @@ PARTY_TIP = ("Songs are grouped by game, newest first, so you can see which disc
              "Use the finder's party mode to plan a whole night with as few disc swaps as possible.")
 routine_page("songs-for-4-players", "Just Dance songs for 4 players: {n} songs with a Dance Crew routine",
     "Just Dance songs for 4 players",
-    lambda n, gn: f"Every Dance Crew routine, where four dancers each have their own part: {n} songs across {gn} games, Just Dance+ and Just Dance Now. {PARTY_TIP}",
-    lambda n, gn: f"All {n} Just Dance songs with a 4-player Dance Crew routine, grouped by game from Just Dance 2 to the 2026 Edition, Just Dance+ and Just Dance Now, with difficulty for each.",
-    lambda m, d: m == "Dance Crew")
+    lambda n, gn: f"Every Dance Crew routine, where four dancers each have their own part: {n} songs across {gn} games, Just Dance+ and Just Dance Now. Five-part routines are included too, since four people can dance them. {PARTY_TIP}",
+    lambda n, gn: f"All {n} Just Dance songs with a 4-player Dance Crew routine, grouped by game from Just Dance 2 to Decades of Hits, Just Dance+ and Just Dance Now, with difficulty for each.",
+    lambda m, d: m in ("Dance Crew", "Quintet"))
 routine_page("duet-songs", "Just Dance duets: {n} songs with a 2-player routine",
     "Just Dance duets",
     lambda n, gn: f"Every duet routine, where two dancers each have their own part: {n} songs across {gn} games, Just Dance+ and Just Dance Now. {PARTY_TIP}",

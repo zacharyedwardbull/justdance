@@ -70,7 +70,7 @@ def parse(wikitext):
             row = songs.get(k) or {
                 "t": title, "a": artist, "from": game_name(cell("g")), "added": "",
                 "y": int(year.group()) if year else None,
-                "mode": mode if mode in ("Solo", "Duet", "Trio", "Dance Crew") else "",
+                "mode": mode if mode in ("Solo", "Duet", "Trio", "Dance Crew", "Quintet") else "",
                 "diff": diff if diff in ("Easy", "Medium", "Hard", "Extreme") else "",
                 "pack": "SP" in tags}
             if added:

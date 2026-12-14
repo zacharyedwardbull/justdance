@@ -18,6 +18,7 @@ PAGES = {  # our game id -> wiki page
     "jd18": "Just Dance 2018", "jd19": "Just Dance 2019", "jd20": "Just Dance 2020",
     "jd21": "Just Dance 2021", "jd22": "Just Dance 2022", "jd23": "Just Dance 2023 Edition",
     "jd24": "Just Dance 2024 Edition", "jd25": "Just Dance 2025 Edition", "jd26": "Just Dance 2026 Edition",
+    "jdbo": "Just Dance: Best Of", "jddoh": "Just Dance: Decades of Hits",
 }
 # sections to skip inside "Track List": not on the disc, or not the base game
 SKIP = re.compile(r"Removed|Kids|Ubisoft Connect|Downloadable|DLC|Unlimited|Scrapped|Reveal|Video|Mashup|Party Master", re.I)
@@ -25,7 +26,7 @@ SKIP = re.compile(r"Removed|Kids|Ubisoft Connect|Downloadable|DLC|Unlimited|Scra
 NOT_ON_WII_DISC = {"DLC", "XDLC", "JDU", "WU", "S", "S-JDU", "I", "PS3", "RD", "R", "X360", "XO"}
 DIFF = {"1": "Easy", "2": "Medium", "3": "Hard", "4": "Extreme", "Hardest": "Extreme"}
 EFFORT = {"1": "Chill", "2": "Moderate", "3": "Intense"}
-MODES = {"Quartet": "Dance Crew", "Quatuor": "Dance Crew"}
+MODES = {"Quartet": "Dance Crew", "Quatuor": "Dance Crew", "Quintet": "Quintet"}
 
 def fetch_one(page):
     url = ("https://justdance.fandom.com/api.php?action=parse&format=json&formatversion=2&redirects=1"
@@ -142,7 +143,7 @@ def parse(wikitext, gid):
                     mode = MODES.get(mode, mode)
                     if get("mode").startswith("Dance Crew"):
                         mode = "Dance Crew"
-                    if mode not in ("Solo", "Duet", "Trio", "Dance Crew"):
+                    if mode not in ("Solo", "Duet", "Trio", "Dance Crew", "Quintet"):
                         mode = ""             # Kinect-only modes and the like
                     diff, effort = (re.split(r"[\s\[(]", get(k).strip("#° "))[0] for k in ("diff", "effort"))
                     link = re.search(r"\[\[(?!File:)([^|\]]+)", cells[ci["t"]])

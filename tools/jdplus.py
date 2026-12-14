@@ -80,7 +80,7 @@ def parse(wikitext):
         year = re.search(r"\d{4}", clean(cells[2]))
         rows.append({"t": title, "a": artist, "from": game_name(cells[7]), "added": clean(cells[8]),
                      "y": int(year.group()) if year else None,
-                     "mode": mode if mode in ("Solo", "Duet", "Trio", "Dance Crew") else "",
+                     "mode": mode if mode in ("Solo", "Duet", "Trio", "Dance Crew", "Quintet") else "",
                      "diff": diff if diff in ("Easy", "Medium", "Hard", "Extreme") else ""})
     return rows, (cap.group(1), int(cap.group(2))) if cap else (None, None)
 
