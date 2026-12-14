@@ -197,10 +197,18 @@ def any_match(s):
             best, best_ratio = k, ratio
     return best
 
+def plus_title_match(s):
+    """The two subscription lists sometimes credit different artists for the same
+    non-disc song (Alphabet Song: The Just Dance Kids / Traditional). Match an exact
+    title against Just Dance+ songs that are on no disc, only when there's one candidate."""
+    hits = [k for k, r in records.items()
+            if r["plus"] and not r["in"] and not r["now"] and tkey(r["t"]) == tkey(s["t"])]
+    return hits[0] if len(hits) == 1 else None
+
 for s in jdn["songs"]:
     k = key(s["t"], s["a"])
     if k not in records:
-        k = disc_match(s) or any_match(s) or k
+        k = disc_match(s) or any_match(s) or plus_title_match(s) or k
     s["canon"] = (records[k]["t"], records[k]["a"]) if k in records else (s["t"], s["a"])
     if k not in records:
         records[k] = {"t": s["t"], "a": s["a"], "slug": song_slug(s["t"], s["a"]), "in": [], "plus": None, "now": None}
@@ -768,4 +776,12 @@ if now_ours:
 (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
 for name, hit, total, missed in mode_report:
     print(f"Modes: {name}: {hit}/{total}" + (f"  (no wiki row: {', '.join(missed)})" if missed else ""))
+# Remove pages for songs that no longer exist (renamed, merged or dropped from a list),
+# so stale copies don't stay online. Only folders holding nothing but our index.html.
+live_slugs = {r["slug"] for r in records.values()}
+for d in sorted((ROOT / "songs").iterdir()):
+    if d.is_dir() and d.name not in live_slugs and [f.name for f in d.iterdir()] == ["index.html"]:
+        (d / "index.html").unlink()
+        d.rmdir()
+        print(f"removed old song page: songs/{d.name}/")
 print(f"Built {len(games)} game pages and {len(records)} song pages; sitemap has {len(urls)} URLs")
