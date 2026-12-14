@@ -80,11 +80,34 @@ body.party .g{cursor:inherit}
   body.party header .deco,body.party header h1,body.party header .wrap>p,body.party .pm{display:none}
   body.party #plock{margin-top:8px;gap:6px}
   body.party #plock>span{display:none}
-  body.party #plock .chip{min-height:36px;padding:4px 12px;font-size:14px}
+  body.party #plock .chip,body.party #owns .chip{min-height:36px;padding:4px 12px;font-size:14px}
+  #owns{margin-top:10px}
+  body.party #owns{margin-top:6px;gap:6px}
+  body.party #owns b{font-size:16px}
+  body.party #ownbox{max-height:62vh;overflow:auto}
   body.party #pexit{display:inline-block;margin-left:auto}
   html{scroll-padding-top:190px}
 }
-#plock b{font:600 18px Fredoka,sans-serif;margin-right:4px}
+#plock b,#owns b{font:600 18px Fredoka,sans-serif;margin-right:4px}
+#ownbox{margin-top:12px;padding:14px 16px;border-radius:16px;background:rgba(0,0,0,.18)}
+#ownbox p{margin:0 0 10px;font-weight:600}
+#ownlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:4px 14px}
+#ownlist label{display:flex;align-items:center;gap:10px;min-height:40px;font-weight:700;cursor:pointer}
+#ownlist input{width:22px;height:22px;accent-color:var(--acc);flex:none}
+#ownlist small{font-weight:600;opacity:.8}
+.obtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.more{margin:14px 0 0;color:var(--soft);font-weight:600}
+.linkb{margin-top:10px;font:700 15px Nunito,sans-serif;min-height:44px;padding:8px 14px;border-radius:12px;border:2px solid var(--band);background:transparent;color:var(--ink);cursor:pointer}
+.more button{font:700 15px Nunito,sans-serif;background:none;border:0;padding:0;color:var(--ink);text-decoration:underline;cursor:pointer}
+@media(max-width:640px){
+  #owns>span{min-width:0}
+  #ownbox{padding:12px}
+  #ownbox p{font-size:15px}
+  #ownlist{grid-template-columns:1fr 1fr;gap:0 10px}
+  #ownlist label{min-height:38px;gap:8px;font-size:14px;line-height:1.2}
+  #ownlist input{width:20px;height:20px}
+  #ownlist small{display:none}
+}
 .pm{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:14px}
 #pmode{font:800 16px Nunito,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #fff;background:transparent;color:#fff;cursor:pointer}
 #pmode[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#1d0b2a}
@@ -154,10 +177,16 @@ footer a{color:inherit}
     <div class="fsel" id="fsel"><select id="splat" aria-label="My console"></select><select id="spl" aria-label="Players"></select><select id="sdf" aria-label="Difficulty"></select></div>
     <div class="chips" id="plats" role="group" aria-label="Filter by console"><span>My console:</span></div>
     <div class="chips" id="plock" hidden><span>My console:</span><b id="plockname"></b><button id="pchange" type="button" class="chip">Change</button><button id="pexit" type="button" class="chip">Exit party</button></div>
+    <div class="chips" id="owns" hidden><span>My discs:</span><b id="ownname"></b><button id="ownbtn" type="button" class="chip" aria-expanded="false" aria-controls="ownbox">Change</button></div>
+    <div id="ownbox" hidden role="group" aria-labelledby="ownhead">
+      <p id="ownhead">Tick the <b id="ownplat"></b> discs you have. Songs on other discs are hidden, and party plans only use these. Saved on this device.</p>
+      <div id="ownlist"></div>
+      <div class="obtns"><button id="ownall" type="button" class="chip">Select all</button><button id="ownnone" type="button" class="chip">Untick all</button><button id="owndone" type="button" class="chip" aria-pressed="true">Done</button></div>
+    </div>
     <div class="chips" id="pls" role="group" aria-label="Filter by players"><span>Players:</span></div>
     <div class="chips" id="dfs" role="group" aria-label="Filter by difficulty"><span>Difficulty:</span></div>
     <div class="pm"><button id="pmode" type="button" aria-pressed="false">🎉 Plan a party</button>
-      <p id="phint" hidden>Tap <b>+</b> on the songs you want. We'll group them by disc so you swap as little as possible. Set <b>My console</b> first.</p></div>
+      <p id="phint" hidden>Tap <b>+</b> on the songs you want. We'll group them by disc so you swap as little as possible. Set <b>My console</b> and <b>My discs</b> first.</p></div>
   </div>
 </header>
 
@@ -1845,6 +1874,7 @@ const PRX={Wii:/\bWii\b(?! U)/,'Wii U':/Wii U/,Switch:/Switch/,PS3:/PS3/,PS4:/PS
 const hideFor=(n,p)=>{if(p==='all'||!n)return false;if(p==='Wii'&&/not on Wii\b|China only/.test(n))return true;if(/ only\b/.test(n)&&/PS\d|Xbox|Switch|Wii/.test(n))return !PRX[p].test(n);return false};
 const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const join=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
 const lead=a=>fold(a).split(/ featuring | feat\. | and | vs\. |, | & /)[0].replace(/^the /,'').trim();
 const key=(t,a)=>fold(t).replace(/\(.*?\)/g,'').replace(/[^a-z0-9]/g,'')+'|'+lead(a).replace(/[^a-z0-9]/g,'');
 const slug=x=>fold(x).replace(/\$/g,'s').replace(/ł/g,'l').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
@@ -1865,6 +1895,26 @@ try{const v=JSON.parse(localStorage.getItem('jdq')||'[]');if(Array.isArray(v))qu
 const saveQ=()=>{try{localStorage.setItem('jdq',JSON.stringify(queue))}catch(_){}};
 try{const s=JSON.parse(localStorage.getItem('jdf')||'{}');if(s.p&&PLATS.some(x=>x[0]===s.p))st.p=s.p;if(s.pl&&PLS.some(x=>x[0]===s.pl))st.pl=s.pl;if(s.df&&DFS.some(x=>x[0]===s.df))st.df=s.df}catch(e){}
 const save=()=>{try{localStorage.setItem('jdf',JSON.stringify({p:st.p,pl:st.pl,df:st.df}))}catch(_){}};
+// ---------- My discs: per console, remembered on this device; no entry = owns them all ----------
+let owned={};
+try{const v=JSON.parse(localStorage.getItem('jdown')||'{}');for(const [p,ids] of Object.entries(v))if(PLATS.some(x=>x[0]===p)&&Array.isArray(ids))owned[p]=ids.filter(id=>G.some(g=>g.id===id))}catch(e){}
+const saveOwned=()=>{try{localStorage.setItem('jdown',JSON.stringify(owned))}catch(_){}};
+const ownable=p=>G.filter(g=>g.id!=='jdnow'&&onPlat(g,p)).slice().reverse();
+const ownSet=()=>st.p==='all'||st.p==='Just Dance Now'?null:owned[st.p]||null;
+const owns=g=>{const o=ownSet();return !o||o.includes(g.id)};
+const gname=g=>g.id==='jdplus'?'Just Dance+ subscription':g.name;
+function renderOwn(){
+  const show=st.p!=='all'&&st.p!=='Just Dance Now',o=ownSet(),n=show?ownable(st.p).length:0;
+  $('owns').hidden=!show;if(!show)$('ownbox').hidden=true;
+  $('ownname').textContent=o?`${o.length} of ${n}`:`All ${n}`;
+  $('ownbtn').setAttribute('aria-expanded',!$('ownbox').hidden);
+}
+function openOwn(){
+  const pn=PLATS.find(x=>x[0]===st.p)[1];$('ownplat').textContent=pn;
+  $('ownlist').innerHTML=ownable(st.p).map(g=>`<label><input type="checkbox" value="${g.id}"${owns(g)?' checked':''}> <span>${esc(gname(g))} <small>${g.id==='jdplus'?'':g.year}</small></span></label>`).join('');
+  $('ownbox').hidden=false;renderOwn();$('ownlist').querySelector('input')?.focus();
+}
+function setOwned(ids){const all=ownable(st.p).map(g=>g.id);if(all.every(id=>ids.includes(id)))delete owned[st.p];else owned[st.p]=all.filter(id=>ids.includes(id));saveOwned();render()}
 const filtering=()=>st.pl!=='any'||st.df!=='any';
 const fits=x=>{const rs=x.m?[[x.m[0],x.m[1],'']].concat(x.m.slice(2)):[];if(!filtering())return {...x,r:rs[0]};const r=rs.find(r=>(st.pl==='any'||r[0]===st.pl||(st.pl==='Dance Crew'&&r[0]==='Quintet'))&&(st.df==='any'||r[1]===st.df));return r?{...x,r}:null};
 const rlabel=r=>r?`${r[2]?r[2]+': ':''}${SHORT[r[0]]||r[0]}${r[1]?' · '+r[1]:''}`:'';
@@ -1873,23 +1923,30 @@ const q=$('q'),list=$('list'),count=$('count'),clear=$('clear');
 function hl(s,terms){let h=esc(s);if(!terms.length)return h;const f=fold(s);const marks=[];for(const t of terms){let i=f.indexOf(t);while(i>-1){marks.push([i,i+t.length]);i=f.indexOf(t,i+t.length)}}if(!marks.length)return h;marks.sort((a,b)=>a[0]-b[0]);let out='',p=0;for(const[a,b]of marks){if(a<p)continue;out+=esc(s.slice(p,a))+'<mark>'+esc(s.slice(a,b))+'</mark>';p=b}return out+esc(s.slice(p))}
 function render(){
   const terms=fold(st.q).split(/\s+/).filter(Boolean);
-  const rows=[];
+  const rows=[],hid=[];
+  renderOwn();
   for(const s of all){
     if(terms.length&&!terms.every(t=>s.f.includes(t)))continue;
-    let gs=s.gs.filter(x=>onPlat(x.g,st.p)&&!hideFor(x.n,st.p)).map(fits).filter(Boolean);
-    if(st.game){if(!gs.some(x=>x.g.id===st.game))continue}
-    if(!gs.length)continue;
+    const pf=s.gs.filter(x=>onPlat(x.g,st.p)&&!hideFor(x.n,st.p)).map(fits).filter(Boolean);
+    if(st.game){if(!pf.some(x=>x.g.id===st.game))continue}
+    let gs=st.game?pf:pf.filter(x=>owns(x.g));
+    if(!gs.length){if(pf.length)hid.push({s,pf});continue}
     gs=[...gs].sort((a,b)=>b.g.year-a.g.year);
     const inQ=queue.includes(s.k);
     rows.push(`<div class="row"><button class="add" data-k="${s.k}" aria-pressed="${inQ}" aria-label="${inQ?'Remove':'Add'} ${esc(s.t)} ${inQ?'from':'to'} the party playlist">${inQ?ICON_TICK:ICON_PLUS}</button><div><b><a href="songs/${s.u}/">${hl(s.t,terms)}</a></b><span class="ar">${hl(s.a,terms)}</span></div><div class="games">${gs.map(x=>`<button class="g" style="background:${x.g.c}" data-g="${x.g.id}" title="Show the ${esc(x.g.name)} tracklist">${esc(x.g.name)}${x.n||x.r?`<small>${esc([x.n,rlabel(x.r)].filter(Boolean).join(' · '))}</small>`:''}</button>`).join('')}</div></div>`);
   }
   const gm=st.game&&G.find(g=>g.id===st.game);
-  const pl=st.p==='all'?'':` on ${PLATS.find(x=>x[0]===st.p)[1]}`;
+  const pl=st.p==='all'?'':` on ${ownSet()?'your ':''}${PLATS.find(x=>x[0]===st.p)[1]}${ownSet()?' discs':''}`;
   const ns=(rows.length===1?'1 song':`${rows.length} songs`)+(filtering()?` with a ${[st.pl!=='any'?PLS.find(x=>x[0]===st.pl)[1].toLowerCase():'',st.df!=='any'?st.df.toLowerCase():''].filter(Boolean).join(', ')} routine`:'');
   count.textContent=gm?`${ns} in ${gm.name} (${gm.year}, ${gm.p.join(', ')})`:`${ns}${pl}${terms.length?' matching “'+st.q.trim()+'”':''}`;
   clear.hidden=!gm;
   renderParty();
+  const hidNames=x=>join([...new Set(x.pf.map(y=>gname(y.g)))]);
+  const ownMsg=!hid.length||st.game?'':rows.length?`<p class="more">${hid.length} more ${hid.length===1?'song':'songs'} on ${PLATS.find(x=>x[0]===st.p)[1]} discs you don't own. <button type="button" data-own>Change My discs</button></p>`
+    :`<div class="empty"><b>${hid.length===1?`${esc(hid[0].s.t)} is on ${esc(hidNames(hid[0]))}, which isn't ticked in My discs.`:`${hid.length} matching songs are on discs you don't own.`}</b><br><button type="button" class="linkb" data-own>Change My discs</button></div>`;
+  if(!rows.length&&ownMsg){list.innerHTML=ownMsg;return}
   list.innerHTML=rows.length?rows.join(''):party?`<div class="empty"><b>${terms.length?`“${esc(st.q.trim())}” isn't on any ${st.p==='all'?'':esc(PLATS.find(x=>x[0]===st.p)[1])+' '}disc`:'No songs match'}${filtering()?' with those filters':''}.</b><br>Try another song or artist${filtering()?', or set Players and Difficulty back to Any':''}.</div>`:filtering()?`<div class="empty"><b>No routine matches those filters${pl}.</b><br>Try setting Players or Difficulty back to Any. A few songs have no player or difficulty rating.</div>`:`<div class="empty"><b>No Just Dance disc has that one${pl}.</b><br>Check the spelling, try the artist's name, or switch console to All. Just Dance Unlimited, which is no longer sold, isn't covered.</div>`;
+  if(ownMsg)list.insertAdjacentHTML('beforeend',ownMsg);
 }
 function chips(id,list,cur){const box=$(id);box.querySelectorAll('.chip').forEach(c=>c.remove());box.insertAdjacentHTML('beforeend',list.map(([v,l])=>`<button class="chip" data-v="${v}" aria-pressed="${cur===v}">${l}</button>`).join(''))}
 function opts(id,list,cur,name){const el=$(id);el.innerHTML=list.map(([v,l])=>`<option value="${v}"${cur===v?' selected':''}>${v==='all'?'All consoles':v==='any'?'Any '+name:id==='splat'?'Console: '+l:l}</option>`).join('')}
@@ -1899,8 +1956,8 @@ function renderTiles(){
 }
 function pickGame(id){st.game=id;st.q=st.game?'':st.q;q.value=st.q;render();document.querySelector('main').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});location.hash=id?id:'';}
 q.addEventListener('input',()=>{st.q=q.value;st.game=null;render()});
-for(const [id,f] of [['plats','p'],['pls','pl'],['dfs','df']])$(id).addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;st[f]=b.dataset.v;if(f==='p')unlocked=false;save();renderPlats();renderTiles();render()});
-for(const [id,f] of [['splat','p'],['spl','pl'],['sdf','df']])$(id).addEventListener('change',e=>{st[f]=e.target.value;if(f==='p')unlocked=false;save();renderPlats();renderTiles();render()});
+for(const [id,f] of [['plats','p'],['pls','pl'],['dfs','df']])$(id).addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;st[f]=b.dataset.v;if(f==='p'){unlocked=false;$('ownbox').hidden=true}save();renderPlats();renderTiles();render()});
+for(const [id,f] of [['splat','p'],['spl','pl'],['sdf','df']])$(id).addEventListener('change',e=>{st[f]=e.target.value;if(f==='p'){unlocked=false;$('ownbox').hidden=true}save();renderPlats();renderTiles();render()});
 list.addEventListener('click',e=>{
   if(party){const row=e.target.closest('.row');if(!row)return;e.preventDefault();toggleQ(row.querySelector('.add').dataset.k,true);return}
   const a=e.target.closest('.add');if(a){toggleQ(a.dataset.k);return}const b=e.target.closest('.g');if(b)pickGame(b.dataset.g)});
@@ -1914,7 +1971,7 @@ try{const u=new URLSearchParams(location.search).get('q');if(u){q.value=u;st.q=u
 // ---------- party playlist: fewest discs, fewest swaps ----------
 function toggleQ(k,say){const had=queue.includes(k);if(say){const s=songs.get(k),n=queue.length+(had?-1:1);toast(had?`Removed ${s.t}`:`Added ${s.t} ✓ · ${n} ${n===1?'song':'songs'}`)}queue=had?queue.filter(x=>x!==k):[...queue,k];played=played.filter(x=>queue.includes(x));cleared=null;saveQ();savePlayed();render()}
 function togglePlayed(k){played=played.includes(k)?played.filter(x=>x!==k):[...played,k];savePlayed();renderParty()}
-const discsFor=s=>[...new Set(s.gs.filter(x=>x.g.id!=='jdplus'&&(x.g.id!=='jdnow'||st.p==='Just Dance Now')&&onPlat(x.g,st.p)&&!hideFor(x.n,st.p)).map(x=>x.g.id))];
+const discsFor=s=>[...new Set(s.gs.filter(x=>x.g.id!=='jdplus'&&(x.g.id!=='jdnow'||st.p==='Just Dance Now')&&onPlat(x.g,st.p)&&!hideFor(x.n,st.p)&&owns(x.g)).map(x=>x.g.id))];
 function* combos(arr,n,start=0,pick=[]){if(pick.length===n){yield pick;return}for(let i=start;i<=arr.length-(n-pick.length);i++)yield* combos(arr,n,i+1,[...pick,arr[i]])}
 function plan(){
   const items=queue.map(k=>songs.get(k)).filter(Boolean).map((s,i)=>({s,i,c:discsFor(s)}));
@@ -1960,13 +2017,19 @@ function renderParty(){
   const li=(x,gid)=>{const p=isP(x);return `<li class="${p?'played':''}"><span>${esc(x.s.t)}<small>${esc([x.s.a,gid?routineFor(x.s,gid):''].filter(Boolean).join(' · '))}</small></span><span class="acts">${gid?`<button type="button" class="pl" data-pl="${x.s.k}" aria-pressed="${p}" aria-label="${p?'Mark '+esc(x.s.t)+' as not played':'Mark '+esc(x.s.t)+' as played'}">${p?'Played ✓':'Played?'}</button>`:''}<button type="button" class="rm" data-rm="${x.s.k}" aria-label="Remove ${esc(x.s.t)}">${ICON_X}</button></span></li>`};
   $('plan').innerHTML=[...todo,...done].map((gr,i)=>`<div class="disc${gr.done?' done':''}"><h3 style="background:${gr.g.c}"><small>${gr.done?'Done':gr.g.id==='jdnow'?'In the app, no discs':`Disc ${i+1}${i?' (swap)':''}`}</small>${esc(gr.g.name)}</h3><ol>${gr.items.map(x=>li(x,gr.g.id)).join('')}</ol></div>`).join('')
     +(!n?`<div class="pempty">No songs yet. Search above and tap <b>+</b> on each song you want to dance to. Your list is saved on this device, so you can plan ahead.</div>`:'')
-    +(none.length?`<div class="disc none"><h3><small>Can't play${esc(pl)}</small>Not on a disc</h3><ol>${none.map(x=>li(x,'')).join('')}</ol></div>`:'');
+    +(none.length?`<div class="disc none"><h3><small>Can't play${esc(pl)}</small>${ownSet()?'Not on your discs':'Not on a disc'}</h3><ol>${none.map(x=>li(x,'')).join('')}</ol></div>`:'');
   bar.hidden=!n;
   bar.textContent=np?`Party playlist · ${left} to go · ${pls(todo.length,'disc')}`:`Party playlist · ${pls(n,'song')} · ${pls(d,'disc')}`;
 }
 $('pmode').addEventListener('click',()=>{party=!party;try{localStorage.setItem('jdpm',party?'1':'')}catch(_){}render();if(party)$('phint').focus?.()});
 $('plan').addEventListener('click',e=>{const p=e.target.closest('[data-pl]');if(p){togglePlayed(p.dataset.pl);return}const b=e.target.closest('[data-rm]');if(b)toggleQ(b.dataset.rm)});
 $('pexit').addEventListener('click',()=>$('pmode').click());
+$('ownbtn').addEventListener('click',()=>{if($('ownbox').hidden)openOwn();else{$('ownbox').hidden=true;renderOwn()}});
+$('ownlist').addEventListener('change',()=>setOwned([...$('ownlist').querySelectorAll('input:checked')].map(i=>i.value)));
+$('ownall').addEventListener('click',()=>{$('ownlist').querySelectorAll('input').forEach(i=>i.checked=true);setOwned(ownable(st.p).map(g=>g.id))});
+$('ownnone').addEventListener('click',()=>{$('ownlist').querySelectorAll('input').forEach(i=>i.checked=false);setOwned([])});
+$('owndone').addEventListener('click',()=>{$('ownbox').hidden=true;renderOwn();$('ownbtn').focus()});
+document.addEventListener('click',e=>{if(e.target.closest('[data-own]')){if($('ownbox').hidden)openOwn();$('owns').scrollIntoView({block:'center',behavior:'smooth'})}});
 $('pchange').addEventListener('click',()=>{unlocked=true;renderParty();if(matchMedia('(max-width:640px)').matches){$('splat').focus();return}$('plats').querySelector('.chip[aria-pressed=true]')?.focus()});
 $('pclear').addEventListener('click',()=>{if(cleared){queue=cleared.q;played=cleared.p;cleared=null}else{cleared={q:queue,p:played};queue=[];played=[]}saveQ();savePlayed();render()});
 $('pcopy').addEventListener('click',async()=>{const {used,none}=plan();const txt=used.map((gr,i)=>`Disc ${i+1}: ${gr.g.name}\n`+gr.items.filter(x=>!played.includes(x.s.k)).map((x,j)=>`  ${j+1}. ${x.s.t} (${x.s.a})${routineFor(x.s,gr.g.id)?' - '+routineFor(x.s,gr.g.id):''}`).join('\n')).join('\n\n')+(none.length?`\n\nNot on a disc: ${none.map(x=>x.s.t).join(', ')}`:'');const b=$('pcopy');try{await navigator.clipboard.writeText(txt);b.textContent='Copied'}catch(_){b.textContent='Copy failed'}setTimeout(()=>b.textContent='Copy plan',1800)});
