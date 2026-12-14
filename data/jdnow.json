@@ -1,0 +1,3638 @@
+{
+"source": "https://justdance.fandom.com/wiki/Just_Dance_Now",
+"revid": 1773055,
+"stated": 372,
+"checked": "2026-12-14",
+"songs": [
+{
+"t": "Baby Girl",
+"a": "LT and Rican",
+"from": "Just Dance 2",
+"added": "July 10, 2014",
+"y": 2009,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Dagomba",
+"a": "Sorcerer",
+"from": "Just Dance 2",
+"added": "July 10, 2014",
+"y": 2010,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Professor Pumplestickle",
+"a": "Nick Phoenix and Thomas J. Bergersen",
+"from": "Just Dance 2",
+"added": "July 10, 2014",
+"y": 2009,
+"mode": "Duet",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Boom",
+"a": "MC Mágico & Alex Wilson",
+"from": "Just Dance 3",
+"added": "July 10, 2014",
+"y": 2006,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Hit 'Em Up Style (Oops!)",
+"a": "Blu Cantrell",
+"from": "Just Dance 4",
+"added": "July 10, 2014",
+"y": 2001,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Istanbul (Not Constantinople)",
+"a": "They Might Be Giants",
+"from": "Just Dance 4",
+"added": "July 10, 2014",
+"y": 1990,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "We No Speak Americano",
+"a": "Yolanda Be Cool and DCUP",
+"from": "Just Dance 4",
+"added": "July 10, 2014",
+"y": 2010,
+"mode": "Solo",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Aquarius/Let the Sunshine In",
+"a": "The 5th Dimension",
+"from": "Just Dance 2014",
+"added": "July 10, 2014",
+"y": 1969,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Feel So Right",
+"a": "Imposs featuring Konshens",
+"from": "Just Dance 2014",
+"added": "July 10, 2014",
+"y": 2013,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Flashdance... What A Feeling",
+"a": "Irene Cara",
+"from": "Just Dance 2014",
+"added": "July 10, 2014",
+"y": 1983,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Isidora",
+"a": "Bog Bog Orkestar",
+"from": "Just Dance 2014",
+"added": "July 10, 2014",
+"y": 2013,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Just Dance",
+"a": "Lady Gaga featuring Colby O'Donis",
+"from": "Just Dance 2014",
+"added": "July 10, 2014",
+"y": 2008,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Miss Understood",
+"a": "Sammie",
+"from": "Just Dance 2014",
+"added": "July 10, 2014",
+"y": 2013,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Sexy And I Know It",
+"a": "LMFAO",
+"from": "Just Dance 2014 (DLC)",
+"added": "November 22, 2025",
+"y": 2011,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Applause",
+"a": "Lady Gaga",
+"from": "Just Dance 2014",
+"added": "November 22, 2025",
+"y": 2013,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "I Will Survive",
+"a": "Gloria Gaynor",
+"from": "Just Dance 2014",
+"added": "November 22, 2025",
+"y": 1978,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Big Girl (You Are Beautiful)",
+"a": "MIKA",
+"from": "Just Dance 2",
+"added": "November 22, 2025",
+"y": 2007,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Jai Ho! (You Are My Destiny)",
+"a": "A.R. Rahman featuring The Pussycat Dolls and Nicole Scherzinger",
+"from": "Just Dance 2",
+"added": "November 22, 2025",
+"y": 2009,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Crucified",
+"a": "Army of Lovers",
+"from": "Just Dance 4",
+"added": "November 22, 2025",
+"y": 1991,
+"mode": "Dance Crew",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Mr. Saxobeat",
+"a": "Alexandra Stan",
+"from": "Just Dance 4",
+"added": "September 25, 2014",
+"y": 2011,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "The Final Countdown",
+"a": "Europe",
+"from": "Just Dance 4",
+"added": "September 25, 2014",
+"y": 1986,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Want U Back",
+"a": "Cher Lloyd featuring Astro",
+"from": "Just Dance 4",
+"added": "September 25, 2014",
+"y": 2012,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Love You Like A Love Song",
+"a": "Selena Gomez and The Scene",
+"from": "Just Dance 4",
+"added": "May 7, 2025",
+"y": 2011,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+"a": "ABBA",
+"from": "Just Dance 2014",
+"added": "November 22, 2025",
+"y": 1979,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Idealistic",
+"a": "Digitalism",
+"from": "Just Dance 2",
+"added": "November 22, 2025",
+"y": 2005,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Lollipop",
+"a": "MIKA",
+"from": "Just Dance 3",
+"added": "November 22, 2025",
+"y": 2007,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Spectronizer",
+"a": "Sentai Express",
+"from": "Just Dance 3",
+"added": "October 8, 2014",
+"y": 2011,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Katti Kalandal",
+"a": "Bollywood",
+"from": "Just Dance 2",
+"added": "October 24, 2014",
+"y": 2004,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Monster Mash",
+"a": "Boris Pickett & The Crypt-Kickers",
+"from": "Just Dance 2",
+"added": "October 30, 2014",
+"y": 1962,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "This is Halloween",
+"a": "Danny Elfman",
+"from": "Just Dance 3",
+"added": "October 30, 2014",
+"y": 1993,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Roar",
+"a": "Katy Perry",
+"from": "Just Dance 2014",
+"added": "October 22, 2015",
+"y": 2013,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Don't You Worry Child",
+"a": "Swedish House Mafia featuring John Martin",
+"from": "Just Dance 2014",
+"added": "November 22, 2025",
+"y": 2013,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Land Of 1000 Dances",
+"a": "Wilson Pickett",
+"from": "Just Dance 3",
+"added": "November 7, 2014",
+"y": 1966,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "That's the Way (I Like It)",
+"a": "KC and the Sunshine Band",
+"from": "Just Dance",
+"added": "November 14, 2014",
+"y": 1975,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "You Can't Hurry Love",
+"a": "The Supremes",
+"from": "Just Dance 2",
+"added": "November 27, 2014",
+"y": 1966,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "You Make Me Feel...",
+"a": "Cobra Starship featuring Sabi",
+"from": "Just Dance 4",
+"added": "November 27, 2014",
+"y": 2011,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Crazy Christmas",
+"a": "Santa Clones",
+"from": "Just Dance 2",
+"added": "December 19, 2014",
+"y": 2010,
+"mode": "Solo",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Hey Ya!",
+"a": "Outkast",
+"from": "Just Dance 2",
+"added": "December 19, 2014",
+"y": 2003,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "I Want You Back",
+"a": "The Jackson 5",
+"from": "Just Dance 2",
+"added": "December 24, 2014",
+"y": 1969,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Beauty And A Beat",
+"a": "Justin Bieber featuring Nicki Minaj",
+"from": "Just Dance 4",
+"added": "November 22, 2025",
+"y": 2011,
+"mode": "Solo",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "C'mon",
+"a": "Ke$ha",
+"from": "Just Dance 2014",
+"added": "November 22, 2025",
+"y": 2012,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Rasputin",
+"a": "Boney M.",
+"from": "Just Dance 2",
+"added": "January 30, 2015",
+"y": 1978,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Hungarian Dance No. 5",
+"a": "The Just Dance Classical Orchestra",
+"from": "Just Dance 3",
+"added": "February 6, 2015",
+"y": 1869,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Heart of Glass",
+"a": "Blondie",
+"from": "Just Dance",
+"added": "February 13, 2015",
+"y": 1979,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Girlfriend",
+"a": "Avril Lavigne",
+"from": "Just Dance 2",
+"added": "November 22, 2025",
+"y": 2007,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Moskau",
+"a": "Dschinghis Khan",
+"from": "Just Dance 2014",
+"added": "February 26, 2015",
+"y": 1979,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Moves Like Jagger",
+"a": "Maroon 5 featuring Christina Aguilera",
+"from": "Just Dance 4",
+"added": "November 22, 2025",
+"y": 2011,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Primadonna",
+"a": "Marina and the Diamonds",
+"from": "Just Dance 4",
+"added": "March 6, 2015",
+"y": 2012,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Hot Stuff",
+"a": "Donna Summer",
+"from": "Just Dance 2",
+"added": "March 13, 2015",
+"y": 1979,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "We R Who We R",
+"a": "Ke$ha",
+"from": "Just Dance 4",
+"added": "March 13, 2015",
+"y": 2011,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "U Can't Touch This",
+"a": "MC Hammer",
+"from": "Just Dance",
+"added": "March 20, 2015",
+"y": 1990,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Don't Worry Be Happy",
+"a": "Bobby McFerrin",
+"from": "Just Dance 2015",
+"added": "November 22, 2025",
+"y": 1988,
+"mode": "Trio",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Safe And Sound",
+"a": "Capital Cities",
+"from": "Just Dance 2014",
+"added": "March 27, 2015",
+"y": 2011,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Who Let the Dogs Out?",
+"a": "Baha Men",
+"from": "Just Dance",
+"added": "April 3, 2015",
+"y": 2000,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "I Get Around",
+"a": "The Beach Boys",
+"from": "Just Dance",
+"added": "November 22, 2025",
+"y": 1964,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Break Free",
+"a": "Ariana Grande featuring Zedd",
+"from": "Just Dance 2015 (DLC)",
+"added": "November 22, 2025",
+"y": 2014,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Heavy Cross",
+"a": "Gossip",
+"from": "Just Dance 4",
+"added": "April 30, 2015",
+"y": 2009,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Epic Sirtaki",
+"a": "The Bouzouki's",
+"from": "Just Dance 2015",
+"added": "April 30, 2015",
+"y": 2014,
+"mode": "Trio",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Maps",
+"a": "Maroon 5",
+"from": "Just Dance 2015",
+"added": "November 22, 2025",
+"y": 2014,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Nine in the Afternoon",
+"a": "Panic! At the Disco",
+"from": "Just Dance 2",
+"added": "May 29, 2015",
+"y": 2008,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Bad Romance",
+"a": "Lady Gaga",
+"from": "Just Dance 2015",
+"added": "May 29, 2015",
+"y": 2009,
+"mode": "Trio",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Oops!... I Did It Again",
+"a": "Britney Spears",
+"from": "Just Dance 4",
+"added": "November 22, 2025",
+"y": 2000,
+"mode": "Dance Crew",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Somethin' Stupid",
+"a": "Robbie Williams and Nicole Kidman",
+"from": "Just Dance 3",
+"added": "June 12, 2015",
+"y": 2001,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Move Your Feet",
+"a": "Junior Senior",
+"from": "Just Dance 2",
+"added": "June 19, 2015",
+"y": 2002,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Built For This",
+"a": "Becky G",
+"from": "Just Dance 2015",
+"added": "June 19, 2015",
+"y": 2014,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Boogie Wonderland",
+"a": "Earth, Wind and Fire featuring The Emotions",
+"from": "Just Dance 3",
+"added": "June 26, 2015",
+"y": 1979,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Crazy Little Thing Called Love",
+"a": "Queen",
+"from": "Just Dance 3",
+"added": "July 17, 2015",
+"y": 1979,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Funkytown",
+"a": "Lipps Inc.",
+"from": "Just Dance 2",
+"added": "July 26, 2015",
+"y": 1979,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Rock n' Roll (Will Take You to the Mountain)",
+"a": "Skrillex",
+"from": "Just Dance 4",
+"added": "August 7, 2015",
+"y": 2010,
+"mode": "Solo",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Rock N Roll",
+"a": "Avril Lavigne",
+"from": "Just Dance 2014",
+"added": "November 22, 2025",
+"y": 2013,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Oath",
+"a": "Cher Lloyd featuring Becky G",
+"from": "Just Dance 4",
+"added": "September 4, 2015",
+"y": 2012,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Hot N Cold",
+"a": "Katy Perry",
+"from": "Just Dance",
+"added": "October 22, 2015",
+"y": 2008,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "E.T.",
+"a": "Katy Perry",
+"from": "Just Dance 3",
+"added": "October 22, 2015",
+"y": 2010,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Birthday",
+"a": "Katy Perry",
+"from": "Just Dance 2015",
+"added": "October 22, 2015",
+"y": 2014,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Firework",
+"a": "Katy Perry",
+"from": "Just Dance 2",
+"added": "October 22, 2015",
+"y": 2010,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "I Kissed a Girl",
+"a": "Katy Perry",
+"from": "Just Dance 2014",
+"added": "October 22, 2015",
+"y": 2008,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Part of Me",
+"a": "Katy Perry",
+"from": "Just Dance 4",
+"added": "October 22, 2015",
+"y": 2012,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Animals",
+"a": "Martin Garrix",
+"from": "Just Dance 2016",
+"added": "November 22, 2025",
+"y": 2013,
+"mode": "Duet",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Born This Way",
+"a": "Lady Gaga",
+"from": "Just Dance 2016",
+"added": "November 22, 2025",
+"y": 2011,
+"mode": "Trio",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Circus",
+"a": "Britney Spears",
+"from": "Just Dance 2016",
+"added": "November 22, 2025",
+"y": 2008,
+"mode": "Dance Crew",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Cool For The Summer",
+"a": "Demi Lovato",
+"from": "Just Dance 2016",
+"added": "November 22, 2025",
+"y": 2015,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Copacabana",
+"a": "Barry Manilow",
+"from": "Just Dance 2016",
+"added": "November 22, 2025",
+"y": 1978,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "These Boots Are Made For Walking",
+"a": "Nancy Sinatra",
+"from": "Just Dance 2016",
+"added": "November 22, 2025",
+"y": 1966,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Want To Want Me",
+"a": "Jason Derulo",
+"from": "Just Dance 2016",
+"added": "November 22, 2025",
+"y": 2015,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "When The Rain Begins To Fall",
+"a": "Jermaine Jackson and Pia Zadora",
+"from": "Just Dance 2016",
+"added": "November 22, 2025",
+"y": 1984,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Balkan Blast Remix",
+"a": "Angry Birds",
+"from": "Just Dance 2016",
+"added": "October 22, 2015",
+"y": 2015,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Boys (Summertime Love)",
+"a": "The Lemon Cubes",
+"from": "Just Dance 2016",
+"added": "October 22, 2015",
+"y": 2015,
+"mode": "Trio",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Chiwawa",
+"a": "Wanko Ni Mero Mero",
+"from": "Just Dance 2016",
+"added": "October 22, 2015",
+"y": 2015,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "I'm An Albatraoz",
+"a": "AronChupa",
+"from": "Just Dance 2016",
+"added": "October 22, 2015",
+"y": 2014,
+"mode": "Solo",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Irish Meadow Dance",
+"a": "O'Callaghan's Orchestra",
+"from": "Just Dance 2016",
+"added": "March 13, 2019",
+"y": 2015,
+"mode": "Dance Crew",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Kool Kontact",
+"a": "Glorious Black Belts",
+"from": "Just Dance 2016",
+"added": "October 22, 2015",
+"y": 2015,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Rabiosa",
+"a": "Shakira featuring El Cata",
+"from": "Just Dance 2016",
+"added": "October 22, 2015",
+"y": 2010,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Stadium Flow",
+"a": "Imposs",
+"from": "Just Dance 2016",
+"added": "October 22, 2015",
+"y": 2015,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "This Is How We Do",
+"a": "Katy Perry",
+"from": "Just Dance 2016",
+"added": "October 22, 2015",
+"y": 2014,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Under the Sea",
+"a": "Samuel E. Wright",
+"from": "Just Dance 2016",
+"added": "October 22, 2015",
+"y": 1989,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "William Tell Overture",
+"a": "Rossini",
+"from": "Just Dance 2016",
+"added": "October 22, 2015",
+"y": 1829,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "You Never Can Tell",
+"a": "Chuck Berry",
+"from": "Just Dance 2016",
+"added": "October 22, 2015",
+"y": 1963,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "You're The One That I Want",
+"a": "John Travolta & Olivia Newton-John",
+"from": "Just Dance 2016",
+"added": "October 22, 2015",
+"y": 1978,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Prince Ali",
+"a": "Robin Williams",
+"from": "Just Dance 2014",
+"added": "December 10, 2015",
+"y": 1992,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Let It Go",
+"a": "Idina Menzel",
+"from": "Just Dance 2015",
+"added": "December 10, 2015",
+"y": 2014,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "XMas Tree",
+"a": "Bollywood Santa",
+"from": "Just Dance 2015",
+"added": "December 10, 2015",
+"y": 2014,
+"mode": "Duet",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Better When I'm Dancin'",
+"a": "Meghan Trainor",
+"from": "Just Dance Unlimited",
+"added": "December 10, 2015",
+"y": 2015,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Cheerleader (Felix Jaehn Remix)",
+"a": "OMI",
+"from": "Just Dance Unlimited",
+"added": "December 10, 2015",
+"y": 2015,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Airplanes",
+"a": "B.o.B. featuring Hayley Williams of Paramore",
+"from": "Just Dance 3",
+"added": "November 22, 2025",
+"y": 2010,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Shut Up and Dance",
+"a": "Walk The Moon",
+"from": "Just Dance Unlimited",
+"added": "January 29, 2016",
+"y": 2015,
+"mode": "Duet",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Maneater",
+"a": "Nelly Furtado",
+"from": "Just Dance 4",
+"added": "February 5, 2016",
+"y": 2006,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Le Freak",
+"a": "Chic",
+"from": "Just Dance",
+"added": "March 31, 2016",
+"y": 1978,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Promiscuous",
+"a": "Nelly Furtado featuring Timbaland",
+"from": "Just Dance 3",
+"added": "November 22, 2025",
+"y": 2006,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "It's Raining Men",
+"a": "The Weather Girls",
+"from": "Just Dance 2",
+"added": "April 28, 2016",
+"y": 1983,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Summer",
+"a": "Calvin Harris",
+"from": "Just Dance 2015",
+"added": "April 28, 2016",
+"y": 2014,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Am I Wrong",
+"a": "Nico & Vinz",
+"from": "Just Dance Unlimited",
+"added": "April 28, 2016",
+"y": 2014,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Acceptable in the 80s",
+"a": "Calvin Harris",
+"from": "Just Dance",
+"added": "June 30, 2016",
+"y": 2007,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Take Me Out",
+"a": "Franz Ferdinand",
+"from": "Just Dance 2",
+"added": "November 22, 2025",
+"y": 2004,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Cheap Thrills",
+"a": "Sia featuring Sean Paul",
+"from": "Just Dance 2017",
+"added": "June 29, 2017",
+"y": 2016,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Dragostea Din Tei",
+"a": "O-Zone",
+"from": "Just Dance 2017",
+"added": "October 13, 2016",
+"y": 2003,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Don't Stop Me Now",
+"a": "Queen",
+"from": "Just Dance 2017",
+"added": "February 16, 2017",
+"y": 1979,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "What Is Love",
+"a": "Haddaway",
+"from": "Just Dance 2017",
+"added": "October 27, 2016",
+"y": 1993,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Alphabet Song",
+"a": "Traditional",
+"from": "Just Dance Kids",
+"added": "May 15, 2023",
+"y": 1835,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "I Like to Move It",
+"a": "Reel 2 Real featuring The Mad Stuntman",
+"from": "Just Dance Kids 2014",
+"added": "December 1, 2016",
+"y": 1993,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "The Greatest",
+"a": "Sia",
+"from": "Just Dance Unlimited",
+"added": "December 1, 2016",
+"y": 2016,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Run The Night",
+"a": "Gigi Rowe",
+"from": "Just Dance 2017",
+"added": "December 28, 2016",
+"y": 2016,
+"mode": "Solo",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "September",
+"a": "Earth, Wind and Fire",
+"from": "Just Dance 2017",
+"added": "April 27, 2017",
+"y": 1978,
+"mode": "Trio",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Watch Me (Whip/Nae Nae)",
+"a": "Silentó",
+"from": "Just Dance 2017",
+"added": "February 16, 2017",
+"y": 2015,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Macarena",
+"a": "Los Del Rio",
+"from": "Just Dance 2015",
+"added": "April 27, 2017",
+"y": 1995,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Don't Worry",
+"a": "Madcon featuring Ray Dalton",
+"from": "Just Dance Unlimited",
+"added": "February 2, 2017",
+"y": 2015,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "All About That Bass",
+"a": "Meghan Trainor",
+"from": "Just Dance 2016",
+"added": "February 16, 2017",
+"y": 2014,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Carnaval Boom",
+"a": "Latino Sunset",
+"from": "Just Dance 2017",
+"added": "February 16, 2017",
+"y": 2016,
+"mode": "Solo",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Tico-Tico no Fubá",
+"a": "Zequinha de Abreu",
+"from": "Just Dance 2017",
+"added": "February 16, 2017",
+"y": 1917,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Me Too",
+"a": "Meghan Trainor",
+"from": "Just Dance Unlimited",
+"added": "November 22, 2025",
+"y": 2016,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Cake By The Ocean",
+"a": "DNCE",
+"from": "Just Dance 2017",
+"added": "November 22, 2025",
+"y": 2015,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Ghost In The Keys",
+"a": "Halloween Thrills",
+"from": "Just Dance 2017",
+"added": "April 27, 2017",
+"y": 2016,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "La Bicicleta",
+"a": "Carlos Vives & Shakira",
+"from": "Just Dance 2017",
+"added": "April 27, 2017",
+"y": 2016,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Leila",
+"a": "Cheb Salama",
+"from": "Just Dance 2017",
+"added": "April 27, 2017",
+"y": 2016,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Oishii Oishii",
+"a": "Wanko Ni Mero Mero",
+"from": "Just Dance 2017",
+"added": "April 27, 2017",
+"y": 2016,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "RADICAL",
+"a": "Dyro & Dannic",
+"from": "Just Dance 2017",
+"added": "April 27, 2017",
+"y": 2014,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Te Dominar",
+"a": "Daya Luz",
+"from": "Just Dance 2017",
+"added": "April 27, 2017",
+"y": 2016,
+"mode": "Trio",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Ona Tańczy Dla Mnie",
+"a": "Weekend",
+"from": "Just Dance Unlimited",
+"added": "June 14, 2017",
+"y": 2012,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Into You",
+"a": "Ariana Grande",
+"from": "Just Dance 2017",
+"added": "November 22, 2025",
+"y": 2016,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Last Christmas",
+"a": "Wham!",
+"from": "Just Dance 2017",
+"added": "June 22, 2017",
+"y": 1986,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Little Swing",
+"a": "AronChupa featuring Little Sis Nora",
+"from": "Just Dance 2017",
+"added": "June 22, 2017",
+"y": 2016,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Bonbon",
+"a": "Era Istrefi",
+"from": "Just Dance 2017",
+"added": "August 31, 2017",
+"y": 2016,
+"mode": "Solo",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Cola Song",
+"a": "INNA featuring J Balvin",
+"from": "Just Dance 2017",
+"added": "November 22, 2025",
+"y": 2014,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Despacito",
+"a": "Luis Fonsi featuring Daddy Yankee",
+"from": "Just Dance 2018",
+"added": "February 8, 2018",
+"y": 2017,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "How Far I'll Go",
+"a": "Auli'i Cravalho",
+"from": "Just Dance 2018",
+"added": "May 24, 2018",
+"y": 2016,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Make It Jingle",
+"a": "Big Freedia",
+"from": "Just Dance 2018",
+"added": "February 15, 2018",
+"y": 2016,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Another One Bites the Dust",
+"a": "Queen",
+"from": "Just Dance 2018",
+"added": "February 15, 2018",
+"y": 1980,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Happy Farm",
+"a": "Groove Century",
+"from": "Just Dance 2018",
+"added": "February 21, 2018",
+"y": 2016,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Side to Side",
+"a": "Ariana Grande featuring Nicki Minaj",
+"from": "Just Dance 2018",
+"added": "November 22, 2025",
+"y": 2016,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Sugar Dance",
+"a": "The Just Dance Band",
+"from": "Just Dance 2018",
+"added": "March 8, 2018",
+"y": 2017,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Fernando",
+"a": "ABBA",
+"from": "ABBA: You Can Dance",
+"added": "November 22, 2025",
+"y": 1974,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Honey, Honey",
+"a": "ABBA",
+"from": "ABBA: You Can Dance",
+"added": "November 22, 2025",
+"y": 1974,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Lay All Your Love On Me",
+"a": "ABBA",
+"from": "ABBA: You Can Dance",
+"added": "November 22, 2025",
+"y": 1981,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Super Trouper",
+"a": "ABBA",
+"from": "ABBA: You Can Dance",
+"added": "November 22, 2025",
+"y": 1980,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "The Winner Takes It All",
+"a": "ABBA",
+"from": "ABBA: You Can Dance",
+"added": "November 22, 2025",
+"y": 1980,
+"mode": "Solo",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Waterloo",
+"a": "ABBA",
+"from": "ABBA: You Can Dance",
+"added": "November 22, 2025",
+"y": 1974,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Fearless Pirate",
+"a": "Mac MC Culloch, Bonny Sartin, & Peter Shutler",
+"from": "Just Dance 2018",
+"added": "March 29, 2018",
+"y": 2003,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Got That",
+"a": "Gigi Rowe",
+"from": "Just Dance 2018",
+"added": "April 12, 2018",
+"y": 2017,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Accidentally in Love",
+"a": "Counting Crows",
+"from": "Just Dance Kids 2",
+"added": "November 22, 2025",
+"y": 2004,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Amazing Girl",
+"a": "Nathaniel Cooper & Lee Gordon",
+"from": "Just Dance 2018",
+"added": "April 19, 2018",
+"y": 2017,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Blue (Da Ba Dee)",
+"a": "Eiffel 65",
+"from": "Just Dance 2018",
+"added": "April 19, 2018",
+"y": 1998,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Dancing Queen",
+"a": "ABBA",
+"from": "ABBA: You Can Dance",
+"added": "November 22, 2025",
+"y": 1976,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Bad Liar",
+"a": "Selena Gomez",
+"from": "Just Dance 2018",
+"added": "November 22, 2025",
+"y": 2016,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Sayonara",
+"a": "Wanko Ni Mero Mero",
+"from": "Just Dance 2018",
+"added": "May 17, 2018",
+"y": 2017,
+"mode": "Solo",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Beep Beep I'm A Sheep",
+"a": "LilDeuceDeuce ft.BlackGryph0n & TomSka",
+"from": "Just Dance 2018",
+"added": "May 24, 2018",
+"y": 2017,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Slumber Party",
+"a": "Britney Spears featuring Tinashe",
+"from": "Just Dance 2018",
+"added": "June 13, 2018",
+"y": 2016,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "You Spin Me Round (Like a Record)",
+"a": "Dead or Alive",
+"from": "Just Dance 2015",
+"added": "July 5, 2018",
+"y": 1985,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Daddy Cool",
+"a": "Boney M.",
+"from": "Just Dance 2018",
+"added": "July 11, 2018",
+"y": 1976,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Funky Robot",
+"a": "Tom Haines & Christophe Branch",
+"from": "Just Dance 2018",
+"added": "July 18, 2018",
+"y": 2017,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "That's Not My Name",
+"a": "The Ting Tings",
+"from": "Just Dance 2",
+"added": "July 25, 2018",
+"y": 2008,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "I've Been Working on The Railroad",
+"a": "Traditional",
+"from": "Just Dance Kids",
+"added": "August 1, 2018",
+"y": 1894,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Dame Tu Cosita",
+"a": "El Chombo featuring Cutty Ranks",
+"from": "Just Dance Unlimited",
+"added": "August 1, 2018",
+"y": 2018,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Mamma Mia",
+"a": "ABBA",
+"from": "ABBA: You Can Dance",
+"added": "November 22, 2025",
+"y": 1975,
+"mode": "Dance Crew",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "SOS",
+"a": "ABBA",
+"from": "ABBA: You Can Dance",
+"added": "November 22, 2025",
+"y": 1975,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Take a Chance on Me",
+"a": "ABBA",
+"from": "ABBA: You Can Dance",
+"added": "November 22, 2025",
+"y": 1978,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Voulez-Vous",
+"a": "ABBA",
+"from": "ABBA: You Can Dance",
+"added": "November 22, 2025",
+"y": 1979,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "24K Magic",
+"a": "Bruno Mars",
+"from": "Just Dance 2018",
+"added": "November 22, 2025",
+"y": 2016,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Diggy",
+"a": "Spencer Ludwig",
+"from": "Just Dance 2018",
+"added": "August 22, 2018",
+"y": 2016,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Tumbum",
+"a": "Yemi Alade",
+"from": "Just Dance 2018",
+"added": "August 29, 2018",
+"y": 2016,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Automaton",
+"a": "Jamiroquai",
+"from": "Just Dance 2018",
+"added": "September 5, 2018",
+"y": 2017,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "All You Gotta Do",
+"a": "The Just Dance Band",
+"from": "Just Dance 2018",
+"added": "September 12, 2018",
+"y": 2017,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Keep on Moving",
+"a": "Michelle Delamor",
+"from": "Just Dance 2018",
+"added": "September 12, 2018",
+"y": 2017,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Kissing Strangers",
+"a": "DNCE featuring Nicki Minaj",
+"from": "Just Dance 2018",
+"added": "November 22, 2025",
+"y": 2017,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "In the Hall of the Pixel King",
+"a": "Dancing Bros",
+"from": "Just Dance 2018",
+"added": "September 19, 2018",
+"y": 2016,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Jingle Bells",
+"a": "Santa Clones",
+"from": "Just Dance 2019",
+"added": "December 19, 2018",
+"y": 1857,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Fire On The Floor",
+"a": "Michelle Delamor",
+"from": "Just Dance 2019",
+"added": "February 20, 2019",
+"y": 2018,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Cosmic Party",
+"a": "Equinox Stars",
+"from": "Just Dance 2019",
+"added": "March 6, 2019",
+"y": 2018,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Criminal",
+"a": "Natti Natasha and Ozuna",
+"from": "Just Dance Unlimited",
+"added": "March 27, 2019",
+"y": 2017,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Barbie Girl",
+"a": "Aqua",
+"from": "Just Dance 2",
+"added": "November 22, 2025",
+"y": 1997,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Pac-Man",
+"a": "Toshio Kai",
+"from": "Just Dance 2019",
+"added": "April 17, 2019",
+"y": 1980,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Miłość w Zakopanem",
+"a": "Slawomir",
+"from": "Just Dance 2019",
+"added": "May 8, 2019",
+"y": 2017,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "A Little Party Never Killed Nobody (All We Got)",
+"a": "Fergie featuring Q-Tip & GoonRock",
+"from": "Just Dance 2019",
+"added": "May 15, 2019",
+"y": 2013,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "TOY",
+"a": "Netta",
+"from": "Just Dance 2019",
+"added": "November 22, 2025",
+"y": 2018,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "New Reality",
+"a": "Gigi Rowe",
+"from": "Just Dance 2019",
+"added": "June 12, 2019",
+"y": 2018,
+"mode": "Solo",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Ça Plane Pour Moi",
+"a": "Plastic Bertrand",
+"from": "Just Dance 2019",
+"added": "May 7, 2025",
+"y": 1977,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "New Rules",
+"a": "Dua Lipa",
+"from": "Just Dance 2019",
+"added": "June 21, 2019",
+"y": 2018,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Fire",
+"a": "LLP featuring Mike Diamondz",
+"from": "Just Dance 2019",
+"added": "June 21, 2019",
+"y": 2015,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Fine China",
+"a": "Chris Brown",
+"from": "Just Dance 2014",
+"added": "November 22, 2025",
+"y": 2013,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "I Feel It Coming",
+"a": "The Weeknd featuring Daft Punk",
+"from": "Just Dance 2019",
+"added": "November 22, 2025",
+"y": 2016,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Narco",
+"a": "Blasterjaxx & Timmy Trumpet",
+"from": "Just Dance 2019",
+"added": "November 22, 2025",
+"y": 2017,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Boogiesaurus",
+"a": "A. Caveman and the Backseats",
+"from": "Just Dance 2019",
+"added": "August 21, 2019",
+"y": 2003,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Shinobi Cat",
+"a": "Glorious Black Belts",
+"from": "Just Dance 2019",
+"added": "August 28, 2019",
+"y": 2018,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "No Tears Left To Cry",
+"a": "Ariana Grande",
+"from": "Just Dance 2019",
+"added": "November 22, 2025",
+"y": 2018,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Bangarang",
+"a": "Skrillex featuring Sirah",
+"from": "Just Dance 2020",
+"added": "July 2, 2020",
+"y": 2011,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Proud Mary",
+"a": "Ike & Tina Turner",
+"from": "Just Dance 2",
+"added": "November 27, 2019",
+"y": 1971,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Boys",
+"a": "Lizzo",
+"from": "Just Dance Unlimited",
+"added": "December 4, 2019",
+"y": 2018,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Friendly Phantom",
+"a": "Halloween Thrills",
+"from": "Just Dance 2019",
+"added": "December 18, 2019",
+"y": 1996,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Fit But You Know It",
+"a": "The Streets",
+"from": "Just Dance 2020",
+"added": "November 22, 2025",
+"y": 2004,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Old Town Road (Remix)",
+"a": "Lil Nas X featuring Billy Ray Cyrus",
+"from": "Just Dance 2020",
+"added": "November 22, 2025",
+"y": 2019,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Happy Birthday",
+"a": "Top Culture",
+"from": "Just Dance 2020",
+"added": "February 12, 2020",
+"y": 2019,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "MA ITŪ",
+"a": "Stella Mwangi",
+"from": "Just Dance 2020",
+"added": "February 12, 2020",
+"y": 2019,
+"mode": "Solo",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Soy Yo",
+"a": "Bomba Estéreo",
+"from": "Just Dance 2020",
+"added": "February 21, 2020",
+"y": 2015,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "God Is A Woman",
+"a": "Ariana Grande",
+"from": "Just Dance 2020",
+"added": "November 22, 2025",
+"y": 2018,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Baby Shark",
+"a": "Pinkfong",
+"from": "Just Dance 2020",
+"added": "April 13, 2026",
+"y": 2016,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Policeman",
+"a": "Eva Simons featuring Konshens",
+"from": "Just Dance 2020",
+"added": "April 27, 2020",
+"y": 2015,
+"mode": "Trio",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "365",
+"a": "Zedd featuring Katy Perry",
+"from": "Just Dance 2020",
+"added": "November 22, 2025",
+"y": 2019,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "bad guy",
+"a": "Billie Eilish",
+"from": "Just Dance 2020",
+"added": "November 22, 2025",
+"y": 2019,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Into the Unknown",
+"a": "Idina Menzel & AURORA",
+"from": "Just Dance 2020",
+"added": "May 27, 2020",
+"y": 2019,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Tel Aviv",
+"a": "Omar Adam Ft. Arisa",
+"from": "Just Dance 2020",
+"added": "May 27, 2020",
+"y": 2013,
+"mode": "Trio",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Mini Yo School",
+"a": "Dancing Bros.",
+"from": "Just Dance 2020",
+"added": "June 3, 2020",
+"y": 2019,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Kitchen Kittens",
+"a": "Cooking Meow Meow",
+"from": "Just Dance 2020",
+"added": "June 10, 2020",
+"y": 2019,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Stop Movin'",
+"a": "Royal Republic",
+"from": "Just Dance 2020",
+"added": "November 22, 2025",
+"y": 2019,
+"mode": "Trio",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Freeze Please",
+"a": "The Just Dance School",
+"from": "Just Dance 2020",
+"added": "June 24, 2020",
+"y": 2019,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Infernal Galop (Can-Can)",
+"a": "The Just Dance Orchestra",
+"from": "Just Dance 2020",
+"added": "June 24, 2020",
+"y": 1858,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "The Frog Concert",
+"a": "Groove Century",
+"from": "Just Dance 2020",
+"added": "June 24, 2020",
+"y": 2019,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Jungle Dances",
+"a": "The Sunlight Shakers",
+"from": "Just Dance 2020",
+"added": "July 2, 2020",
+"y": 2019,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Vodovorot",
+"a": "XS Project",
+"from": "Just Dance 2020",
+"added": "August 27, 2020",
+"y": 2011,
+"mode": "Solo",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Skibidi",
+"a": "Little Big",
+"from": "Just Dance 2020",
+"added": "September 3, 2020",
+"y": 2018,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Everybody (Backstreet's Back)",
+"a": "Backstreet Boys",
+"from": "Just Dance 2020",
+"added": "December 23, 2020",
+"y": 1997,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Get Busy",
+"a": "KOYOTIE",
+"from": "Just Dance 2020",
+"added": "September 10, 2020",
+"y": 2019,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Kulikitaka",
+"a": "Toño Rosario",
+"from": "Just Dance 2021",
+"added": "April 29, 2021",
+"y": 2003,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Dance Monkey",
+"a": "Tones And I",
+"from": "Just Dance 2021",
+"added": "January 20, 2021",
+"y": 2019,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Paca Dance",
+"a": "The Just Dance Band",
+"from": "Just Dance 2021",
+"added": "January 20, 2021",
+"y": 2020,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Rock N Roll Princess",
+"a": "Fast Forward Highway",
+"from": "Just Dance 2021",
+"added": "January 20, 2021",
+"y": 2008,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Blinding Lights",
+"a": "The Weeknd",
+"from": "Just Dance 2021",
+"added": "November 22, 2025",
+"y": 2019,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "all the good girls go to hell",
+"a": "Billie Eilish",
+"from": "Just Dance 2021",
+"added": "November 22, 2025",
+"y": 2019,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Dance Of The Mirlitons",
+"a": "Pyotr Ilyich Tchaikovsky",
+"from": "Just Dance 2021",
+"added": "March 19, 2021",
+"y": 1892,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "You've Got a Friend In Me",
+"a": "Randy Newman",
+"from": "Just Dance 2021",
+"added": "March 25, 2021",
+"y": 1995,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "DRUM GO DUM",
+"a": "K/DA featuring Aluna, Wolftyla, and Bekuh BOOM",
+"from": "Just Dance Unlimited",
+"added": "March 31, 2021",
+"y": 2020,
+"mode": "Dance Crew",
+"diff": "Extreme",
+"pack": false
+},
+{
+"t": "Juice",
+"a": "Lizzo",
+"from": "Just Dance 2021",
+"added": "April 7, 2021",
+"y": 2019,
+"mode": "Trio",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Dibby Dibby Sound",
+"a": "DJ Fresh vs. Jay Fay featuring Ms. Dynamite",
+"from": "Just Dance 2021",
+"added": "November 22, 2025",
+"y": 2013,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Flying Carpet",
+"a": "Persian Nights",
+"from": "Just Dance 2021",
+"added": "May 14, 2021",
+"y": 2020,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Lacrimosa",
+"a": "Apashe",
+"from": "Just Dance 2021",
+"added": "May 19, 2021",
+"y": 2018,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Space Cat",
+"a": "Equinox Stars",
+"from": "Just Dance 2021",
+"added": "June 2, 2021",
+"y": 2011,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Let's Save Our Planet",
+"a": "The Sunlight Shakers",
+"from": "Just Dance 2021",
+"added": "June 9, 2021",
+"y": 2020,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Runaway (U & I)",
+"a": "Galantis",
+"from": "Just Dance 2021",
+"added": "November 22, 2025",
+"y": 2014,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Volar",
+"a": "Lele Pons featuring Susan Diaz & Victor Cardenas",
+"from": "Just Dance 2021",
+"added": "July 7, 2021",
+"y": 2020,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Rare",
+"a": "Selena Gomez",
+"from": "Just Dance 2021",
+"added": "November 22, 2025",
+"y": 2020,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Till The World Ends",
+"a": "Britney Spears",
+"from": "Just Dance 2021",
+"added": "August 19, 2021",
+"y": 2011,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Stupid Love",
+"a": "Lady Gaga",
+"from": "Just Dance Unlimited",
+"added": "September 9, 2021",
+"y": 2020,
+"mode": "Solo",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "X",
+"a": "Nicky Jam & J Balvin",
+"from": "Just Dance Unlimited",
+"added": "November 22, 2025",
+"y": 2018,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Dans van de Farao",
+"a": "K3",
+"from": "Just Dance Unlimited",
+"added": "October 20, 2021",
+"y": 2020,
+"mode": "Trio",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "UNO",
+"a": "Little Big",
+"from": "Just Dance 2021",
+"added": "November 17, 2021",
+"y": 2020,
+"mode": "Dance Crew",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Chandelier",
+"a": "Sia",
+"from": "Just Dance 2022",
+"added": "January 20, 2022",
+"y": 2014,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Baianá",
+"a": "Bakermat",
+"from": "Just Dance 2022",
+"added": "February 25, 2022",
+"y": 2019,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Happier Than Ever",
+"a": "Billie Eilish",
+"from": "Just Dance 2022",
+"added": "November 22, 2025",
+"y": 2021,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Get On The Fire Truck",
+"a": "The Step Brigade",
+"from": "Just Dance 2021",
+"added": "May 27, 2022",
+"y": 2005,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Waterval",
+"a": "K3",
+"from": "Just Dance 2022",
+"added": "May 27, 2022",
+"y": 2021,
+"mode": "Trio",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Mood",
+"a": "24kGoldn featuring Iann Dior",
+"from": "Just Dance 2022",
+"added": "November 22, 2025",
+"y": 2020,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "My Way",
+"a": "Domino Saints",
+"from": "Just Dance 2022",
+"added": "June 9, 2022",
+"y": 2021,
+"mode": "Dance Crew",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Smalltown Boy",
+"a": "Bronski Beat",
+"from": "Just Dance 2022",
+"added": "June 9, 2022",
+"y": 1984,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Bad Habits",
+"a": "Ed Sheeran",
+"from": "Just Dance Unlimited",
+"added": "November 22, 2025",
+"y": 2021,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Bailando",
+"a": "Paradisio featuring Maria Garcia and DJ Patrick Samoy",
+"from": "Just Dance 2021",
+"added": "November 22, 2025",
+"y": 1996,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Louie Louie",
+"a": "Iggy Pop",
+"from": "Just Dance",
+"added": "June 30, 2022",
+"y": 1993,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Magical Morning",
+"a": "The Orchestra",
+"from": "Just Dance 2021",
+"added": "July 7, 2022",
+"y": 2019,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Mr. Blue Sky",
+"a": "Electric Light Orchestra",
+"from": "Just Dance 2022",
+"added": "July 14, 2022",
+"y": 1977,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "The Fox (What Does The Fox Say?)",
+"a": "Ylvis",
+"from": "Just Dance 2015",
+"added": "August 24, 2022",
+"y": 2013,
+"mode": "Trio",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "The Color Lab",
+"a": "Dancing Bros.",
+"from": "Just Dance 2021",
+"added": "September 15, 2022",
+"y": 2011,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Believer",
+"a": "Imagine Dragons",
+"from": "Just Dance 2022",
+"added": "November 22, 2025",
+"y": 2017,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Kiss You",
+"a": "One Direction",
+"from": "Just Dance 2014",
+"added": "September 22, 2022",
+"y": 2012,
+"mode": "Dance Crew",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Come On Eileen",
+"a": "Dexy's Midnight Runners",
+"from": "Just Dance 2",
+"added": "October 7, 2022",
+"y": 1982,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Human",
+"a": "Sevdaliza",
+"from": "Just Dance 2022",
+"added": "October 20, 2022",
+"y": 2016,
+"mode": "Solo",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Judas",
+"a": "Lady Gaga",
+"from": "Just Dance 2022",
+"added": "October 28, 2022",
+"y": 2011,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "POP/STARS",
+"a": "K/DA, Madison Beer & (G)I-dle featuring Jaira Burns",
+"from": "Just Dance 2022",
+"added": "October 28, 2022",
+"y": 2018,
+"mode": "Dance Crew",
+"diff": "Extreme",
+"pack": false
+},
+{
+"t": "Last Friday Night (T.G.I.F.)",
+"a": "Katy Perry",
+"from": "Just Dance 2022",
+"added": "December 21, 2022",
+"y": 2010,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Think About Things",
+"a": "Daði Freyr",
+"from": "Just Dance 2022",
+"added": "December 23, 2022",
+"y": 2020,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Disco Inferno",
+"a": "The Trammps",
+"from": "Just Dance 2023 Edition",
+"added": "December 24, 2022",
+"y": 1976,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "MORE",
+"a": "K/DA featuring Madison Beer, (G)-IDLE, Lexie Liu, Seraphine, Jaira Burns",
+"from": "Just Dance 2023 Edition",
+"added": "December 24, 2022",
+"y": 2020,
+"mode": "Dance Crew",
+"diff": "Extreme",
+"pack": false
+},
+{
+"t": "Don't Call Me Up",
+"a": "Mabel",
+"from": "Just Dance Unlimited",
+"added": "November 22, 2025",
+"y": 2019,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Malibu",
+"a": "Kim Petras",
+"from": "Just Dance Unlimited",
+"added": "December 30, 2022",
+"y": 2020,
+"mode": "Trio",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "You Can Dance",
+"a": "Chilly Gonzales",
+"from": "Just Dance 2022",
+"added": "January 4, 2023",
+"y": 2010,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Only You (And You Alone)",
+"a": "The Platters",
+"from": "Just Dance 2015",
+"added": "January 18, 2023",
+"y": 1954,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "White Noise",
+"a": "Disclosure featuring AlunaGeorge",
+"from": "Just Dance Unlimited",
+"added": "November 22, 2025",
+"y": 2013,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Daisy",
+"a": "Ashnikko",
+"from": "Just Dance Unlimited",
+"added": "February 7, 2023",
+"y": 2020,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Dark Horse",
+"a": "Katy Perry",
+"from": "Just Dance 2015",
+"added": "February 13, 2023",
+"y": 2013,
+"mode": "Trio",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "YO LE LLEGO",
+"a": "J Balvin & Bad Bunny",
+"from": "Just Dance 2021",
+"added": "November 22, 2025",
+"y": 2019,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Follow the White Rabbit",
+"a": "Madison Beer",
+"from": "Just Dance Unlimited",
+"added": "March 3, 2023",
+"y": 2021,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Positions",
+"a": "Ariana Grande",
+"from": "Just Dance Unlimited",
+"added": "November 22, 2025",
+"y": 2020,
+"mode": "Dance Crew",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Love Me Again",
+"a": "John Newman",
+"from": "Just Dance 2015",
+"added": "November 22, 2025",
+"y": 2013,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Zooby Doo",
+"a": "Tigermonkey",
+"from": "Just Dance 2023 Edition",
+"added": "September 1, 2023",
+"y": 2015,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Radioactive",
+"a": "Imagine Dragons",
+"from": "Just Dance 2023 Edition",
+"added": "November 22, 2025",
+"y": 2012,
+"mode": "Trio",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "If You Wanna Party",
+"a": "The Just Dancers",
+"from": "Just Dance 2023 Edition",
+"added": "September 28, 2023",
+"y": 2022,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Born To Be Wild",
+"a": "Steppenwolf",
+"from": "Just Dance 2 (DLC)",
+"added": "November 22, 2025",
+"y": 1968,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Bring Me to Life",
+"a": "Evanescence",
+"from": "Just Dance 2023 Edition",
+"added": "April 9, 2026",
+"y": 2003,
+"mode": "Duet",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Wouldn't It Be Nice",
+"a": "The Beach Boys",
+"from": "Just Dance 2023 Edition",
+"added": "November 22, 2025",
+"y": 1966,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Majesty",
+"a": "Apashe featuring Wasiu",
+"from": "Just Dance 2023 Edition",
+"added": "December 26, 2023",
+"y": 2018,
+"mode": "Duet",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "A Night in the Château de Versailles",
+"a": "The Just Dance Orchestra",
+"from": "Just Dance 2024 Edition",
+"added": "July 3, 2024",
+"y": 2023,
+"mode": "Duet",
+"diff": "Medium",
+"pack": true
+},
+{
+"t": "Danger! High Voltage",
+"a": "Electric Six",
+"from": "Just Dance 2023 Edition",
+"added": "July 3, 2024",
+"y": 2002,
+"mode": "Solo",
+"diff": "Medium",
+"pack": true
+},
+{
+"t": "Swan Lake",
+"a": "The Just Dance Orchestra",
+"from": "Just Dance 2024 Edition",
+"added": "July 3, 2024",
+"y": 2023,
+"mode": "Solo",
+"diff": "Medium",
+"pack": true
+},
+{
+"t": "Witch",
+"a": "Apashe featuring Alina Pash",
+"from": "Just Dance 2023 Edition",
+"added": "July 3, 2024",
+"y": 2021,
+"mode": "Solo",
+"diff": "Medium",
+"pack": true
+},
+{
+"t": "Good Ones",
+"a": "Charli XCX",
+"from": "Just Dance 2023 Edition",
+"added": "August 22, 2024",
+"y": 2021,
+"mode": "Solo",
+"diff": "Easy",
+"pack": true
+},
+{
+"t": "Rather Be",
+"a": "Clean Bandit featuring Jess Glynne",
+"from": "Just Dance 2023 Edition",
+"added": "August 22, 2024",
+"y": 2014,
+"mode": "Solo",
+"diff": "Hard",
+"pack": true
+},
+{
+"t": "Sweet but Psycho",
+"a": "Ava Max",
+"from": "Just Dance 2023 Edition",
+"added": "August 22, 2024",
+"y": 2018,
+"mode": "Solo",
+"diff": "Medium",
+"pack": true
+},
+{
+"t": "Stop This Fire",
+"a": "Nius",
+"from": "Just Dance 2025 Edition",
+"added": "June 24, 2025",
+"y": 2024,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Control Response",
+"a": "Hyper",
+"from": "Just Dance 2025 Edition",
+"added": "June 25, 2025",
+"y": 2020,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Move Your Body",
+"a": "The Sunlight Shakers",
+"from": "Just Dance 2025 Edition",
+"added": "June 27, 2025",
+"y": 2024,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Sunlight",
+"a": "The Just Dance Band",
+"from": "Just Dance 2025 Edition",
+"added": "July 10, 2025",
+"y": 2024,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "The Lazy Song",
+"a": "Bruno Mars",
+"from": "Just Dance 4",
+"added": "November 22, 2025",
+"y": 2011,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "I'm Outta Love",
+"a": "Anastacia",
+"from": "Just Dance 2022",
+"added": "November 22, 2025",
+"y": 2000,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "farfalle",
+"a": "sangiovanni",
+"from": "Just Dance 2023 Edition",
+"added": "November 22, 2025",
+"y": 2022,
+"mode": "Solo",
+"diff": "Extreme",
+"pack": false
+},
+{
+"t": "Locked Out of Heaven",
+"a": "Bruno Mars",
+"from": "Just Dance 2023 Edition",
+"added": "November 22, 2025",
+"y": 2012,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Million Dollar Baby",
+"a": "Ava Max",
+"from": "Just Dance 2023 Edition",
+"added": "November 22, 2025",
+"y": 2022,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "STAY",
+"a": "The Kid LAROI & Justin Bieber",
+"from": "Just Dance 2023 Edition",
+"added": "November 22, 2025",
+"y": 2021,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Therefore I Am",
+"a": "Billie Eilish",
+"from": "Just Dance 2023 Edition",
+"added": "November 22, 2025",
+"y": 2020,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Woman",
+"a": "Doja Cat",
+"from": "Just Dance 2023 Edition",
+"added": "November 22, 2025",
+"y": 2021,
+"mode": "Dance Crew",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Centuries",
+"a": "Fall Out Boy",
+"from": "Just Dance VR",
+"added": "November 28, 2025",
+"y": 2014,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Wet Tennis",
+"a": "Sofi Tukker",
+"from": "Just Dance+",
+"added": "December 1, 2025",
+"y": 2022,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Boy With Luv",
+"a": "BTS featuring Halsey",
+"from": "Just Dance 2023 Edition",
+"added": "December 17, 2025",
+"y": 2019,
+"mode": "Dance Crew",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Flowers",
+"a": "Miley Cyrus",
+"from": "Just Dance 2024 Edition",
+"added": "December 17, 2025",
+"y": 2023,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Money Pull Up",
+"a": "Blaiz Fayah, Maureen Dj Glad",
+"from": "Just Dance Now exclusive",
+"added": "December 18, 2025",
+"y": 2024,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "It's the Most Wonderful Time of the Year",
+"a": "Andy Williams",
+"from": "Just Dance 2024 Edition",
+"added": "December 23, 2025",
+"y": 1963,
+"mode": "Trio",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Calm Down",
+"a": "Rema",
+"from": "Just Dance 2024 Edition",
+"added": "December 30, 2025",
+"y": 2022,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "CAN'T STOP THE FEELING!",
+"a": "Justin Timberlake",
+"from": "Just Dance 2023 Edition",
+"added": "December 30, 2025",
+"y": 2016,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Dynamite",
+"a": "BTS",
+"from": "Just Dance 2023 Edition",
+"added": "December 30, 2025",
+"y": 2020,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Give That Wolf A Banana",
+"a": "Subwoolfer",
+"from": "Just Dance+",
+"added": "December 30, 2025",
+"y": 2022,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Butter",
+"a": "BTS",
+"from": "Just Dance 2024 Edition",
+"added": "December 30, 2025",
+"y": 2021,
+"mode": "Dance Crew",
+"diff": "Extreme",
+"pack": false
+},
+{
+"t": "Survivor",
+"a": "Destiny's Child",
+"from": "Just Dance 2024 Edition",
+"added": "December 30, 2025",
+"y": 2001,
+"mode": "Trio",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Hollaback Girl",
+"a": "Gwen Stefani",
+"from": "Just Dance+",
+"added": "December 30, 2025",
+"y": 2004,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Paparazzi",
+"a": "Lady Gaga",
+"from": "Just Dance+",
+"added": "December 30, 2025",
+"y": 2008,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Feel So Close",
+"a": "Calvin Harris",
+"from": "Just Dance+",
+"added": "February 3, 2026",
+"y": 2011,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Love Me Land",
+"a": "Zara Larsson",
+"from": "Just Dance 2023 Edition",
+"added": "June 16, 2026",
+"y": 2020,
+"mode": "Solo",
+"diff": "Hard",
+"pack": false
+},
+{
+"t": "Provenza",
+"a": "Karol G",
+"from": "Just Dance+",
+"added": "February 6, 2026",
+"y": 2022,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Seven",
+"a": "Jung Kook featuring Latto",
+"from": "Just Dance 2024 Edition",
+"added": "February 6, 2026",
+"y": 2023,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Todo de Ti",
+"a": "Rauw Alejandro",
+"from": "Just Dance+",
+"added": "February 7, 2026",
+"y": 2021,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Gimme More",
+"a": "Britney Spears",
+"from": "Just Dance 2024 Edition",
+"added": "February 13, 2026",
+"y": 2007,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "WANNABE",
+"a": "ITZY",
+"from": "Just Dance 2023 Edition",
+"added": "February 18, 2026",
+"y": 2020,
+"mode": "Trio",
+"diff": "Extreme",
+"pack": false
+},
+{
+"t": "Can't Tame Her",
+"a": "Zara Larsson",
+"from": "Just Dance 2024 Edition",
+"added": "March 6, 2026",
+"y": 2023,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "When Will My Life Begin?",
+"a": "Disney's Tangled",
+"from": "Just Dance+",
+"added": "March 6, 2026",
+"y": 2010,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Trenulețul",
+"a": "Zdob și Zdub & Advahov Brothers",
+"from": "Just Dance+",
+"added": "March 13, 2026",
+"y": 2021,
+"mode": "Trio",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "vampire",
+"a": "Olivia Rodrigo",
+"from": "Just Dance 2024 Edition",
+"added": "April 3, 2026",
+"y": 2023,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Wasabi",
+"a": "Little Mix",
+"from": "Just Dance 2024 Edition",
+"added": "April 3, 2026",
+"y": 2018,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Chaise Longue",
+"a": "Wet Leg",
+"from": "Just Dance 2024 Edition",
+"added": "April 21, 2026",
+"y": 2021,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Espresso",
+"a": "Sabrina Carpenter",
+"from": "Just Dance 2025 Edition",
+"added": "April 24, 2026",
+"y": 2024,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Poker Face",
+"a": "Lady Gaga",
+"from": "Just Dance 2025 Edition",
+"added": "April 24, 2026",
+"y": 2008,
+"mode": "Trio",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "All Star",
+"a": "Smash Mouth",
+"from": "Just Dance 2026 Edition",
+"added": "April 24, 2026",
+"y": 1999,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Canned Heat",
+"a": "Jamiroquai",
+"from": "Just Dance 2024 Edition",
+"added": "May 15, 2026",
+"y": 1999,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Makeba",
+"a": "Jain",
+"from": "Just Dance 2024 Edition",
+"added": "May 15, 2026",
+"y": 2015,
+"mode": "Trio",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "My Name Is",
+"a": "D Billions",
+"from": "Just Dance 2024 Edition",
+"added": "May 29, 2026",
+"y": 2020,
+"mode": "Dance Crew",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Shine a Little Love",
+"a": "Electric Light Orchestra",
+"from": "Just Dance 2024 Edition",
+"added": "May 29, 2026",
+"y": 1979,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Toxic (Just Dance 2023 Edition)",
+"a": "Britney Spears",
+"from": "Just Dance 2023 Edition",
+"added": "June 19, 2026",
+"y": 2003,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Drivers License",
+"a": "Olivia Rodrigo",
+"from": "Just Dance 2023 Edition",
+"added": "June 23, 2026",
+"y": 2021,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Kill Bill",
+"a": "SZA",
+"from": "Just Dance 2024 Edition",
+"added": "June 23, 2026",
+"y": 2022,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Telephone",
+"a": "Lady Gaga featuring Beyoncé",
+"from": "Just Dance 2023 Edition",
+"added": "June 27, 2026",
+"y": 2009,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Magic",
+"a": "Kylie Minogue",
+"from": "Just Dance 2023 Edition",
+"added": "June 27, 2026",
+"y": 2020,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Rapper's Delight",
+"a": "The Sugarhill Gang",
+"from": "Just Dance 2024 Edition",
+"added": "July 15, 2026",
+"y": 1979,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Miraculous Official Theme Song",
+"a": "Lou and Lenni-Kim",
+"from": "Just Dance+",
+"added": "July 15, 2026",
+"y": 2017,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Sacrifice",
+"a": "The Weeknd",
+"from": "Just Dance+",
+"added": "July 16, 2026",
+"y": 2022,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Sk8er Boi",
+"a": "Avril Lavigne",
+"from": "Just Dance+",
+"added": "July 16, 2026",
+"y": 2002,
+"mode": "Duet",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Sail",
+"a": "AWOLNATION",
+"from": "Just Dance 2024 Edition",
+"added": "September 18, 2026",
+"y": 2010,
+"mode": "Solo",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "I'm Not Here to Make Friends",
+"a": "Sam Smith",
+"from": "Just Dance 2024 Edition",
+"added": "September 29, 2026",
+"y": 2023,
+"mode": "Trio",
+"diff": "Medium",
+"pack": false
+},
+{
+"t": "Hi Lyfe",
+"a": "Cult of Sound",
+"from": "Just Dance: Decades of Hits",
+"added": "October 13, 2026",
+"y": 2026,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Supersonic",
+"a": "Lyra Giravolt",
+"from": "Just Dance: Decades of Hits",
+"added": "October 23, 2026",
+"y": 2026,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "Stronger (What Doesn't Kill You)",
+"a": "Kelly Clarkson",
+"from": "Just Dance 2024 Edition",
+"added": "October 28, 2026",
+"y": 2011,
+"mode": "Solo",
+"diff": "Easy",
+"pack": false
+},
+{
+"t": "you should see me in a crown",
+"a": "Billie Eilish",
+"from": "Just Dance 2024 Edition",
+"added": "October 28, 2026",
+"y": 2018,
+"mode": "Duet",
+"diff": "Medium",
+"pack": false
+}
+]
+}

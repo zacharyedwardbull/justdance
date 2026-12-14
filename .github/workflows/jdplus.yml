@@ -1,10 +1,10 @@
-# Weekly Just Dance+ check.
-# Reads the Just Dance+ list (songs, players and difficulty) from the Just
-# Dance Wiki, rebuilds every page and the sitemap, and
-# opens a pull request when the list has changed. Nothing reaches the live
+# Weekly Just Dance+ and Just Dance Now check.
+# Reads the Just Dance+ and Just Dance Now lists (songs, players and
+# difficulty) from the Just Dance Wiki, rebuilds every page and the sitemap, and
+# opens a pull request when either list has changed. Nothing reaches the live
 # site until you merge it. Needs Settings > Actions > General >
 # "Allow GitHub Actions to create and approve pull requests".
-name: Just Dance+ update
+name: Just Dance+ and Just Dance Now update
 
 on:
   schedule:
@@ -29,12 +29,16 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch the Just Dance+ list
+      - name: Fetch the Just Dance+ and Just Dance Now lists
         id: fetch
         run: |
-          out=$(python tools/jdplus.py)
-          echo "$out"
-          echo "summary=$out" >> "$GITHUB_OUTPUT"
+          plus=$(python tools/jdplus.py)
+          echo "Just Dance+: $plus"
+          now=$(python tools/jdnow.py)
+          echo "Just Dance Now: $now"
+          state=unchanged
+          case "$plus$now" in *updated*) state=updated ;; esac
+          echo "summary=$state | Just Dance+: $plus | Just Dance Now: $now" >> "$GITHUB_OUTPUT"
 
       - name: Rebuild the site
         if: startsWith(steps.fetch.outputs.summary, 'updated')
@@ -46,10 +50,10 @@ jobs:
         with:
           branch: jdplus-update
           delete-branch: true
-          title: "Just Dance+ list update"
-          commit-message: "Update the Just Dance+ list"
+          title: "Just Dance+ / Just Dance Now list update"
+          commit-message: "Update the Just Dance+ and Just Dance Now lists"
           body: |
-            The Just Dance Wiki's Just Dance+ page changed.
+            The Just Dance Wiki's Just Dance+ or Just Dance Now page changed.
 
             ${{ steps.fetch.outputs.summary }}
 
