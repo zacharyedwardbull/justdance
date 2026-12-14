@@ -253,7 +253,7 @@ def head(title, desc, url, og_title, up):
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Just Dance song finder">
+<meta property="og:site_name" content="Just Dance Song Finder">
 <meta property="og:title" content="{e(og_title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">

@@ -1,5 +1,5 @@
 {
-  "name": "Just Dance song finder",
+  "name": "Just Dance Song Finder",
   "short_name": "Just Dance",
   "description": "Find which Just Dance game has a song, and plan a party with as few disc swaps as possible.",
   "start_url": "./",
