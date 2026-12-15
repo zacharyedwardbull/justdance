@@ -102,6 +102,15 @@ def main():
     if problems:
         print("refused: " + "; ".join(problems))
         return 1
+    # The wiki page gets edited for all sorts of reasons. Only save (and so open a
+    # pull request) when the song data itself has changed.
+    if old and old["songs"] == songs and not force:
+        print("unchanged: the wiki page was edited but the song list is the same")
+        return 0
+    details = 0
+    if old:
+        before_rows = {k(s): s for s in old["songs"]}
+        details = sum(1 for s in songs if k(s) in before_rows and before_rows[k(s)] != s)
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({
         "source": "https://justdance.fandom.com/wiki/Just_Dance_Now",
@@ -109,7 +118,8 @@ def main():
         "songs": songs}, ensure_ascii=False, indent=0) + "\n")
     summary = f"{len(songs)} songs"
     if old:
-        summary += f"; added {len(added)}: {', '.join(added) or 'none'}; removed {len(removed)}: {', '.join(removed) or 'none'}"
+        summary += (f"; added {len(added)}: {', '.join(added) or 'none'}; removed {len(removed)}: {', '.join(removed) or 'none'}"
+                    f"; details changed for {details} {'song' if details == 1 else 'songs'}")
     print("updated: " + summary)
     return 0
 
