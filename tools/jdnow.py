@@ -118,6 +118,7 @@ def main():
         "songs": songs}, ensure_ascii=False, indent=0) + "\n")
     summary = f"{len(songs)} songs"
     if old:
+        jdplus.log_changes("Just Dance Now", [s for s in songs if k(s) not in before], [s for s in old["songs"] if k(s) not in after])
         summary += (f"; added {len(added)}: {', '.join(added) or 'none'}; removed {len(removed)}: {', '.join(removed) or 'none'}"
                     f"; details changed for {details} {'song' if details == 1 else 'songs'}")
     print("updated: " + summary)

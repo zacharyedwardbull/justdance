@@ -8,7 +8,7 @@ sitemap.xml and robots.txt, and fills the generated parts of index.html
 in index.html; data/jdplus.json is refreshed by tools/jdplus.py.
 """
 import difflib, hashlib, html, json, re, unicodedata
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -118,7 +118,7 @@ Tracklists are each game's on-disc songs as listed on <a href="https://en.wikipe
 </div></footer>"""
 
 # list pages: (path, link text)
-LISTS = [("songs-for-4-players", "Songs for 4 players"), ("duet-songs", "Duets"), ("trio-songs", "Songs for 3 players"),
+LISTS = [("whats-new", "What's new"), ("songs-for-4-players", "Songs for 4 players"), ("duet-songs", "Duets"), ("trio-songs", "Songs for 3 players"),
          ("easy-songs", "Easy songs"), ("hardest-songs", "Hardest songs"), ("wii-songs", "Every song on Wii"),
          ("artists", "Songs by artist")]
 
@@ -718,6 +718,86 @@ page_shell("artists", f"Just Dance songs by artist: {len(artist_page)} artists w
 # ---------- generated parts of the main page ----------
 def js_text(x):
     return x.replace("\\", "\\\\").replace("`", "\\`").replace("${", "\\${")
+
+# ---------- What's new: recent Just Dance+ and Just Dance Now additions, and logged removals ----------
+WINDOW = 6                                   # months shown
+RELEASES = {"jddoh": date(2026, 10, 13)}     # disc games with a known release day
+CHANGES_FILE = ROOT / "data" / "changes.json"
+changes = json.loads(CHANGES_FILE.read_text()) if CHANGES_FILE.exists() else []
+
+def when(text):
+    try:
+        return datetime.strptime(text, "%B %d, %Y").date()
+    except (TypeError, ValueError):
+        return None
+
+def month_key(d):
+    return (d.year, d.month)
+
+added = {}                                   # (song key, month) -> row
+for svc, lst in (("Just Dance+", jdp["songs"]), ("Just Dance Now", jdn["songs"])):
+    for s_ in lst:
+        d = when(s_.get("added"))
+        if not d:
+            continue
+        k = key(*s_["canon"])
+        row = added.setdefault((k, month_key(d)), {"r": records[k], "d": d, "where": [], "mode": s_.get("mode", ""), "diff": s_.get("diff", "")})
+        row["where"].append(svc)
+        row["d"] = max(row["d"], d)
+months = sorted({m for _, m in added}, reverse=True)
+if months:
+    newest = months[0]
+    n_ = newest[0] * 12 + newest[1] - 1 - (WINDOW - 1)
+    first = (n_ // 12, n_ % 12 + 1)            # the oldest month shown
+    months = [m for m in months if m >= first]
+    new_games = [(g, RELEASES[g["id"]]) for g in games if g["id"] in RELEASES and month_key(RELEASES[g["id"]]) >= first]
+    removed_rows = [(c, x) for c in changes for x in c["removed"] if month_key(date.fromisoformat(c["date"])) >= first]
+    up = "../"
+    sections, jump = [], []
+    for m in months:
+        label = date(m[0], m[1], 1).strftime("%B %Y")
+        anchor = date(m[0], m[1], 1).strftime("%B-%Y").lower()
+        rows = sorted((r for (k, mm), r in added.items() if mm == m), key=lambda r: (-r["d"].toordinal(), sort_key(r["r"])))
+        games_here = [(g, d) for g, d in new_games if month_key(d) == m]
+        n = len(rows)
+        intro = (f"{n} {'song' if n == 1 else 'songs'} added or brought back"
+                 + "".join(f'. New game: <a href="{up}{g["s"]}/">{e(g["name"])}</a>, out {d.strftime("%B")} {d.day}' for g, d in games_here))
+        body = "".join(
+            f'<tr><td><b><a href="{up}songs/{r["r"]["slug"]}/">{e(r["r"]["t"])}</a></b></td><td>{e(r["r"]["a"])}</td>'
+            f'<td>{e(" and ".join(r["where"]))}</td><td>{e(PARTS.get(r["mode"], r["mode"]))}</td><td>{e(r["diff"])}</td>'
+            f'<td>{r["d"].strftime("%B")} {r["d"].day}</td></tr>' for r in rows)
+        sections.append(f'<section id="{anchor}"><h2>{e(label)}<small>{intro}</small></h2>'
+                        f'<table><thead><tr><th>Song</th><th>Artist</th><th>Added to</th><th>Players</th><th>Difficulty</th><th>Date</th></tr></thead>'
+                        f'<tbody>{body}</tbody></table></section>')
+        jump.append(f'<li><a href="#{anchor}">{e(label)} ({n})</a></li>')
+    if removed_rows:
+        def removed_row(c_, x):
+            r = records.get(key(x["t"], x["a"]))
+            name = f'<a href="{up}songs/{r["slug"]}/">{e(x["t"])}</a>' if r else e(x["t"])
+            d = date.fromisoformat(c_["date"])
+            return (f'<tr><td><b>{name}</b></td><td>{e(x["a"])}</td><td>{e(c_["service"])}</td>'
+                    f'<td>{d.strftime("%B")} {d.day}, {d.year}</td></tr>')
+        rrows = "".join(removed_row(c_, x) for c_, x in removed_rows)
+        removed_html = (f'<section id="removed"><h2>Recently removed<small>Songs taken off Just Dance+ or Just Dance Now, '
+                        f'found by the weekly check</small></h2><table><thead><tr><th>Song</th><th>Artist</th><th>Removed from</th>'
+                        f'<th>Noticed</th></tr></thead><tbody>{rrows}</tbody></table></section>')
+    else:
+        removed_html = ('<section id="removed"><h2>Recently removed<small>Songs taken off Just Dance+ or Just Dance Now</small></h2>'
+                        '<p>None noticed yet. The weekly check started keeping a record of removed songs in December 2026, '
+                        'so this fills up as the services change.</p></section>')
+    jump.append('<li><a href="#removed">Recently removed</a></li>')
+    total = sum(1 for (k, mm) in added if mm in months)
+    first_label = date(first[0], first[1], 1).strftime("%B %Y")
+    newest_label = date(newest[0], newest[1], 1).strftime("%B %Y")
+    page_shell("whats-new", f"New Just Dance songs: what's been added to Just Dance+ and Just Dance Now",
+               f"The latest songs added to Just Dance+ and Just Dance Now, month by month from {first_label} to {newest_label}, "
+               f"with players and difficulty, plus songs recently removed.",
+               "What's new in Just Dance",
+               f"Songs added to Just Dance+ and Just Dance Now over the last {WINDOW} months: {total} in all, newest first. "
+               f"Dates come from the Just Dance Wiki and this page is checked weekly, so a song added this week may take a few days to appear. "
+               f"“Brought back” songs are ones that were removed and later returned.",
+               "".join(sections) + removed_html, f'<ul class="jump" aria-label="Jump to a month">{"".join(jump)}</ul>')
+
 entry = ""
 if jdp["songs"]:
     lines = "\n".join(f"{js_text(s['canon'][0])} | {js_text(s['canon'][1])} [subscription]" for s in jdp["songs"])

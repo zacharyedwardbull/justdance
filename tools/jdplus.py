@@ -20,6 +20,20 @@ UA = "JustDanceSongFinderBot/1.0 (+https://justdance.zacharybull.com; weekly Jus
 MAX_CHANGE = 15     # songs added + removed in one update before we refuse
 MIN_SONGS = 300
 
+CHANGES = ROOT / "data" / "changes.json"
+
+def log_changes(service, added, removed):
+    """Keep a dated record of songs added to and removed from a service, newest first,
+    for the site's What's new page. The wiki keeps added dates; removals are only known
+    from these weekly checks."""
+    if not added and not removed:
+        return
+    log = json.loads(CHANGES.read_text()) if CHANGES.exists() else []
+    log.insert(0, {"date": date.today().isoformat(), "service": service,
+                   "added": [{"t": s["t"], "a": s["a"]} for s in added],
+                   "removed": [{"t": s["t"], "a": s["a"]} for s in removed]})
+    CHANGES.write_text(json.dumps(log[:500], ensure_ascii=False, indent=1) + "\n")
+
 def fetch():
     req = urllib.request.Request(API, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=60) as r:
@@ -124,6 +138,7 @@ def main():
         "songs": songs}, ensure_ascii=False, indent=0) + "\n")
     summary = f"{len(songs)} songs"
     if old:
+        log_changes("Just Dance+", [s for s in songs if k(s) not in before], [s for s in old["songs"] if k(s) not in after])
         summary += (f"; added {len(added)}: {', '.join(added) or 'none'}; removed {len(removed)}: {', '.join(removed) or 'none'}"
                     f"; details changed for {details} {'song' if details == 1 else 'songs'}")
     print("updated: " + summary)
