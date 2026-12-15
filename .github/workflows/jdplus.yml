@@ -17,6 +17,9 @@ permissions:
 
 concurrency: jdplus
 
+env:
+  PYTHONDONTWRITEBYTECODE: "1"   # keep Python's __pycache__ files out of the pull request
+
 jobs:
   update:
     runs-on: ubuntu-latest
