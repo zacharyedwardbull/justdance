@@ -2035,6 +2035,7 @@ $('pclear').addEventListener('click',()=>{if(cleared){queue=cleared.q;played=cle
 $('pcopy').addEventListener('click',async()=>{const {used,none}=plan();const txt=used.map((gr,i)=>`Disc ${i+1}: ${gr.g.name}\n`+gr.items.filter(x=>!played.includes(x.s.k)).map((x,j)=>`  ${j+1}. ${x.s.t} (${x.s.a})${routineFor(x.s,gr.g.id)?' - '+routineFor(x.s,gr.g.id):''}`).join('\n')).join('\n\n')+(none.length?`\n\nNot on a disc: ${none.map(x=>x.s.t).join(', ')}`:'');const b=$('pcopy');try{await navigator.clipboard.writeText(txt);b.textContent='Copied'}catch(_){b.textContent='Copy failed'}setTimeout(()=>b.textContent='Copy plan',1800)});
 try{party=!!localStorage.getItem('jdpm')||queue.length>0}catch(_){party=queue.length>0}
 renderPlats();renderTiles();fromHash();
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 }
 </script>
 </body>
