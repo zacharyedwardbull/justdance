@@ -398,7 +398,9 @@ for r in sorted(records.values(), key=sort_key):
         origin = (plus or now)["from"]
         answer = (f"{r['t']} by {r['a']} isn't on any Just Dance disc, but you can play it {' or '.join(ways)}"
                   + (f" (it's a {origin.replace(' exclusive', '')} exclusive)." if origin.endswith("exclusive")
-                     else f" (it first appeared in {origin})."))
+                     else f" (it comes from {origin}, but as an extra that isn't on the disc's main tracklist, "
+                          f"such as a download, a Just Dance Unlimited song or a Kids Mode routine)."
+                     if any(g["name"] == origin for g in games) else f" (it first appeared in {origin})."))
     elif len(ins) == 1:
         answer = f"{r['t']} by {r['a']} is on {gnames[0]}."
     else:
@@ -482,15 +484,19 @@ for r in sorted(records.values(), key=sort_key):
 if jdp["songs"]:
     up = "../"
     names = {g["name"]: g for g in games}
-    def origin_cell(o):
+    def origin_cell(s_):
+        o = s_["from"]
         g = names.get(o)
-        return f'<a href="{up}{g["s"]}/">{e(o)}</a>' if g else e(o)
+        if not g:
+            return e(o)
+        extra = not any(x is g for x, _ in records[key(*s_["canon"])]["in"])
+        return f'<a href="{up}{g["s"]}/">{e(o)}</a>' + ("<small>As an extra, not on the disc</small>" if extra else "")
     plus_songs = sorted({key(*s["canon"]): s for s in jdp["songs"]}.values(), key=sort_key)
     n = len(plus_songs)
     rows = "".join(
         f'<tr><td><b><a href="{up}songs/{records[key(*s["canon"])]["slug"]}/">{e(s["t"])}</a></b></td>'
         f'<td>{e(s["a"])}</td><td>{e(PARTS.get(s.get("mode", ""), s.get("mode", "")))}</td><td>{e(s.get("diff", ""))}</td>'
-        f'<td>{origin_cell(s["from"])}</td><td>{e(s["added"])}</td></tr>' for s in plus_songs)
+        f'<td>{origin_cell(s)}</td><td>{e(s["added"])}</td></tr>' for s in plus_songs)
     exclusive = sum(1 for s in plus_songs if s["from"] == "Just Dance+ exclusive")
     desc = (f"All {n} songs on Just Dance+, Ubisoft's subscription for Just Dance 2023 Edition and later on {JDP_CONSOLES}: "
             f"which game each song first came from and when it was added.")
@@ -518,11 +524,10 @@ if jdp["songs"]:
 if jdn["songs"]:
     up = "../"
     names = {g["name"]: g for g in games}
-    def origin_now(o):
-        g = names.get(o)
-        if g:
-            return f'<a href="{up}{g["s"]}/">{e(o)}</a>'
-        return '<a href="' + up + 'just-dance-plus/">Just Dance+</a>' if o == "Just Dance+" else e(o)
+    def origin_now(s_):
+        if s_["from"] == "Just Dance+":
+            return '<a href="' + up + 'just-dance-plus/">Just Dance+</a>'
+        return origin_cell(s_) if s_["from"] in names else e(s_["from"])
     now_songs = sorted({key(*s["canon"]): s for s in jdn["songs"]}.values(), key=sort_key)
     n = len(now_songs)
     on_disc = sum(1 for s in now_songs if records[key(*s["canon"])]["in"])
@@ -531,7 +536,7 @@ if jdn["songs"]:
         f'<tr><td><b><a href="{up}songs/{records[key(*s["canon"])]["slug"]}/">{e(s["t"])}</a></b>'
         f'{"<small>Paid song pack</small>" if s.get("pack") else ""}</td>'
         f'<td>{e(s["a"])}</td><td>{e(PARTS.get(s.get("mode", ""), s.get("mode", "")))}</td><td>{e(s.get("diff", ""))}</td>'
-        f'<td>{origin_now(s["from"])}</td><td>{e(s["added"])}</td></tr>' for s in now_songs)
+        f'<td>{origin_now(s)}</td><td>{e(s["added"])}</td></tr>' for s in now_songs)
     desc = (f"All {n} songs on Just Dance Now, Ubisoft's free-to-download Just Dance app that uses your phone as the controller "
             f"and needs no console: players, difficulty, which game each song came from, and when it was added.")
     url = f"{SITE}/just-dance-now/"
