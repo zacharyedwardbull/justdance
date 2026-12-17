@@ -67,6 +67,23 @@ def join_list(items):
     return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
 
 e = html.escape
+
+def fit(parts, limit=155):
+    """Join description sentences, adding each optional one only if it still fits
+    in the ~155 characters Google shows. The first part is always kept."""
+    out = parts[0]
+    for p in parts[1:]:
+        if p and len(out) + 1 + len(p) <= limit:
+            out += " " + p
+    return out
+
+def short_game(name):
+    return name.replace("Just Dance: ", "")
+
+def short_artist(a):
+    if len(a) <= 40:
+        return a
+    return re.split(r",| and | featuring | & ", a)[0].strip() + " and others"
 CSS = """:root{color-scheme:light dark;--bg:light-dark(#fff7fb,#14081c);--ink:light-dark(#1d0b2a,#fbeef7);--soft:light-dark(#6b4f7a,#c9a9d6);--band:light-dark(#e5007d,#9c0057);--acc:#ffe14d;--card:light-dark(#fff,#21102c);--line:light-dark(#f2d3e6,#3a2047)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -118,7 +135,7 @@ Tracklists are each game's on-disc songs as listed on <a href="https://en.wikipe
 </div></footer>"""
 
 # list pages: (path, link text)
-LISTS = [("whats-new", "What's new"), ("songs-for-4-players", "Songs for 4 players"), ("duet-songs", "Duets"), ("trio-songs", "Songs for 3 players"),
+LISTS = [("whats-new", "What's new"), ("duet-songs", "Songs for 2 players"), ("trio-songs", "Songs for 3 players"), ("songs-for-4-players", "Songs for 4 players"),
          ("easy-songs", "Easy songs"), ("hardest-songs", "Hardest songs"), ("wii-songs", "Every song on Wii"),
          ("artists", "Songs by artist")]
 
@@ -342,8 +359,8 @@ for idx, g in enumerate(by_year):
     songs = sorted(g["songs"], key=sort_key)
     n = len(songs)
     pl = join_list(plats(g))
-    desc = (f"Every song on {g['name']} ({g['year']}): all {n} tracks with artists, how many players each "
-            f"routine is for, difficulty, and which other Just Dance games have them. Released on {pl}.")
+    desc = fit([f"All {n} songs on {g['name']}, with players and difficulty for each and which other Just Dance games have them.",
+                f"Released {g['year']} on {pl}."])
     extra = {"jdgh": " Europe's Wii got Just Dance: Best Of instead, a different disc with fewer songs.",
              "jdbo": " It's the European Wii version of Just Dance: Greatest Hits, with fewer songs and a few that Greatest Hits doesn't have.",
              "jddoh": " Its songs span the 1970s to the 2020s, and Wannabe has the series' first five-player routine."}.get(g["id"], "")
@@ -455,8 +472,22 @@ for r in sorted(records.values(), key=sort_key):
     heading = "Which disc to play it on" if ins else "How to play it"
     table = (f'<h2>Every Just Dance game with this song</h2><table><thead><tr><th>Game</th><th>Year</th><th>Consoles</th><th>Routine</th></tr></thead>'
              f'<tbody>{rows}</tbody></table>') if ins else ""
-    desc = (f"{answer} See which Just Dance disc to play it on for Wii, Switch, PlayStation or Xbox, "
-            f"with region and console notes.")
+    services = [x for x, y in (("Just Dance+", plus), ("Just Dance Now", now)) if y]
+    who = f"{r['t']} by {short_artist(r['a'])}"
+    if not ins:
+        lead = f"{who} isn't on a Just Dance disc, but it's on {join_list(services)}."
+    else:
+        gl = list({g["id"]: g for g, _ in ins}.values())[::-1]    # oldest first, each game once
+        tail = f", plus {join_list(services)}." if services else "."
+        full = f"{who} is on {join_list([g['name'] for g in gl])}{tail}"
+        short = f"{who} is on {join_list([short_game(g['name']) for g in gl])}{tail}"
+        if len(gl) > 3:
+            lead = f"{who} is on {len(gl)} Just Dance games, from {gl[0]['name']} to {gl[-1]['name']}{tail}"
+        else:
+            lead = full if len(full) <= 155 else short
+    desc = fit([lead, "Players and difficulty for each.",
+                "See which disc to use on Wii, Switch, PlayStation or Xbox." if ins else "No console needed for Just Dance Now."
+                if now else ""])
     url = f"{SITE}/songs/{r['slug']}/"
     urls.append(url)
     write(f"songs/{r['slug']}", head(f"{r['t']} ({artist}) in Just Dance: which game has it", desc, url,
@@ -498,8 +529,8 @@ if jdp["songs"]:
         f'<td>{e(s["a"])}</td><td>{e(PARTS.get(s.get("mode", ""), s.get("mode", "")))}</td><td>{e(s.get("diff", ""))}</td>'
         f'<td>{origin_cell(s)}</td><td>{e(s["added"])}</td></tr>' for s in plus_songs)
     exclusive = sum(1 for s in plus_songs if s["from"] == "Just Dance+ exclusive")
-    desc = (f"All {n} songs on Just Dance+, Ubisoft's subscription for Just Dance 2023 Edition and later on {JDP_CONSOLES}: "
-            f"which game each song first came from and when it was added.")
+    desc = (f"All {n} songs on Just Dance+, the subscription for Just Dance 2023 Edition and later, with players, difficulty and when each was added.")
+
     url = f"{SITE}/just-dance-plus/"
     urls.insert(1, url)
     write("just-dance-plus", head(f"Just Dance+ song list: all {n} songs", desc, url, "Just Dance+ song list", up) + f"""
@@ -537,8 +568,8 @@ if jdn["songs"]:
         f'{"<small>Paid song pack</small>" if s.get("pack") else ""}</td>'
         f'<td>{e(s["a"])}</td><td>{e(PARTS.get(s.get("mode", ""), s.get("mode", "")))}</td><td>{e(s.get("diff", ""))}</td>'
         f'<td>{origin_now(s)}</td><td>{e(s["added"])}</td></tr>' for s in now_songs)
-    desc = (f"All {n} songs on Just Dance Now, Ubisoft's free-to-download Just Dance app that uses your phone as the controller "
-            f"and needs no console: players, difficulty, which game each song came from, and when it was added.")
+    desc = (f"All {n} songs on Just Dance Now, the free Just Dance app that uses your phone as the controller, "
+            f"with players, difficulty and when each was added.")
     url = f"{SITE}/just-dance-now/"
     urls.insert(2, url)
     write("just-dance-now", head(f"Just Dance Now song list: all {n} songs", desc, url, "Just Dance Now song list", up) + f"""
@@ -646,12 +677,12 @@ PARTY_TIP = ("Songs are grouped by game, newest first, so you can see which disc
 routine_page("songs-for-4-players", "Just Dance songs for 4 players: {n} songs with a Dance Crew routine",
     "Just Dance songs for 4 players",
     lambda n, gn: f"Every Dance Crew routine, where four dancers each have their own part: {n} songs across {gn} games, Just Dance+ and Just Dance Now. Five-part routines are included too, since four people can dance them. {PARTY_TIP}",
-    lambda n, gn: f"All {n} Just Dance songs with a 4-player Dance Crew routine, grouped by game from Just Dance 2 to Decades of Hits, Just Dance+ and Just Dance Now, with difficulty for each.",
+    lambda n, gn: f"All {n} Just Dance songs for 4 players: every Dance Crew routine, grouped by game, Just Dance+ and Just Dance Now, with difficulty for each.",
     lambda m, d: m in ("Dance Crew", "Quintet"))
-routine_page("duet-songs", "Just Dance duets: {n} songs with a 2-player routine",
-    "Just Dance duets",
-    lambda n, gn: f"Every duet routine, where two dancers each have their own part: {n} songs across {gn} games, Just Dance+ and Just Dance Now. {PARTY_TIP}",
-    lambda n, gn: f"All {n} Just Dance songs with a 2-player duet routine, grouped by game, Just Dance+ and Just Dance Now, with difficulty for each.",
+routine_page("duet-songs", "Just Dance songs for 2 players: all {n} duets",
+    "Just Dance songs for 2 players",
+    lambda n, gn: f"Every duet, where two people each dance their own part: {n} songs across {gn} games, Just Dance+ and Just Dance Now. {PARTY_TIP}",
+    lambda n, gn: f"All {n} Just Dance songs for 2 players: every duet routine, grouped by game, Just Dance+ and Just Dance Now, with difficulty for each.",
     lambda m, d: m == "Duet")
 routine_page("trio-songs", "Just Dance songs for 3 players: {n} songs with a trio routine",
     "Just Dance songs for 3 players",
@@ -686,7 +717,7 @@ for r, on in wii:
     rows.append(f'<tr><td><b><a href="../songs/{r["slug"]}/">{e(r["t"])}</a></b></td><td>{e(r["a"])}</td>'
                 f'<td><a href="../{g["s"]}/">{e(g["name"])}</a>{f"<small>{e(n)}</small>" if n else ""}{also}</td><td>{e(rt)}</td></tr>')
 page_shell("wii-songs", f"Every Just Dance song on Wii: all {len(wii)} songs and which disc has each",
-    f"All {len(wii)} Just Dance songs you can play on Wii, from {len(wii_games)} discs between Just Dance (2009) and Just Dance 2020, with the newest Wii disc for each song and its players and difficulty.",
+    f"All {len(wii)} Just Dance songs you can play on Wii, across {len(wii_games)} discs, with which disc has each song and its players and difficulty.",
     "Every Just Dance song on Wii",
     f"{len(wii)} songs across {len(wii_games)} Wii discs, from Just Dance (2009) to Just Dance 2020, the last Just Dance on Wii. "
     "Each song shows the newest Wii disc that has it, with that routine's players and difficulty. Songs that were only on other consoles or in China are left out.",
@@ -795,8 +826,8 @@ if months:
     first_label = date(first[0], first[1], 1).strftime("%B %Y")
     newest_label = date(newest[0], newest[1], 1).strftime("%B %Y")
     page_shell("whats-new", f"New Just Dance songs: what's been added to Just Dance+ and Just Dance Now",
-               f"The latest songs added to Just Dance+ and Just Dance Now, month by month from {first_label} to {newest_label}, "
-               f"with players and difficulty, plus songs recently removed.",
+               f"New songs on Just Dance+ and Just Dance Now, month by month since {first_label}, with players and difficulty, "
+               f"plus songs recently removed.",
                "What's new in Just Dance",
                f"Songs added to Just Dance+ and Just Dance Now over the last {WINDOW} months: {total} in all, newest first. "
                f"Dates come from the Just Dance Wiki and this page is checked weekly, so a song added this week may take a few days to appear. "
