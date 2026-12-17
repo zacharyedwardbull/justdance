@@ -77,7 +77,7 @@ body.party .g{cursor:inherit}
   #plats,#pls,#dfs{display:none!important}
   body.party:not(.unlocked) #splat{display:none}
   body.party header{position:sticky;top:0;z-index:4;overflow:visible;padding-block:10px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
-  body.party header .deco,body.party header h1,body.party header .wrap>p,body.party .pm{display:none}
+  body.party header .deco,body.party header .brand,body.party header h1,body.party header .wrap>p,body.party .pm{display:none}
   body.party #plock{margin-top:8px;gap:6px}
   body.party #plock>span{display:none}
   body.party #plock .chip,body.party #owns .chip{min-height:36px;padding:4px 12px;font-size:14px}
@@ -88,6 +88,8 @@ body.party .g{cursor:inherit}
   body.party #pexit{display:inline-block;margin-left:auto}
   html{scroll-padding-top:190px}
 }
+.brand{display:inline-flex;align-items:center;gap:8px;font:600 18px Fredoka,sans-serif;color:#fff;margin-bottom:10px;position:relative}
+.brand img{border-radius:6px;box-shadow:0 0 0 2px #fff}
 #plock b,#owns b{font:600 18px Fredoka,sans-serif;margin-right:4px}
 #ownbox{margin-top:12px;padding:14px 16px;border-radius:16px;background:rgba(0,0,0,.18)}
 #ownbox p{margin:0 0 10px;font-weight:600}
@@ -169,6 +171,7 @@ footer a{color:inherit}
 <header class="band">
   <svg class="deco" viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="112" cy="30" r="16"/><path d="M104 50c-14 4-22 18-26 34l-30-22-10 12 36 32c6 5 14 3 17-3l5-12 6 34-26 48 16 8 28-46 14 46 18-4-14-64 2-30 34 6 4-16-40-14c-10-6-22-11-34-9z"/><path d="M30 150c10-30 40-50 70-55" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M150 40c20 10 30 30 30 50" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></g></svg>
   <div class="wrap">
+    <div class="brand"><img src="favicon.svg" width="24" height="24" alt="">Just Dance Song Finder</div>
     <h1>Which Just Dance has that song?</h1>
     <p>Search 20 games of on-disc tracklists, from the 2009 original to Decades of Hits, and see exactly which disc to put in.</p>
     <div class="search">

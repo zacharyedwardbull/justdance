@@ -32,7 +32,10 @@ h1,h2{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;margin:0}
 .wrap{max-width:1240px;margin:0 auto}
 header{background:var(--band);color:#fff}
 header a{color:#fff}
-.crumb{font-weight:800;display:inline-block;margin-bottom:14px}
+.crumb{font-weight:800;display:inline-block}
+.topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;margin-bottom:16px}
+.brand{display:inline-flex;align-items:center;gap:8px;font:600 18px Fredoka,sans-serif;color:#fff;text-decoration:none}
+.brand img{border-radius:6px;box-shadow:0 0 0 2px #fff}
 h1{font-size:clamp(34px,6vw,54px);font-weight:700}
 header p{margin:12px 0 18px;font-size:17px;max-width:44em}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -67,7 +70,7 @@ td a{color:var(--ink)}
 </head>
 <body>
 <header class="band"><div class="wrap">
-<a class="crumb" href="../../">← Search all Just Dance songs</a>
+<div class="topbar"><a class="brand" href="../../"><img src="../../favicon.svg" width="24" height="24" alt="">Just Dance Song Finder</a><a class="crumb" href="../../">← Search all Just Dance songs</a></div>
 <h1>Which Just Dance has Tumbum?</h1>
 <p>Tumbum by Yemi Alade is on Just Dance 2018 (2017). You can also play it with a Just Dance+ subscription or in the Just Dance Now app.</p>
 <form action="../../" method="get" role="search"><input name="q" type="search" placeholder="Find a song in any Just Dance game" aria-label="Search all Just Dance songs"><button>Search</button></form>
