@@ -143,7 +143,22 @@ Tracklists are each game's on-disc songs as listed on <a href="https://en.wikipe
 # list pages: (path, link text)
 LISTS = [("whats-new", "What's new"), ("duet-songs", "Songs for 2 players"), ("trio-songs", "Songs for 3 players"), ("songs-for-4-players", "Songs for 4 players"),
          ("easy-songs", "Easy songs"), ("hardest-songs", "Hardest songs"), ("wii-songs", "Every song on Wii"),
-         ("artists", "Songs by artist")]
+         ("christmas-songs", "Christmas songs"), ("halloween-songs", "Halloween songs"), ("artists", "Songs by artist")]
+
+# Holiday lists, picked by hand because the song data has no themes. Christmas follows the
+# Just Dance Wiki's "Christmas Songs" category; Halloween was checked song by song on the wiki.
+# A slug that no longer exists stops the build, so a renamed song can't quietly drop off a list.
+THEMES = {
+    "christmas-songs": ("Christmas", {
+        "last-christmas-wham", "santa-tell-me-ariana-grande", "rockin-around-the-christmas-tree-brenda-lee",
+        "sleigh-ride-ronettes", "it-s-the-most-wonderful-time-of-the-year-andy-williams", "make-it-jingle-big-freedia",
+        "jingle-bells-santa-clones", "crazy-christmas-santa-clones", "xmas-tree-bollywood-santa"}),
+    "halloween-songs": ("Halloween", {
+        "this-is-halloween-danny-elfman", "monster-mash-bobby-boris-pickett", "ghostbusters-ray-parker-jr",
+        "time-warp-cast-of-the-rocky-horror-picture-show", "halloween-s-here-just-dance-band",
+        "friendly-phantom-halloween-thrills", "ghost-in-the-keys-halloween-thrills", "rave-in-the-grave-aronchupa",
+        "boss-witch-doja-cat", "witch-apashe", "zombieboy-lady-gaga"}),
+}
 
 def list_links(up):
     return "".join(f'<a href="{up}{p}/">{e(t)}</a>' for p, t in LISTS)
@@ -496,6 +511,8 @@ for r in sorted(records.values(), key=sort_key):
                 if now else ""])
     url = f"{SITE}/songs/{r['slug']}/"
     urls.append(url)
+    theme_html = "".join(f'<p class="hint">See every <a href="{up}{p}/">Just Dance {name} song</a> for your party.</p>'
+                         for p, (name, slugs) in THEMES.items() if r["slug"] in slugs)
     write(f"songs/{r['slug']}", head(f"{r['t']} ({artist}) in Just Dance: which game has it", desc, url,
                                      f"Which Just Dance has {r['t']}?", up) + f"""
 <header class="band"><div class="wrap">
@@ -510,7 +527,7 @@ for r in sorted(records.values(), key=sort_key):
 <ul class="pick">{''.join(picks) or '<li>Not on any disc for the consoles covered here.</li>'}</ul>
 {table}
 <p class="hint" style="margin-top:14px">{e(plus_hint)}</p>
-{more_html}
+{theme_html}{more_html}
 </div></main>
 {FOOTER.format(links=game_links(None, up), jdp=jdp_note(up), lists=list_links(up))}
 </body>
@@ -652,9 +669,9 @@ def page_shell(path, title, desc, h1, intro, body, jump="", up="../"):
 </html>
 """)
 
-def routine_page(path, title, h1, intro_fn, desc_fn, test):
+def routine_page(path, title, h1, intro_fn, desc_fn, test, songs=None):
     up = "../"
-    hits = [x for x in ROUTINES if test(x[4], x[5])]
+    hits = [x for x in ROUTINES if test(x[4], x[5]) and (songs is None or x[0]["slug"] in songs)]
     sections, jump = [], []
     for g in GAME_ORDER:
         rows = sorted([x for x in hits if x[1] is g], key=lambda x: (sort_key(x[0]), x[3]))
@@ -674,7 +691,7 @@ def routine_page(path, title, h1, intro_fn, desc_fn, test):
                         f'<tbody>{body}</tbody></table></section>')
         jump.append(f'<li><a href="#{g["s"]}">{e(g["name"])} ({n_songs})</a></li>')
     n = len({x[0]["slug"] for x in hits})
-    games_n = len(sections)
+    games_n = len({x[1]["id"] for x in hits if x[1] is not JDP_GAME and x[1] is not JDN_GAME})
     page_shell(path, title.format(n=n), desc_fn(n, games_n), h1, intro_fn(n, games_n), "".join(sections),
                f'<ul class="jump" aria-label="Jump to a game">{"".join(jump)}</ul>')
 
@@ -705,6 +722,24 @@ routine_page("hardest-songs", "The hardest Just Dance songs: {n} songs with a Ha
     lambda n, gn: f"Every routine rated Hard or Extreme: {n} songs across {gn} games, Just Dance+ and Just Dance Now. Extreme routines are usually alternate versions of a song. {PARTY_TIP}",
     lambda n, gn: f"All {n} Just Dance songs with a Hard or Extreme routine, grouped by game, Just Dance+ and Just Dance Now, with how many players each is for.",
     lambda m, d: d in ("Hard", "Extreme"))
+
+all_slugs = {r["slug"] for r in records.values()}
+for p, (name, slugs) in THEMES.items():
+    missing = slugs - all_slugs
+    assert not missing, f"{name} list has songs that no longer exist: {sorted(missing)}"
+routine_page("christmas-songs", "Just Dance Christmas songs: all {n} festive routines",
+    "Just Dance Christmas songs",
+    lambda n, gn: f"Every Christmas song in Just Dance: {n} songs across {gn} games, Just Dance+ and Just Dance Now. "
+                  "Some were only ever downloads or extras, never on a disc's main tracklist, so check each song's page "
+                  f"for how to play it. {PARTY_TIP}",
+    lambda n, gn: f"All {n} Christmas songs in Just Dance, from Last Christmas to Santa Tell Me, with players, difficulty and which game has each.",
+    lambda m, d: True, THEMES["christmas-songs"][1])
+routine_page("halloween-songs", "Just Dance Halloween songs: all {n} spooky routines",
+    "Just Dance Halloween songs",
+    lambda n, gn: f"Every Halloween song in Just Dance: {n} songs across {gn} games, Just Dance+ and Just Dance Now, "
+                  f"from Monster Mash and Ghostbusters to Time Warp. {PARTY_TIP}",
+    lambda n, gn: f"All {n} Halloween songs in Just Dance, from This Is Halloween to Monster Mash, with players, difficulty and which game has each.",
+    lambda m, d: True, THEMES["halloween-songs"][1])
 
 # every song on Wii, with the newest Wii disc for each
 wii = []
