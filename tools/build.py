@@ -94,7 +94,10 @@ h1,h2{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;margin:0}
 header{background:var(--band);color:#fff}
 header a{color:#fff}
 .crumb{font-weight:800;display:inline-block}
-.topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;margin-bottom:16px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px}
+.crumb .short{display:none}
+@media(max-width:640px){.crumb .long{display:none}.crumb .short{display:inline}.brand{font-size:16px}.brand,.crumb{white-space:nowrap}}
+@media(max-width:360px){.topbar{gap:8px}.brand{font-size:14px;gap:6px}.crumb{font-size:14px}}
 .brand{display:inline-flex;align-items:center;gap:8px;font:600 18px Fredoka,sans-serif;color:#fff;text-decoration:none}
 .brand img{border-radius:6px;box-shadow:0 0 0 2px #fff}
 h1{font-size:clamp(34px,6vw,54px);font-weight:700}
@@ -390,7 +393,7 @@ for idx, g in enumerate(by_year):
     urls.append(url)
     write(g["s"], head(f"{g['name']} song list: all {n} songs with players and difficulty", desc, url, f"{g['name']} song list", "../") + f"""
 <header class="band"><div class="wrap">
-<div class="topbar"><a class="brand" href="../"><img src="../favicon.svg" width="24" height="24" alt="">Just Dance Song Finder</a><a class="crumb" href="../">← Search all Just Dance songs</a></div>
+<div class="topbar"><a class="brand" href="../"><img src="../favicon.svg" width="24" height="24" alt="">Just Dance Song Finder</a><a class="crumb" href="../">← <span class="long">Search all Just Dance songs</span><span class="short">All songs</span></a></div>
 <h1>{e(g['name'])} song list</h1>
 <p>{e(g['name'])} came out in {g['year']} on {e(pl)}. It has {n} songs on the disc, listed below with the other Just Dance games, Just Dance+ and Just Dance Now, that also include each one.{e(extra)}</p>
 <div class="chips">{''.join(f'<span>{e(p)}</span>' for p in plats(g))}</div>
@@ -496,7 +499,7 @@ for r in sorted(records.values(), key=sort_key):
     write(f"songs/{r['slug']}", head(f"{r['t']} ({artist}) in Just Dance: which game has it", desc, url,
                                      f"Which Just Dance has {r['t']}?", up) + f"""
 <header class="band"><div class="wrap">
-<div class="topbar"><a class="brand" href="{up}"><img src="{up}favicon.svg" width="24" height="24" alt="">Just Dance Song Finder</a><a class="crumb" href="{up}">← Search all Just Dance songs</a></div>
+<div class="topbar"><a class="brand" href="{up}"><img src="{up}favicon.svg" width="24" height="24" alt="">Just Dance Song Finder</a><a class="crumb" href="{up}">← <span class="long">Search all Just Dance songs</span><span class="short">All songs</span></a></div>
 <h1>Which Just Dance has {e(r['t'])}?</h1>
 <p>{e(answer)}</p>
 {search_form(up)}
@@ -538,7 +541,7 @@ if jdp["songs"]:
     urls.insert(1, url)
     write("just-dance-plus", head(f"Just Dance+ song list: all {n} songs", desc, url, "Just Dance+ song list", up) + f"""
 <header class="band"><div class="wrap">
-<div class="topbar"><a class="brand" href="{up}"><img src="{up}favicon.svg" width="24" height="24" alt="">Just Dance Song Finder</a><a class="crumb" href="{up}">← Search all Just Dance songs</a></div>
+<div class="topbar"><a class="brand" href="{up}"><img src="{up}favicon.svg" width="24" height="24" alt="">Just Dance Song Finder</a><a class="crumb" href="{up}">← <span class="long">Search all Just Dance songs</span><span class="short">All songs</span></a></div>
 <h1>Just Dance+ song list</h1>
 <p>Just Dance+ is Ubisoft's Just Dance subscription. It launched in November 2022 alongside Just Dance 2023 Edition and works with that game and later ones on {e(JDP_CONSOLES)}. It has {n} songs: {n - exclusive} brought back from earlier games and {exclusive} made for Just Dance+. Songs can leave when licences end; this list is dated {e(jdp["as_of"])} and is checked weekly.</p>
 <div class="chips"><span>Switch</span><span>Switch 2</span><span>PS5</span><span>Xbox Series X|S</span></div>
@@ -577,7 +580,7 @@ if jdn["songs"]:
     urls.insert(2, url)
     write("just-dance-now", head(f"Just Dance Now song list: all {n} songs", desc, url, "Just Dance Now song list", up) + f"""
 <header class="band"><div class="wrap">
-<div class="topbar"><a class="brand" href="{up}"><img src="{up}favicon.svg" width="24" height="24" alt="">Just Dance Song Finder</a><a class="crumb" href="{up}">← Search all Just Dance songs</a></div>
+<div class="topbar"><a class="brand" href="{up}"><img src="{up}favicon.svg" width="24" height="24" alt="">Just Dance Song Finder</a><a class="crumb" href="{up}">← <span class="long">Search all Just Dance songs</span><span class="short">All songs</span></a></div>
 <h1>Just Dance Now song list</h1>
 <p>Just Dance Now is Ubisoft's Just Dance app. It's free to download and needs no console: you use {e(JDN_SCREENS)}, which makes it the easiest way to play at a party without a Wii, Switch or PlayStation. It has {n} songs, {on_disc} of them also on a Just Dance disc{f", and {packs} in paid song packs" if packs else ""}. Its songs change often, so this list is checked weekly.</p>
 {search_form(up)}
@@ -635,7 +638,7 @@ def page_shell(path, title, desc, h1, intro, body, jump="", up="../"):
     urls.append(url)
     write(path, head(title, desc, url, h1, up).replace("</head>", EXTRA_CSS + "\n</head>") + f"""
 <header class="band"><div class="wrap">
-<div class="topbar"><a class="brand" href="{up}"><img src="{up}favicon.svg" width="24" height="24" alt="">Just Dance Song Finder</a><a class="crumb" href="{up}">← Search all Just Dance songs</a></div>
+<div class="topbar"><a class="brand" href="{up}"><img src="{up}favicon.svg" width="24" height="24" alt="">Just Dance Song Finder</a><a class="crumb" href="{up}">← <span class="long">Search all Just Dance songs</span><span class="short">All songs</span></a></div>
 <h1>{e(h1)}</h1>
 <p>{intro}</p>
 {search_form(up)}

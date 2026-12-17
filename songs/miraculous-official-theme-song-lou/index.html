@@ -33,7 +33,10 @@ h1,h2{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;margin:0}
 header{background:var(--band);color:#fff}
 header a{color:#fff}
 .crumb{font-weight:800;display:inline-block}
-.topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;margin-bottom:16px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px}
+.crumb .short{display:none}
+@media(max-width:640px){.crumb .long{display:none}.crumb .short{display:inline}.brand{font-size:16px}.brand,.crumb{white-space:nowrap}}
+@media(max-width:360px){.topbar{gap:8px}.brand{font-size:14px;gap:6px}.crumb{font-size:14px}}
 .brand{display:inline-flex;align-items:center;gap:8px;font:600 18px Fredoka,sans-serif;color:#fff;text-decoration:none}
 .brand img{border-radius:6px;box-shadow:0 0 0 2px #fff}
 h1{font-size:clamp(34px,6vw,54px);font-weight:700}
@@ -70,7 +73,7 @@ td a{color:var(--ink)}
 </head>
 <body>
 <header class="band"><div class="wrap">
-<div class="topbar"><a class="brand" href="../../"><img src="../../favicon.svg" width="24" height="24" alt="">Just Dance Song Finder</a><a class="crumb" href="../../">← Search all Just Dance songs</a></div>
+<div class="topbar"><a class="brand" href="../../"><img src="../../favicon.svg" width="24" height="24" alt="">Just Dance Song Finder</a><a class="crumb" href="../../">← <span class="long">Search all Just Dance songs</span><span class="short">All songs</span></a></div>
 <h1>Which Just Dance has Miraculous Official Theme Song?</h1>
 <p>Miraculous Official Theme Song by Lou and Lenni-Kim isn&#x27;t on any Just Dance disc, but you can play it in the Just Dance Now app (it first appeared in Just Dance+).</p>
 <form action="../../" method="get" role="search"><input name="q" type="search" placeholder="Find a song in any Just Dance game" aria-label="Search all Just Dance songs"><button>Search</button></form>
