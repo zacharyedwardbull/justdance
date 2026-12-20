@@ -177,6 +177,22 @@ def hide_for(n, p):
         return not re.search(PRX[p], n)
     return False
 
+# Notes that mean an ordinary copy of the disc doesn't have the song ready to play: special and
+# retailer editions, promo or unlock codes, rewards, and region-only songs. Such a disc is only
+# suggested when no other disc has the song. Keep in step with limited() in index.html.
+LIMITED = re.compile(r"edition only|Best Buy|Target|Zellers|code|promo|unlock|Ubisoft Club|Warm-up|PAL only|NTSC|France only|China only")
+
+def limited(n, p=None):
+    if not n:
+        return False
+    if p == "Switch" and "Switch version" in n:
+        return False
+    return bool(LIMITED.search(n))
+
+def prefer_ready(options, p=None):
+    """Discs, newest first, with ones where the song needs an unlock or a special copy moved last."""
+    return sorted(options, key=lambda gn: limited(gn[1], p))
+
 def lead_name(a):
     return re.split(r" featuring | feat\. | and | vs\. |, | & ", a)[0].strip()
 
@@ -447,7 +463,7 @@ for r in sorted(records.values(), key=sort_key):
         answer += f" You can also play it {' or '.join(ways)}."
     picks = []
     for c in CONSOLES:
-        best = next(((g, n) for g, n in ins if c in g["p"] and not hide_for(n, c)), None)
+        best = next(iter(prefer_ready([(g, n) for g, n in ins if c in g["p"] and not hide_for(n, c)], c)), None)
         if best:
             g, n = best
             note = f" <small>({e(n)})</small>" if n else ""
@@ -477,7 +493,8 @@ for r in sorted(records.values(), key=sort_key):
         ap = artist_page.get(re.sub(r"^the ", "", fold(artist)))
         link = f' <a class="seeall" href="{up}artists/{ap[0]}/">See all {len(ap[2])}</a>' if ap else ""
         more_html = f"<h2>More {e(artist)} songs in Just Dance{link}</h2><ul class=more>{items}</ul>"
-    platforms_note = ("Where several games have it, this shows the newest one for each console. " if len(ins) > 1 else "")
+    platforms_note = ("Where several games have it, this shows the newest one for each console, skipping discs where "
+                      "only some copies have it or it needs unlocking. " if len(ins) > 1 else "")
     if plus:
         when = "at launch" if plus["added"].lower().startswith("available at launch") else f"since {plus['added']}"
         plus_hint = (f"On Just Dance+ {when}. Just Dance+ needs Just Dance 2023 Edition or later and a subscription, "
@@ -744,7 +761,7 @@ routine_page("halloween-songs", "Just Dance Halloween songs: all {n} spooky rout
 # every song on Wii, with the newest Wii disc for each
 wii = []
 for r in records.values():
-    on = sorted([(g, n) for g, n in r["in"] if "Wii" in g["p"] and not hide_for(n, "Wii")], key=lambda x: -x[0]["year"])
+    on = prefer_ready(sorted([(g, n) for g, n in r["in"] if "Wii" in g["p"] and not hide_for(n, "Wii")], key=lambda x: -x[0]["year"]), "Wii")
     on = list({g["id"]: (g, n) for g, n in on}.values())
     if on:
         wii.append((r, on))

@@ -329,8 +329,8 @@ Barbra Streisand | Duck Sauce
 Venus | Bananarama
 No Limit | 2 Unlimited
 Dynamite | Taio Cruz
-Teenage Dream | Katy Perry [Best Buy only]
-Only Girl (In the World) | Rihanna [Target/Zellers only]
+Teenage Dream | Katy Perry [Best Buy edition only]
+Only Girl (In the World) | Rihanna [Target and Zellers editions only]
 Forget You | Cee Lo Green
 Jump (for My Love) | Girls Aloud
 Gonna Make You Sweat (Everybody Dance Now) | C+C Music Factory featuring Freedom Williams
@@ -339,7 +339,7 @@ Crazy Little Thing Called Love | Queen
 Think | Aretha Franklin
 Boogie Wonderland | Earth, Wind & Fire featuring The Emotions
 Hey Boy Hey Girl | The Chemical Brothers
-E.T. | Katy Perry [Best Buy only]
+E.T. | Katy Perry [Best Buy edition only]
 Boom | MC Magico and Alex Wilson
 Da Funk | Daft Punk
 I Feel Love | Donna Summer
@@ -358,7 +358,7 @@ Kurio ko uddah le jana | Lata Mangeshkar and S. P. Balasubrahmanyam
 Giddy on Up (Giddy on Out) | Laura Bell Bundy
 I Was Made for Lovin' You | Kiss
 Tightrope (Solo Version) | Janelle Monáe
-Airplanes | B.o.B featuring Hayley Williams [Target/Zellers only]
+Airplanes | B.o.B featuring Hayley Williams [Target and Zellers editions only]
 Beautiful Liar | Beyoncé and Shakira
 Apache (Jump On It) | The Sugarhill Gang
 Pata Pata | Miriam Makeba
@@ -1874,6 +1874,10 @@ G.forEach((g,i)=>g.c=COLORS[i%COLORS.length]);
 const PLATS=[['all','All'],['Wii','Wii'],['Wii U','Wii U'],['Switch','Switch'],['PS3','PS3'],['PS4','PS4'],['PS5','PS5'],['Xbox 360','Xbox 360'],['Xbox One','Xbox One'],['Xbox Series','Xbox Series X|S'],['Just Dance Now','Just Dance Now app']];
 const onPlat=(g,p)=>p==='all'||g.p.includes(p);
 const PRX={Wii:/\bWii\b(?! U)/,'Wii U':/Wii U/,Switch:/Switch/,PS3:/PS3/,PS4:/PS4/,PS5:/PS5/,'Xbox 360':/Xbox 360/,'Xbox One':/Xbox One/,'Xbox Series':/Xbox Series/};
+// Notes meaning an ordinary copy doesn't have the song ready to play (special editions, codes, unlocks,
+// region-only songs). Such discs are only suggested when nothing else has the song. Matches limited() in tools/build.py.
+const LIMITED=/edition only|Best Buy|Target|Zellers|code|promo|unlock|Ubisoft Club|Warm-up|PAL only|NTSC|France only|China only/;
+const limited=(n,p)=>!!n&&!(p==='Switch'&&/Switch version/.test(n))&&LIMITED.test(n);
 const hideFor=(n,p)=>{if(p==='all'||!n)return false;if(p==='Wii'&&/not on Wii\b|China only/.test(n))return true;if(/ only\b/.test(n)&&/PS\d|Xbox|Switch|Wii/.test(n))return !PRX[p].test(n);return false};
 const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -1934,7 +1938,7 @@ function render(){
     if(st.game){if(!pf.some(x=>x.g.id===st.game))continue}
     let gs=st.game?pf:pf.filter(x=>owns(x.g));
     if(!gs.length){if(pf.length)hid.push({s,pf});continue}
-    gs=[...gs].sort((a,b)=>b.g.year-a.g.year);
+    gs=[...gs].sort((a,b)=>limited(a.n,st.p)-limited(b.n,st.p)||b.g.year-a.g.year);
     const inQ=queue.includes(s.k);
     rows.push(`<div class="row"><button class="add" data-k="${s.k}" aria-pressed="${inQ}" aria-label="${inQ?'Remove':'Add'} ${esc(s.t)} ${inQ?'from':'to'} the party playlist">${inQ?ICON_TICK:ICON_PLUS}</button><div><b><a href="songs/${s.u}/">${hl(s.t,terms)}</a></b><span class="ar">${hl(s.a,terms)}</span></div><div class="games">${gs.map(x=>`<button class="g" style="background:${x.g.c}" data-g="${x.g.id}" title="Show the ${esc(x.g.name)} tracklist">${esc(x.g.name)}${x.n||x.r?`<small>${esc([x.n,rlabel(x.r)].filter(Boolean).join(' · '))}</small>`:''}</button>`).join('')}</div></div>`);
   }
@@ -1974,7 +1978,8 @@ try{const u=new URLSearchParams(location.search).get('q');if(u){q.value=u;st.q=u
 // ---------- party playlist: fewest discs, fewest swaps ----------
 function toggleQ(k,say){const had=queue.includes(k);if(say){const s=songs.get(k),n=queue.length+(had?-1:1);toast(had?`Removed ${s.t}`:`Added ${s.t} ✓ · ${n} ${n===1?'song':'songs'}`)}queue=had?queue.filter(x=>x!==k):[...queue,k];played=played.filter(x=>queue.includes(x));cleared=null;saveQ();savePlayed();render()}
 function togglePlayed(k){played=played.includes(k)?played.filter(x=>x!==k):[...played,k];savePlayed();renderParty()}
-const discsFor=s=>[...new Set(s.gs.filter(x=>x.g.id!=='jdplus'&&(x.g.id!=='jdnow'||st.p==='Just Dance Now')&&onPlat(x.g,st.p)&&!hideFor(x.n,st.p)&&owns(x.g)).map(x=>x.g.id))];
+const discsFor=s=>{const xs=s.gs.filter(x=>x.g.id!=='jdplus'&&(x.g.id!=='jdnow'||st.p==='Just Dance Now')&&onPlat(x.g,st.p)&&!hideFor(x.n,st.p)&&owns(x.g));
+  const ready=xs.filter(x=>!limited(x.n,st.p));return [...new Set((ready.length?ready:xs).map(x=>x.g.id))]};
 function* combos(arr,n,start=0,pick=[]){if(pick.length===n){yield pick;return}for(let i=start;i<=arr.length-(n-pick.length);i++)yield* combos(arr,n,i+1,[...pick,arr[i]])}
 function plan(){
   const items=queue.map(k=>songs.get(k)).filter(Boolean).map((s,i)=>({s,i,c:discsFor(s)}));
@@ -1992,7 +1997,7 @@ function plan(){
   const used=groups.filter(gr=>gr.items.length).sort((a,b)=>a.items[0].i-b.items[0].i);
   return {used,none};
 }
-function routineFor(s,gid){const x=s.gs.find(y=>y.g.id===gid);if(!x)return '';const f=fits(x);return rlabel(f?f.r:(x.m?[x.m[0],x.m[1],'']:null))}
+function routineFor(s,gid){const x=s.gs.find(y=>y.g.id===gid);if(!x)return '';const f=fits(x);return [limited(x.n,st.p)?x.n:'',rlabel(f?f.r:(x.m?[x.m[0],x.m[1],'']:null))].filter(Boolean).join(' · ')}
 function renderParty(){
   const sec=$('party'),bar=$('pbar');
   document.body.classList.toggle('party',party);
