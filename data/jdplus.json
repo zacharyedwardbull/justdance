@@ -1,8 +1,8 @@
 {
 "source": "https://justdance.fandom.com/wiki/Just_Dance%2B",
-"revid": 1773346,
-"as_of": "December 8, 2026",
-"checked": "2026-12-13",
+"revid": 1775233,
+"as_of": "December 22, 2026",
+"checked": "2026-12-28",
 "songs": [
 {
 "t": "Heart of Glass",
@@ -3864,6 +3864,24 @@
 "y": 2001,
 "mode": "Solo",
 "diff": "Easy"
+},
+{
+"t": "Cure For Me",
+"a": "AURORA",
+"from": "Just Dance 2024 Edition",
+"added": "December 22, 2026",
+"y": 2021,
+"mode": "Solo",
+"diff": "Medium"
+},
+{
+"t": "Tainted Love",
+"a": "Gloria Jones",
+"from": "Just Dance 2024 Edition",
+"added": "December 22, 2026",
+"y": 1965,
+"mode": "Dance Crew",
+"diff": "Medium"
 }
 ]
 }
